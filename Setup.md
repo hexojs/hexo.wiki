@@ -18,3 +18,21 @@ Then Hexo will create the structure like this:
 `-- themes
     `-- light
 ```
+
+### _config.yml
+
+Global configuration data.
+
+### plugins
+
+[Plugins](wiki/Plugins) folder.
+
+### source
+
+The files in this folder will be rendered and saved in `public` folder.
+
+### themes
+
+[Themes](wiki/Themes) folder.
+
+## Config
