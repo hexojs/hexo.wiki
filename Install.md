@@ -1,6 +1,6 @@
 Install Hexo with npm:
 
-``` bash
+```
 npm install hexo -g
 ```
 
@@ -8,4 +8,4 @@ And that's it!
 
 ## Next Step
 
-- [Setup](Setup)
+- [Setup](Setup) - Learn how to setup your site
