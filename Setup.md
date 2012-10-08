@@ -25,7 +25,7 @@ Global [configuration](Configure) data.
 
 ### plugins
 
-<Plugins> folder.
+[Plugins](Plugins) folder.
 
 ### source
 
@@ -33,8 +33,8 @@ The files in this folder will be rendered and saved in `public` folder. File or 
 
 ### themes
 
-<Themes> folder.
+[Themes](Themes) folder.
 
 ## Next step
 
-- <Configure>
+- [Configure](Configure)
