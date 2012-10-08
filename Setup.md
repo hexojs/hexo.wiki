@@ -35,4 +35,6 @@ The files in this folder will be rendered and saved in `public` folder. File or 
 
 [Themes](wiki/Themes) folder.
 
-## Config
+## Next step
+
+[Configure](wiki/Configure)
