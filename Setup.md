@@ -21,7 +21,7 @@ Then Hexo will create the structure like this:
 
 ### _config.yml
 
-Global configuration data.
+Global [configuration](wiki/Configure) data.
 
 ### plugins
 
