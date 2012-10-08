@@ -1,6 +1,6 @@
 Install Hexo with npm:
 
-```
+``` bash
 npm install hexo -g
 ```
 
