@@ -4,43 +4,45 @@ Global configuration will be stored in `_config.yml` in root directory.
 
 ### Basic
 
-- title
-- subtitle
-- description
-- url
-- author
-- email
+- `title` - The title of your site
+- `subtitle` - The subtitle of your site
+- `description` - The description of your site
+- `url` - The URL of your site
+- `author` - Your name
+- `email` - Your email
 
 ### Permalink
 
-- root
-- permalink
-- tag_dir
-- archive_dir
-- category
+- `root` - Root directory of your site. For example, if URL is `http://yoursite.com/child`, then `url` is `http://yoursite.com/child` and `root` is `/child/`.
+- `permalink` - Permalink format of articles
+- `tag_dir` - Tag directory
+- `archive_dir` - Archive directory
+- `category` - Default category name
 
 ### Server
 
-- port
+- `port` - Server port
 
 ### Date / Time format
 
-- date_format
-- time_format
+Hexo uses [Moment.js](http://momentjs.com/) to parse and display date. Reference [documentation] to configure.
+
+- `date_format`
+- `time_format`
 
 ### Pagination
 
-- per_page
-- pagination_dir
+- `per_page` - Article displayed per page
+- `pagination_dir` - Pagination directory
 
 ### Disqus
 
-- disqus_shortname
+- `disqus_shortname` - Disqus shortname
 
 ### Extensions
 
-- plugins
-- themes
+- `plugins` - Current enabled plugins
+- `theme` - Current theme
 
 ## Default
 
