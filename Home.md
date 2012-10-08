@@ -5,7 +5,17 @@ Hexo is a simple and fast blogging framework which is inspired by [Jekyll] & [Oc
 - [Install](wiki/Install)
 - [Setup](wiki/Setup)
 - [Configure](wiki/Configure)
+
+## Usage
+
+- [Basics](wiki/Basics)
+- [CLI](wiki/CLI)
+
+## Extension
+
 - [Deploy](wiki/Deploy)
+- [Plugins](wiki/Plugins)
+- [Themes](wiki/Themes)
 
 [Jekyll]: https://github.com/mojombo/jekyll
 [Octopress]: http://github.com/imathis/octopress
