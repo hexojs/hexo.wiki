@@ -29,7 +29,7 @@ Global [configuration](Configure) data.
 
 ### source
 
-The files in this folder will be rendered and saved in `public` folder. File or folder whose name started with `.` or `_` will be ignored except `_posts` folder.
+Files in this folder will be rendered and saved in `public` folder. File or folder whose name started with `.` or `_` will be ignored except `_posts` folder.
 
 ### themes
 

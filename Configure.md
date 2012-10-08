@@ -4,17 +4,17 @@ Global configuration will be stored in `_config.yml` in root directory.
 
 ### Basic
 
-- `title` - The title of your site
-- `subtitle` - The subtitle of your site
-- `description` - The description of your site
-- `url` - The URL of your site
+- `title` - Title of your site
+- `subtitle` - Subtitle of your site
+- `description` - Description of your site
+- `url` - URL of your site
 - `author` - Your name
 - `email` - Your email
 
 ### Permalink
 
 - `root` - Root directory of your site. For example, if URL is `http://yoursite.com/child`, then `url` is `http://yoursite.com/child` and `root` is `/child/`.
-- `permalink` - Permalink format of articles
+- `permalink` - Permalink format of articles ([Configure](Permalink))
 - `tag_dir` - Tag directory
 - `archive_dir` - Archive directory
 - `category` - Default category name
