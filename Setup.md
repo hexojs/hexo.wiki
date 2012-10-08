@@ -21,11 +21,11 @@ Then Hexo will create the structure like this:
 
 ### _config.yml
 
-Global [configuration](wiki/Configure) data.
+Global [configuration](Configure) data.
 
 ### plugins
 
-[Plugins](wiki/Plugins) folder.
+<Plugins> folder.
 
 ### source
 
@@ -33,8 +33,8 @@ The files in this folder will be rendered and saved in `public` folder. File or 
 
 ### themes
 
-[Themes](wiki/Themes) folder.
+<Themes> folder.
 
 ## Next step
 
-- [Configure](wiki/Configure)
+- <Configure>
