@@ -10,7 +10,7 @@ hexo server
 
 ## Pow
 
-Hexo also support [Pow](http://pow.cx/).
+Hexo also supports [Pow](http://pow.cx/).
 
 Execute the following command to setup:
 

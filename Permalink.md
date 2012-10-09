@@ -24,7 +24,7 @@ tags:
 Then result will be:
 
 ```
-`:year/:month/:day/:title` => /2012/10/09/nodejs-rock
-`:year-:month-:day/:title` => /2012-10-09/nodejs-rock
-`:category/:year/:month/:day/:title` => /post/2012/10/09/nodejs-rock
+:year/:month/:day/:title => /2012/10/09/nodejs-rock
+:year-:month-:day/:title => /2012-10-09/nodejs-rock
+:category/:year/:month/:day/:title => /post/2012/10/09/nodejs-rock
 ```
