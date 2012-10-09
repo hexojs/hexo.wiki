@@ -1,17 +1,21 @@
-## Install
+## Commands
 
-Execute the following command:
+- Install
 
-```
-npm install <plugin-name> --safe
-```
+  ```
+  npm install <plugin-name> --safe
+  ```
 
-## Uninstall
+- Uninstall
 
-Execute the following command:
+  ```
+  npm uninstall <plugin-name>
+  ```
 
-```
-npm uninstall following command:
-```
+- List
+
+  ```
+  npm list
+  ```
 
 ## List
