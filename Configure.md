@@ -41,7 +41,6 @@ Hexo uses [Moment.js](http://momentjs.com/) to parse and display date. Reference
 
 ### Extensions
 
-- `plugins` - Current enabled plugins
 - `theme` - Current theme
 
 ## Default
@@ -79,7 +78,6 @@ pagination_dir: page
 disqus_shortname:
 
 # Extensions
-plugins: []
 theme: light
 ```
 
