@@ -32,6 +32,7 @@ The following is the default variables. You can add custom variable whatever you
 
 ### Category
 
+Category is the relative path to `source/_posts` folder. For example, `source/_posts/Fruit/title.md` gets one category named `Fruit`; `source/_posts/Fruit/Apple/title.md` gets two category named `Fruit` and `Apple`.
 
 ## Page
 
@@ -74,7 +75,3 @@ hexo generate
 ```
 
 Your site will be generated in less than 1 min.
-
-## Next step
-
-- [Deploy](Deploy) - Learn how to deploy your site to GitHub or Heroku with only one command
