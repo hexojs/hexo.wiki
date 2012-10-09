@@ -37,4 +37,4 @@ Files in this folder will be rendered and saved in `public` folder. File or fold
 
 ## Next step
 
-- [Configure](Configure) - Learn how to configure your site
+- [Configure](Configure)

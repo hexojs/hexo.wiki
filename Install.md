@@ -8,4 +8,4 @@ And that's it!
 
 ## Next Step
 
-- [Setup](Setup) - Learn how to setup your site
+- [Setup](Setup)

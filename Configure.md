@@ -85,4 +85,5 @@ theme: light
 
 ## Next step
 
-- [Basics](Basics) - Learn how to create new post and page with Hexo
+- [Deploy](Deploy)
+- [Basics](Basics)
