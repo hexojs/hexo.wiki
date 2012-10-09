@@ -10,8 +10,9 @@ Hexo is a simple and fast blogging framework which is inspired by [Jekyll] & [Oc
 ## Usage
 
 - [Basics](wiki/Basics)
-- [CLI](wiki/CLI)
+- [Server](wiki/Server)
 - [Permalink](wiki/Permalink)
+- [CLI](wiki/CLI)
 
 ## Extension
 
