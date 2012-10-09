@@ -11,7 +11,6 @@ Then Hexo will create the structure like this:
 ```
 .
 |-- _config.yml
-|-- plugins
 |-- source
 |   |-- _posts
 |   `-- _stash
@@ -22,10 +21,6 @@ Then Hexo will create the structure like this:
 ### _config.yml
 
 Global [configuration](Configure) data.
-
-### plugins
-
-[Plugins](Plugins) folder.
 
 ### source
 
