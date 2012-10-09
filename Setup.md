@@ -11,6 +11,7 @@ Then Hexo will create the structure like this:
 ```
 .
 |-- _config.yml
+|-- package.json
 |-- source
 |   |-- _posts
 |   `-- _stash
@@ -21,6 +22,10 @@ Then Hexo will create the structure like this:
 ### _config.yml
 
 Global [configuration](Configure) data.
+
+### package.json
+
+Application data. **Don't delete this.**
 
 ### source
 
