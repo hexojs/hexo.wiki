@@ -1,7 +1,6 @@
 ## Install
 
-Execute the following command and edit `theme` parameter in `_config.yml`.
-:
+Execute the following command and edit `theme` parameter in `_config.yml`:
 
 ```
 git clone <repository> themes/<theme_name>
