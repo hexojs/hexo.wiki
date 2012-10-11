@@ -3,7 +3,13 @@
 - Install
 
   ```
-  npm install <plugin-name> --safe
+  npm install <plugin-name>
+  ```
+
+- Update
+
+  ```
+  npm update
   ```
 
 - Uninstall
