@@ -15,6 +15,7 @@ Then you will get a file named `title.md` in `source/_posts` folder with the fol
 layout: post
 title: title
 date: YYYY-MM-DD HH:mm:ss
+comments: true
 tags:
 ---
 ```
@@ -25,14 +26,29 @@ You can use [YAML Front Matter](https://github.com/mojombo/jekyll/wiki/YAML-Fron
 
 The following is the default variables. You can add custom variable whatever you like.
 
-- `layout` - Layout of your article
-- `title` - Title of your article
+- `layout` - Layout of the article
+- `title` - Title of the article
 - `date` - Published date of your article
-- `tags` - Tags of your article
+- `comments` - To enable comments in this article
+- `tags` - Tags of the article.
 
 ### Category
 
 Category is the relative path to `source/_posts` folder. For example, `source/_posts/Fruit/title.md` gets one category named `Fruit`; `source/_posts/Fruit/Apple/title.md` gets two category named `Fruit` and `Apple`.
+
+### Tags
+
+```
+# Single tag
+tags: Apple
+
+# Multiple tags
+tags: [Apple, Banana]
+
+tags:
+- Apple
+- Banana
+```
 
 ## Page
 
@@ -53,6 +69,7 @@ Then you will get a file named `index.md` in `source/title` folder with the foll
 layout: post
 title: title
 date: YYYY-MM-DD HH:mm:ss
+comments: true
 ---
 ```
 
@@ -65,6 +82,7 @@ The following is the default variables. You can add custom variable whatever you
 - `layout` - Layout of your article
 - `title` - Title of your article
 - `date` - Published date of your article
+- `comments` - To enable comments in this article
 
 ## Generate
 
@@ -73,5 +91,3 @@ Execute the following command to transform your articles into HTML files:
 ```
 hexo generate
 ```
-
-Your site will be generated in less than 1 min.
