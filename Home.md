@@ -1,4 +1,4 @@
-Hexo is a simple and fast blogging framework which is inspired by [Jekyll] & [Octopress]. Read the documentation before you use. If you have any problem, [send an issue](issues) or [make a pull request](pulls).
+Hexo is a simple and fast blog framework. Don't forget to read the documentation before you use. If you have any problem, [send an issue](issues) or [make a pull request](pulls).
 
 ## Getting Started
 
