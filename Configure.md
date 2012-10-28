@@ -28,7 +28,7 @@ Global configuration will be stored in `_config.yml` in root directory.
 
 ### Date / Time format
 
-Hexo uses [Moment.js](http://momentjs.com/) to parse and display date. Reference [documentation](http://momentjs.com/docs/#/displaying/format/) to configure.
+Hexo uses [Moment.js](http://momentjs.com/) to parse and display date. Reference [documentation](http://momentjs.com/docs/#/displaying/format/) for more info.
 
 - `date_format` - Date format
 - `time_format` - Time format
