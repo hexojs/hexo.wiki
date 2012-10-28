@@ -19,5 +19,10 @@ Hexo is a simple and fast blog framework. Don't forget to read the documentation
 - [Plugins](wiki/Plugins)
 - [Themes](wiki/Themes)
 
+## Development
+
+- [Plugins]
+- [Themes]
+
 [Jekyll]: https://github.com/mojombo/jekyll
 [Octopress]: http://github.com/imathis/octopress
