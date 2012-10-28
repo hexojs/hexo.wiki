@@ -44,3 +44,7 @@
 - [hexo-renderer-haml](https://github.com/tommy351/hexo-plugins/tree/master/renderer/haml) - Haml
 - [hexo-renderer-jade](https://github.com/tommy351/hexo-plugins/tree/master/renderer/jade) - Jade
 - [hexo-renderer-less](https://github.com/tommy351/hexo-plugins/tree/master/renderer/less) - Less
+
+## Development
+
+Check [documentation](Development) to learn how to make a plugin.
