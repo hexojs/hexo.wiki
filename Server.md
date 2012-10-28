@@ -8,6 +8,19 @@ Execute the following command to start server:
 hexo server
 ```
 
+### Logger
+
+Edit `_config.yml` to enable logger.
+
+```
+logger: true
+logger_format:
+```
+
+You can change how logger displays by edit `logger_format`.
+
+Reference: <http://www.senchalabs.org/connect/logger.html>
+
 ## Pow
 
 Hexo also supports [Pow](http://pow.cx/).
