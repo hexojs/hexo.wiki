@@ -1,48 +1,56 @@
 - Display current version of Hexo
 
-	```
-	hexo -v
-	hexo version
-	```
-	
+  ```
+  hexo -v
+  hexo --version
+  hexo ver  
+  hexo version
+  ```
+  
 - Setup your site (If `<folder>` is not defined, Hexo will setup in current directory)
 
-	```
-	hexo init <folder>
-	```
-	
+  ```
+  hexo init <folder>
+  ```
+
+- Display configuration
+
+  ```
+  hexo config
+  ```
+  
 - Run server (`Ctrl+C` to stop)
 
-	```
-	hexo server
-	```
-	
+  ```
+  hexo server
+  ```
+  
 - Generate static files
 
-	```
-	hexo generate
-	```
-	
+  ```
+  hexo generate
+  ```
+  
 - Deploy
 
-	```
-	hexo deploy
-	```
-	
-- Setup deployment (`<branch>` is optional, default is `master`. If `<repository>` is [GitHub Pages](http://pages.github.com/), `<branch>` will be `gh-pages`. You can changed `<branch>` in `_config.yml` after setup is complete.)
+  ```
+  hexo deploy
+  ```
+  
+- Setup deployment ([Reference](Deploy))
 
-	```
-	hexo setup_deploy <repository> <branch>
-	```
-	
+  ```
+  hexo setup_deploy
+  ```
+  
 - Create a new post
 
-	```
-	hexo new_post <title>
-	```
-	
+  ```
+  hexo new_post <title>
+  ```
+  
 - Create a new page
 
-	```
-	hexo new_page <title>
-	```
+  ```
+  hexo new_page <title>
+  ```
