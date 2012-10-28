@@ -44,7 +44,7 @@ Reference [GitHub Pages](https://help.github.com/articles/setting-up-a-custom-do
 
 ## Heroku
 
-### Config
+### Configure
 
 Edit `_config.yml` to configure.
 
