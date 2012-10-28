@@ -9,14 +9,15 @@ hexo init <folder>
 Then Hexo will create the structure like this:
 
 ```
-.
+|-- .gitignore
 |-- _config.yml
 |-- package.json
 |-- source
 |   |-- _posts
-|   `-- _stash
-`-- themes
-    `-- light
+        |-- _hello-world.md
+|   |-- _drafts
+|-- themes
+    |-- light
 ```
 
 ### _config.yml
