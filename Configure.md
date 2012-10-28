@@ -54,7 +54,7 @@ Hexo uses [Moment.js](http://momentjs.com/) to parse and display date. Reference
 
 ### Deployment
 
-Reference [documentation](/Deployment) for more info.
+Reference [documentation](Deploy) for more info.
 
 - `type` - Type of deployment
 
