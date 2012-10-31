@@ -151,13 +151,13 @@ Clear all HTML tags in content.
 Input:
 
 ```
-<%- strip('<h1>I'm a title.</h1>') %>
+<%- strip('<h1>H1 Title</h1>') %>
 ```
 
 Output:
 
 ```
-I'm a title.
+H1 Title
 ```
 
 ### partial
