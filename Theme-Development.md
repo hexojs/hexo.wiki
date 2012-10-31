@@ -25,7 +25,7 @@ Basic layouts:
 
 ### source
 
-Source files folder. The files in this folder will be rendered and copied to `public` folder when installing. (Files or folders whose name started with `.` or `_` won't be copied)
+Source files folder. The files in this folder will be rendered and copied to `public` folder when installing. (Files or folders whose name started with `.` or `_` won't be processed.)
 
 ## Variable
 
