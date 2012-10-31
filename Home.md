@@ -13,6 +13,7 @@ Hexo is a simple and fast blog framework. Don't forget to read the documentation
 - [Server](wiki/Server)
 - [Permalink](wiki/Permalink)
 - [CLI](wiki/CLI)
+- [Tags](wiki/Tags)
 
 ## Extension
 
