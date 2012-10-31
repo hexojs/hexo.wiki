@@ -4,9 +4,9 @@ Hexo ports some plugins from [Octopress]. So you can use the following plugins a
 
 ### Syntax
 
-  {% blockquote [author[, source]] [link] [source_link_title] %}
-  content
-  {% endblockquote %}
+    {% blockquote [author[, source]] [link] [source_link_title] %}
+    content
+    {% endblockquote %}
 
 **Alias**: `quote`
 
@@ -14,9 +14,9 @@ Hexo ports some plugins from [Octopress]. So you can use the following plugins a
 
 ### Syntax
 
-  {% codeblock [title] [lang:language] [url] [link text] %}
-  content
-  {% endcodeblock %}
+    {% codeblock [title] [lang:language] [url] [link text] %}
+    content
+    {% endcodeblock %}
 
 **Alias**: `code`
 
@@ -24,32 +24,32 @@ Hexo ports some plugins from [Octopress]. So you can use the following plugins a
 
 ### Syntax
 
-  {% pullquote [class_name] %}
-  content
-  {% endpullquote %}
+    {% pullquote [class_name] %}
+    content
+    {% endpullquote %}
 
 ## jsFiddle
 
 ### Syntax
 
-  {% jsfiddle shorttag [tabs] [skin] [width] [height] %}
+    {% jsfiddle shorttag [tabs] [skin] [width] [height] %}
 
 ## Gist Tag
 
 ### Syntax
 
-  {% gist gist_id [filename] %}
+    {% gist gist_id [filename] %}
 
 ## Youtube
 
 ### Syntax
 
-  {% youtube video_id %}
+    {% youtube video_id %}
 
 ## Vimeo
 
 ### Syntax
 
-  {% vimeo video_id %}
+    {% vimeo video_id %}
 
 [Octopress]: http://octopress.org/
