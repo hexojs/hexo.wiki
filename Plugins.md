@@ -102,7 +102,7 @@ Console allows you to execute commands in command-line interface (CLI).
 <a id="development"></a>
 ## Development
 
-Reference [plugin development](../docs/plugin-development.html) for more info.
+Reference [plugin development](http://zespia.tw/hexo/docs/plugin-development.html) for more info.
 
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
 [hexo-generator-sitemap]: https://github.com/tommy351/hexo-plugins/tree/master/generator/sitemap
