@@ -1,50 +1,112 @@
-## Commands
+## Contents
 
-- Install
+- [Usage](#usage)
+- [Generator](#generator)
+- [Renderer](#renderer)
+- [Helper](#helper)
+- [Deployer](#deployer)
+- [Processor](#processor)
+- [Tag](#tag)
+- [Console](#console)
+- [Development](#development)
 
-  ```
-  npm install <plugin-name>
-  ```
+<a id="usage"></a>
+## Usage
 
-  Edit `_config.yml` to enable the plugin.
+### Install
 
-  ```
-  plugins:
-  - <plugin-name>
-  ```
+Execute the following command.
 
-- Update
+```
+npm install <plugin-name>
+```
 
-  ```
-  npm update
-  ```
+### Enable
 
-- Uninstall
+Add plugin name to `plugins` in `_config.yml`.
 
-  ```
-  npm uninstall <plugin-name>
-  ```
+``` yaml
+plugins:
+- plugin-one
+- plugin-name
+```
 
-- List
+### Disable
 
-  ```
-  npm list
-  ```
+Remove plugin name from `plugins` in `_config.yml`.
 
-## List
+``` yaml
+plugins:
+- plugin-one
+```
 
-### Generators
+### Update
 
-- [hexo-generator-feed](https://github.com/tommy351/hexo-plugins/tree/master/generator/feed) - RSS Feed
-- [hexo-generator-sitemap](https://github.com/tommy351/hexo-plugins/tree/master/generator/sitemap) - Sitemap
+Execute the following command.
 
-### Renderers
+``` bash
+npm update
+```
 
-- [hexo-renderer-coffeescript](https://github.com/tommy351/hexo-plugins/tree/master/renderer/coffeescript) - CoffeeScript
-- [hexo-renderer-haml](https://github.com/tommy351/hexo-plugins/tree/master/renderer/haml) - Haml
-- [hexo-renderer-jade](https://github.com/tommy351/hexo-plugins/tree/master/renderer/jade) - Jade
-- [hexo-renderer-less](https://github.com/tommy351/hexo-plugins/tree/master/renderer/less) - Less
+### Uninstall
 
+Execute the following command. Don't forget to disable the plugin before uninstalling.
+
+``` bash
+npm uninstall <plugin-name>
+```
+
+<a id="generator"></a>
+## Generator
+
+Generator is used to generate static files.
+
+- [hexo-generator-feed] - RSS Feed
+- [hexo-generator-sitemap] - Sitemap
+
+<a id="renderer"></a>
+## Renderer
+
+Renderer is used to process specific files.
+
+- [hexo-renderer-coffeescript] - CoffeeScript
+- [hexo-renderer-haml] - Haml
+- [hexo-renderer-jade] - Jade
+- [hexo-renderer-less] - Less
+
+<a id="helper"></a>
+## Helper
+
+Helper is the function used in articles.
+
+<a id="deployer"></a>
+## Deployer
+
+Deployer is used to deploy.
+
+<a id="processor"></a>
+## Processor
+
+Processor is used to process source files.
+
+<a id="tag"></a>
+## Tag
+
+Tag is the function used in articles.
+
+<a id="console"></a>
+## Console
+
+Console allows you to execute commands in command-line interface (CLI).
+
+<a id="development"></a>
 ## Development
 
-Check [documentation](Development) to learn how to make a plugin.
+Reference [plugin development](../docs/plugin-development.html) for more info.
+
+[hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
+[hexo-generator-sitemap]: https://github.com/tommy351/hexo-plugins/tree/master/generator/sitemap
+[hexo-renderer-coffeescript]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/coffeescript
+[hexo-renderer-haml]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/haml
+[hexo-renderer-jade]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/jade
+[hexo-renderer-less]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/less
