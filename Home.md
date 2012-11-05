@@ -1,29 +1,7 @@
-Hexo is a simple and fast blog framework. Don't forget to read the documentation before you use. If you have any problem, [send an issue](issues) or [make a pull request](pulls).
+Hexo is a fast, simple & powerful blog framework. Don't forget to read the [documentation][1] before you use. If you have any problem, [send an issue](issues) or [make a pull request](pulls).
 
-## Getting Started
+- [Documentation][1]
+- [Plugin List](wiki/Plugins)
+- [Theme List](wiki/Themes)
 
-- [Install](wiki/Install)
-- [Setup](wiki/Setup)
-- [Configure](wiki/Configure)
-- [Deploy](wiki/Deploy)
-
-## Usage
-
-- [Basics](wiki/Basics)
-- [Tags](wiki/Tags)
-- [Server](wiki/Server)
-- [Permalink](wiki/Permalink)
-- [CLI](wiki/CLI)
-
-## Extension
-
-- [Plugin](wiki/Plugins)
-- [Theme](wiki/Themes)
-
-## Development
-
-- [Plugin](wiki/Plugin-Development)
-- [Theme](wiki/Theme-Development)
-
-[Jekyll]: https://github.com/mojombo/jekyll
-[Octopress]: http://github.com/imathis/octopress
+[1]: http://zespia.tw/hexo/docs/
