@@ -1,5 +1,4 @@
-<!--
-## 0.1.9 (2011-12-06)
+## 0.1.9 (2011-12-07)
 
 - Added `-t`, `--theme` for ignoring theme installation when generating.
 
@@ -11,7 +10,7 @@
 - Fixed "permalink" parameter of articles
 
 **New theme**: [Phase](https://github.com/tommy351/hexo-theme-phase)
--->
+
 ## 0.1.8 (2011-12-04)
 
 - Use [Stream](http://nodejs.org/api/stream.html) to copy files - faster generating speed!
