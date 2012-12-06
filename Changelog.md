@@ -13,7 +13,7 @@
 
 ## 0.1.8 (2011-12-04)
 
-- Use [Stream](nodejs.org/api/stream.html) to copy files - faster generating speed!
+- Use [Stream](http://nodejs.org/api/stream.html) to copy files - faster generating speed!
 - Not to load plugins twice
 - Added **Safe Mode** to ignore plugins. Added `--safe` in command like this.
 
