@@ -5,6 +5,6 @@ Hexo is a fast, simple & powerful blog framework. Don't forget to read the [docu
 - [Roadmap](wiki/Roadmap)
 - [Plugin List](wiki/Plugins)
 - [Theme List](wiki/Themes)
-- [Translation](wiki/Translation)
+- [Translations](wiki/Translations)
 
 [1]: http://zespia.tw/hexo/docs/
