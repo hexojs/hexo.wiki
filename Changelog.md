@@ -1,3 +1,8 @@
+## 0.1.11 (2011-12-07)
+
+- Fixed deployment didn't commit deleted files
+- Fixed files in source folder didn't copied to public folder
+
 ## 0.1.9 (2011-12-07)
 
 - Added `-t`, `--theme` for ignoring theme installation when generating.
