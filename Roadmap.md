@@ -37,7 +37,7 @@ Hexo can deploy to GitHub and Heroku now. It still needs more deployment options
 
 ## More migration options
 
-Hexo can migrate from Jekyll/Octopress and RSS now. It still needs more migration options...
+Hexo can migrate from Jekyll/Octopress, RSS and WordPress now. It still needs more migration options...
 
 - Blogger
 - Tumblr
