@@ -8,6 +8,7 @@
 - [Processor](#processor)
 - [Tag](#tag)
 - [Console](#console)
+- [Migrator](#migrator)
 - [Development](#development)
 
 <a id="usage"></a>
@@ -17,15 +18,15 @@
 
 Execute the following command.
 
-```
-npm install <plugin-name>
+``` bash
+npm install <plugin-name> --save
 ```
 
 ### Enable
 
 Add plugin name to `plugins` in `_config.yml`.
 
-``` yaml
+``` plain
 plugins:
 - plugin-one
 - plugin-name
@@ -35,7 +36,7 @@ plugins:
 
 Remove plugin name from `plugins` in `_config.yml`.
 
-``` yaml
+``` plain
 plugins:
 - plugin-one
 ```
@@ -99,10 +100,20 @@ Tag is the function used in articles.
 
 Console allows you to execute commands in command-line interface (CLI).
 
+<a id="migrator"></a>
+## Migrator
+
+Migrator helps you migrate from other system easily.
+
+- [hexo-migrator-rss] - RSS
+- [hexo-migrator-wordpress] - WordPress
+
 <a id="development"></a>
 ## Development
 
-Reference [plugin development](http://zespia.tw/hexo/docs/plugin-development.html) for more info.
+Reference [plugin development](../docs/plugin-development.html) for more info.
+
+If you wanna your plugin listed in this page. Please add it to the [wiki].
 
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
 [hexo-generator-sitemap]: https://github.com/tommy351/hexo-plugins/tree/master/generator/sitemap
@@ -110,3 +121,6 @@ Reference [plugin development](http://zespia.tw/hexo/docs/plugin-development.htm
 [hexo-renderer-haml]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/haml
 [hexo-renderer-jade]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/jade
 [hexo-renderer-less]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/less
+[hexo-migrator-rss]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/rss
+[hexo-migrator-wordpress]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/wordpress
+[wiki]: https://github.com/tommy351/hexo/wiki/Plugins
