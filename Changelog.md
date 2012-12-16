@@ -1,9 +1,14 @@
+## 0.2.1 (2011-12-16)
+
+- Use [yamljs](https://github.com/jeremyfa/yaml.js) to parse YAML ([Issue #13])
+- Only load plugins in initialized folders
+
 ## 0.2.0 (2011-12-16)
 
 - Added [img](http://octopress.org/docs/plugins/image-tag/) tag ported from [Octopress](http://octopress.org/) ([Issue #8])
 - Added rsync deployer (not tested yet, report your issue [here][Issue #9]) ([Issue #9])
 - Added i18n support
-- Use [js-yaml](https://github.com/nodeca/js-yaml) to parse YAML
+- ~~Use [js-yaml](https://github.com/nodeca/js-yaml) to parse YAML~~
 - Optimize generating speed
 - Fixed bugs
 
@@ -97,5 +102,6 @@ git pull
 [Issue #7]: https://github.com/tommy351/hexo/issues/7
 [Issue #8]: https://github.com/tommy351/hexo/issues/8
 [Issue #9]: https://github.com/tommy351/hexo/issues/9
+[Issue #13]: https://github.com/tommy351/hexo/issues/13
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
