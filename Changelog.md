@@ -1,3 +1,14 @@
+## 0.2.0 (2011-12-16)
+
+- Added [img](http://octopress.org/docs/plugins/image-tag/) tag ported from [Octopress](http://octopress.org/) ([Issue #8])
+- Added rsync deployer (not tested yet, report your issue [here][Issue #9]) ([Issue #9])
+- Added i18n support
+- Use [js-yaml](https://github.com/nodeca/js-yaml) to parse YAML
+- Optimize generating speed
+- Fixed bugs
+
+[Light] & [Phase] also updated for i18n.
+
 ## 0.1.11 (2011-12-07)
 
 - Fixed deployment didn't commit deleted files
@@ -14,7 +25,7 @@
 - Optimize generating speed
 - Fixed "permalink" parameter of articles
 
-**New theme**: [Phase](https://github.com/tommy351/hexo-theme-phase)
+**New theme**: [Phase]
 
 ## 0.1.8 (2011-12-04)
 
@@ -37,7 +48,7 @@
 
 - Expose `render` function
 - Added `env` variable to global variable
-- API updated: ([Issue #7](https://github.com/tommy351/hexo/issues/7))
+- API updated: ([Issue #7])
   - `page.source` - Path of source file of post
   - `page.path` - Relative path of post
   - `page.permalink` - Permalink of post
@@ -55,13 +66,13 @@ git pull
 
 ## 0.1.6 (2011-11-18)
 
-- Update Hexo and Light theme to fix link/photo layout ([Issue #6](https://github.com/tommy351/hexo/issues/6))
+- Update Hexo and Light theme to fix link/photo layout ([Issue #6])
 - Layout fallback
 
 ## 0.1.5 (2011-11-15)
 
 - Added [Migrator plugin](http://zespia.tw/hexo/docs/migrate.html)
-- Ignore global configuration when users set `permalink`, `updated` in articles ([Issue #5](https://github.com/tommy351/hexo/issues/5))
+- Ignore global configuration when users set `permalink`, `updated` in articles ([Issue #5])
 - Load plugins when initializing
 
 ## 0.1.4 (2012-11-12)
@@ -73,8 +84,18 @@ git pull
 	- Add `/` to the end of permalink automatically
 	- `.htm` or `.html` are now available for permalink
 	- Use default configuration when undefined
-- Fixed Gist file ([Issue #3](https://github.com/tommy351/hexo/pull/3), thanks to [dca](https://github.com/dca))
+- Fixed Gist file ([Issue #3], thanks to [dca](https://github.com/dca))
 
 ## 0.1.3 (2012-11-05)
 
-- Fixed error occurred when initializing ([Issue #1](https://github.com/tommy351/hexo/issues/1))
+- Fixed error occurred when initializing ([Issue #1])
+
+[Issue #1]: https://github.com/tommy351/hexo/issues/1
+[Issue #3]: https://github.com/tommy351/hexo/issues/3
+[Issue #5]: https://github.com/tommy351/hexo/issues/5
+[Issue #6]: https://github.com/tommy351/hexo/issues/6
+[Issue #7]: https://github.com/tommy351/hexo/issues/7
+[Issue #8]: https://github.com/tommy351/hexo/issues/8
+[Issue #9]: https://github.com/tommy351/hexo/issues/9
+[Light]: https://github.com/tommy351/hexo-theme-light
+[Phase]: https://github.com/tommy351/hexo-theme-phase
