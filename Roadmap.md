@@ -14,18 +14,6 @@ Preview the site without generating static files. It's hard to implement too.
 hexo preview
 ```
 
-## i18n
-
-I have done a draft [i18n module](https://github.com/tommy351/hexo/commit/8a328ea6a44b9a7ee0cf8424e4b39fa6f306fa8e). The following is the API I thought. It'll be used in themes and plugins.
-
-```
-// Register namespace
-var i18n = hexo.i18n.register('namespace', ...);
-
-// Get content
-i18n['something'];
-```
-
 ## More deployment options
 
 Hexo can deploy to GitHub and Heroku now. It still needs more deployment options...
