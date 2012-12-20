@@ -1,5 +1,4 @@
-<!--
-## 0.3.0 (2011-12-)
+## 0.3.0 (2011-12-20) **End of World Edition**
 
 - Added **preview** for seeing your site without generating static files (can't watch file changes for now)
 
@@ -15,7 +14,7 @@
 
 - Replace EOL with `\n` when reading files to prevent parsing error on Windows ([Issue #14])
 - Use [graceful-fs](https://github.com/isaacs/node-graceful-fs) to prevent EMFILE error ([Issue #15])
--->
+
 ## 0.2.1 (2011-12-16)
 
 - Use [yamljs](https://github.com/jeremyfa/yaml.js) to parse YAML ([Issue #13])
