@@ -1,7 +1,5 @@
 ## 0.3.0 (2011-12-20)
 
-**End of World Edition**
-
 - Added **preview** for seeing your site without generating static files (can't watch file changes for now)
 
   ```
