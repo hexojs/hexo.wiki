@@ -1,5 +1,6 @@
 ## 0.3.0 (2011-12-20)
 
+- New router system
 - Added **preview** for seeing your site without generating static files (can't watch file changes for now)
 
   ```
@@ -14,6 +15,8 @@
 
 - Replace EOL with `\n` when reading files to prevent parsing error on Windows ([Issue #14])
 - Use [graceful-fs](https://github.com/isaacs/node-graceful-fs) to prevent EMFILE error ([Issue #15])
+
+[hexo-generator-feed] & [hexo-generator-sitemap] also updated for new router system.
 
 ## 0.2.1 (2011-12-16)
 
@@ -124,3 +127,5 @@ git pull
 [Issue #15]: https://github.com/tommy351/hexo/issues/15
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
+[hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
+[hexo-generator-sitemap]: https://github.com/tommy351/hexo-plugins/tree/master/generator/sitemap
