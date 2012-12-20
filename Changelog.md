@@ -16,7 +16,7 @@
 - Replace EOL with `\n` when reading files to prevent parsing error on Windows ([Issue #14])
 - Use [graceful-fs](https://github.com/isaacs/node-graceful-fs) to prevent EMFILE error ([Issue #15])
 
-[hexo-generator-feed] & [hexo-generator-sitemap] also updated for new router system.
+[hexo-generator-feed] & [hexo-generator-sitemap] also updated for the new router system.
 
 ## 0.2.1 (2011-12-16)
 
