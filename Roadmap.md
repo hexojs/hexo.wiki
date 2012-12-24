@@ -3,15 +3,8 @@
 Auto detect source file changes so you don't have execute `hexo generate` every time. It's hard to detect what thing needs to regenerate. I am still finding a way to solve it.
 
 ```
-hexo watch
-```
-
-## Preview
-
-Preview the site without generating static files. It's hard to implement too.
-
-```
-hexo preview
+hexo generate -w
+hexo generate --watch
 ```
 
 ## More deployment options
