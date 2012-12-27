@@ -4,7 +4,7 @@
 - Image Tag: Detect URL started with `/` [#18]
 - Fixed [#16], [#20]
 - Added `new_post_name` setting for file name of the new post [#19]
-- Transform title into lower case and transform spaces in it into dash.
+- Transform title into lower case and transform spaces in it into dash. (`hexo new_post Test Post`→`source/_posts/test-post.md`)
 
 ###new_post_name
 
