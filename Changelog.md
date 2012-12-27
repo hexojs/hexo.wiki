@@ -1,3 +1,20 @@
+## 0.3.2 (2011-12-27)
+
+- Queue generating (Max 1024 files at the same time) [#17]
+- Image Tag: Detect URL started with `/` [#18]
+- Fixed [#16], [#20]
+- Added `new_post_name` setting for file name of the new post [#19]
+- Transform title into lower case and transform spaces in it into dash.
+
+###new_post_name
+
+- **:year** - Published year of the post (4-digit)
+- **:month** - Published month of the post (2-digit)
+- **:day** - Published date of the post (2-digit)
+- **:title** - Post name
+
+Default is `:title.md`. Octopress style is `:year-:month-:day-:title.md`.
+
 ## 0.3.0 (2011-12-20)
 
 - New router system
@@ -13,8 +30,8 @@
   hexo routes
   ```
 
-- Replace EOL with `\n` when reading files to prevent parsing error on Windows [#14]
-- Use [graceful-fs](https://github.com/isaacs/node-graceful-fs) to prevent EMFILE error [#15]
+- Replace EOL with `\n` when reading files to avoid parsing error on Windows [#14]
+- Use [graceful-fs](https://github.com/isaacs/node-graceful-fs) to avoid EMFILE error [#15]
 
 [hexo-generator-feed] & [hexo-generator-sitemap] also updated for the new router system.
 
@@ -125,6 +142,11 @@ git pull
 [#13]: https://github.com/tommy351/hexo/issues/13
 [#14]: https://github.com/tommy351/hexo/issues/14
 [#15]: https://github.com/tommy351/hexo/issues/15
+[#16]: https://github.com/tommy351/hexo/issues/16
+[#17]: https://github.com/tommy351/hexo/issues/17
+[#18]: https://github.com/tommy351/hexo/issues/18
+[#19]: https://github.com/tommy351/hexo/issues/19
+[#20]: https://github.com/tommy351/hexo/issues/20
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
