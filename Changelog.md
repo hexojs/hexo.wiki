@@ -13,20 +13,20 @@
   hexo routes
   ```
 
-- Replace EOL with `\n` when reading files to prevent parsing error on Windows ([Issue #14])
-- Use [graceful-fs](https://github.com/isaacs/node-graceful-fs) to prevent EMFILE error ([Issue #15])
+- Replace EOL with `\n` when reading files to prevent parsing error on Windows [#14]
+- Use [graceful-fs](https://github.com/isaacs/node-graceful-fs) to prevent EMFILE error [#15]
 
 [hexo-generator-feed] & [hexo-generator-sitemap] also updated for the new router system.
 
 ## 0.2.1 (2011-12-16)
 
-- Use [yamljs](https://github.com/jeremyfa/yaml.js) to parse YAML ([Issue #13])
+- Use [yamljs](https://github.com/jeremyfa/yaml.js) to parse YAML [#13]
 - Only load plugins in initialized folders
 
 ## 0.2.0 (2011-12-16)
 
-- Added [img](http://octopress.org/docs/plugins/image-tag/) tag ported from [Octopress](http://octopress.org/) ([Issue #8])
-- Added rsync deployer (not tested yet, report your issue [here][Issue #9]) ([Issue #9])
+- Added [img](http://octopress.org/docs/plugins/image-tag/) tag ported from [Octopress](http://octopress.org/) [#8]
+- Added rsync deployer (not tested yet, report your issue [here][#9]) [#9]
 - Added i18n support
 - ~~Use [js-yaml](https://github.com/nodeca/js-yaml) to parse YAML~~
 - Optimize generating speed
@@ -73,7 +73,7 @@
 
 - Expose `render` function
 - Added `env` variable to global variable
-- API updated: ([Issue #7])
+- API updated: [#7]
   - `page.source` - Path of source file of post
   - `page.path` - Relative path of post
   - `page.permalink` - Permalink of post
@@ -91,13 +91,13 @@ git pull
 
 ## 0.1.6 (2011-11-18)
 
-- Update Hexo and Light theme to fix link/photo layout ([Issue #6])
+- Update Hexo and Light theme to fix link/photo layout [#6]
 - Layout fallback
 
 ## 0.1.5 (2011-11-15)
 
 - Added [Migrator plugin](http://zespia.tw/hexo/docs/migrate.html)
-- Ignore global configuration when users set `permalink`, `updated` in articles ([Issue #5])
+- Ignore global configuration when users set `permalink`, `updated` in articles [#5]
 - Load plugins when initializing
 
 ## 0.1.4 (2012-11-12)
@@ -109,22 +109,22 @@ git pull
 	- Add `/` to the end of permalink automatically
 	- `.htm` or `.html` are now available for permalink
 	- Use default configuration when undefined
-- Fixed Gist file ([Issue #3], thanks to [dca](https://github.com/dca))
+- Fixed Gist file [#3]
 
 ## 0.1.3 (2012-11-05)
 
-- Fixed error occurred when initializing ([Issue #1])
+- Fixed error occurred when initializing [#1]
 
-[Issue #1]: https://github.com/tommy351/hexo/issues/1
-[Issue #3]: https://github.com/tommy351/hexo/issues/3
-[Issue #5]: https://github.com/tommy351/hexo/issues/5
-[Issue #6]: https://github.com/tommy351/hexo/issues/6
-[Issue #7]: https://github.com/tommy351/hexo/issues/7
-[Issue #8]: https://github.com/tommy351/hexo/issues/8
-[Issue #9]: https://github.com/tommy351/hexo/issues/9
-[Issue #13]: https://github.com/tommy351/hexo/issues/13
-[Issue #14]: https://github.com/tommy351/hexo/issues/14
-[Issue #15]: https://github.com/tommy351/hexo/issues/15
+[#1]: https://github.com/tommy351/hexo/issues/1
+[#3]: https://github.com/tommy351/hexo/issues/3
+[#5]: https://github.com/tommy351/hexo/issues/5
+[#6]: https://github.com/tommy351/hexo/issues/6
+[#7]: https://github.com/tommy351/hexo/issues/7
+[#8]: https://github.com/tommy351/hexo/issues/8
+[#9]: https://github.com/tommy351/hexo/issues/9
+[#13]: https://github.com/tommy351/hexo/issues/13
+[#14]: https://github.com/tommy351/hexo/issues/14
+[#15]: https://github.com/tommy351/hexo/issues/15
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
