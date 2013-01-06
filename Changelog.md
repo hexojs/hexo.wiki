@@ -1,3 +1,34 @@
+<!--
+## 0.4.0 (2013-01-06)
+
+- **Events**
+- **Filters**
+- **Scripts**
+- **New helpers**: render, partial, gravatar
+- **New renderer**: Discount
+- **Debug Mode**
+
+  ```
+  hexo --debug
+  ```
+
+- Added highlight settings
+
+  ```
+  highlight:
+    enable: true
+    backtick_code_block: true
+    line_number: true
+  ```
+
+- Added `permalink` and `path` properties in every page
+- Added `base` properties in paginator class
+- Make some variables readonly
+- Escape contents in `<notextile>` tags
+- Fixed rsync deployer [#24]
+- Fixed bugs of backtick code block
+-->
+
 ## 0.3.2 (2012-12-27)
 
 - Queue generating (Max 1024 files at the same time) [#17]
