@@ -1,4 +1,4 @@
-## 0.3.2 (2011-12-27)
+## 0.3.2 (2012-12-27)
 
 - Queue generating (Max 1024 files at the same time) [#17]
 - Image Tag: Detect URL started with `/` [#18]
@@ -15,7 +15,7 @@
 
 Default is `:title.md`. Octopress style is `:year-:month-:day-:title.md`.
 
-## 0.3.0 (2011-12-20)
+## 0.3.0 (2012-12-20)
 
 - New router system
 - Added **preview** for seeing your site without generating static files (can't watch file changes for now)
@@ -35,12 +35,12 @@ Default is `:title.md`. Octopress style is `:year-:month-:day-:title.md`.
 
 [hexo-generator-feed] & [hexo-generator-sitemap] also updated for the new router system.
 
-## 0.2.1 (2011-12-16)
+## 0.2.1 (2012-12-16)
 
 - Use [yamljs](https://github.com/jeremyfa/yaml.js) to parse YAML [#13]
 - Only load plugins in initialized folders
 
-## 0.2.0 (2011-12-16)
+## 0.2.0 (2012-12-16)
 
 - Added [img](http://octopress.org/docs/plugins/image-tag/) tag ported from [Octopress](http://octopress.org/) [#8]
 - Added rsync deployer (not tested yet, report your issue [here][#9]) [#9]
@@ -51,12 +51,12 @@ Default is `:title.md`. Octopress style is `:year-:month-:day-:title.md`.
 
 [Light] & [Phase] also updated for i18n.
 
-## 0.1.11 (2011-12-07)
+## 0.1.11 (2012-12-07)
 
 - Fixed deployment didn't commit deleted files
 - Fixed files in source folder didn't copied to public folder
 
-## 0.1.9 (2011-12-07)
+## 0.1.9 (2012-12-07)
 
 - Added `-t`, `--theme` for ignoring theme installation when generating.
 
@@ -69,7 +69,7 @@ Default is `:title.md`. Octopress style is `:year-:month-:day-:title.md`.
 
 **New theme**: [Phase]
 
-## 0.1.8 (2011-12-04)
+## 0.1.8 (2012-12-04)
 
 - Use [Stream](http://nodejs.org/api/stream.html) to copy files - faster generating speed!
 - Not to load plugins twice
@@ -86,7 +86,7 @@ Default is `:title.md`. Octopress style is `:year-:month-:day-:title.md`.
   ```
 
 
-## 0.1.7 (2011-12-02)
+## 0.1.7 (2012-12-02)
 
 - Expose `render` function
 - Added `env` variable to global variable
@@ -106,12 +106,12 @@ cd themes/light
 git pull
 ```
 
-## 0.1.6 (2011-11-18)
+## 0.1.6 (2012-11-18)
 
 - Update Hexo and Light theme to fix link/photo layout [#6]
 - Layout fallback
 
-## 0.1.5 (2011-11-15)
+## 0.1.5 (2012-11-15)
 
 - Added [Migrator plugin](http://zespia.tw/hexo/docs/migrate.html)
 - Ignore global configuration when users set `permalink`, `updated` in articles [#5]
