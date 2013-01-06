@@ -1,11 +1,10 @@
-<!--
 ## 0.4.0 (2013-01-06)
 
-- **Events**
+- **[Events](http://zespia.tw/hexo/docs/events.html)**
 - **Filters**
-- **Scripts**
-- **New helpers**: render, partial, gravatar
-- **New renderer**: Discount
+- **[Scripts](http://zespia.tw/hexo/docs/scripts.html)**
+- **[New helpers](http://zespia.tw/hexo/docs/helpers.html)**: render, partial, gravatar
+- **New renderer**: [Discount](https://github.com/tommy351/hexo-plugins/tree/master/renderer/discount)
 - **Debug Mode**
 
   ```
@@ -28,7 +27,6 @@
 - Clear old static files while generating new static files
 - Fixed rsync deployer [#24]
 - Fixed bugs of backtick code block
--->
 
 ## 0.3.2 (2012-12-27)
 
@@ -179,6 +177,7 @@ git pull
 [#18]: https://github.com/tommy351/hexo/issues/18
 [#19]: https://github.com/tommy351/hexo/issues/19
 [#20]: https://github.com/tommy351/hexo/issues/20
+[#24]: https://github.com/tommy351/hexo/issues/24
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
