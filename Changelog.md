@@ -25,6 +25,7 @@
 - Added `base` properties in paginator class
 - Make some variables readonly
 - Escape contents in `<notextile>` tags
+- Clear old static files while generating new static files
 - Fixed rsync deployer [#24]
 - Fixed bugs of backtick code block
 -->
