@@ -1,17 +1,3 @@
-## Contents
-
-- [Usage](#usage)
-- [Generator](#generator)
-- [Renderer](#renderer)
-- [Helper](#helper)
-- [Deployer](#deployer)
-- [Processor](#processor)
-- [Tag](#tag)
-- [Console](#console)
-- [Migrator](#migrator)
-- [Development](#development)
-
-<a id="usage"></a>
 ## Usage
 
 ### Install
@@ -57,7 +43,6 @@ Execute the following command. Don't forget to disable the plugin before uninsta
 npm uninstall <plugin-name>
 ```
 
-<a id="generator"></a>
 ## Generator
 
 Generator is used to generate static files.
@@ -75,32 +60,6 @@ Renderer is used to process specific files.
 - [hexo-renderer-jade] - Jade
 - [hexo-renderer-less] - Less
 
-<a id="helper"></a>
-## Helper
-
-Helper is the function used in articles.
-
-<a id="deployer"></a>
-## Deployer
-
-Deployer is used to deploy.
-
-<a id="processor"></a>
-## Processor
-
-Processor is used to process source files.
-
-<a id="tag"></a>
-## Tag
-
-Tag is the function used in articles.
-
-<a id="console"></a>
-## Console
-
-Console allows you to execute commands in command-line interface (CLI).
-
-<a id="migrator"></a>
 ## Migrator
 
 Migrator helps you migrate from other system easily.
@@ -108,7 +67,6 @@ Migrator helps you migrate from other system easily.
 - [hexo-migrator-rss] - RSS
 - [hexo-migrator-wordpress] - WordPress
 
-<a id="development"></a>
 ## Development
 
 Reference [plugin development](../docs/plugin-development.html) for more info.
