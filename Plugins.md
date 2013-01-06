@@ -56,6 +56,7 @@ Generator is used to generate static files.
 Renderer is used to process specific files.
 
 - [hexo-renderer-coffeescript] - CoffeeScript
+- [hexo-renderer-discount] - Discount
 - [hexo-renderer-haml] - Haml
 - [hexo-renderer-jade] - Jade
 - [hexo-renderer-less] - Less
@@ -81,4 +82,5 @@ If you wanna your plugin listed in this page. Please add it to the [wiki].
 [hexo-renderer-less]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/less
 [hexo-migrator-rss]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/rss
 [hexo-migrator-wordpress]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/wordpress
+[hexo-renderer-discount]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/discount
 [wiki]: https://github.com/tommy351/hexo/wiki/Plugins
