@@ -20,13 +20,39 @@
     line_number: true
   ```
 
-- Added `permalink` and `path` properties in every page
+- ~~Added `permalink` and `path` properties in every page~~
 - Added `base` properties in paginator class
 - Make some variables readonly
 - Escape contents in `<notextile>` tags
 - Clear old static files while generating new static files
 - Fixed rsync deployer [#24]
 - Fixed bugs of backtick code block
+
+### 0.4.1
+
+- Fixed backtick code block
+
+### 0.4.2
+
+- Fixed port support of rsync deployer [#24]
+
+### 0.4.3
+
+- Create public folder when initializing
+- Don't clear public folder if not exist
+- New console: render
+
+  ```
+  hexo render <source> <destination>
+  ```
+
+### 0.4.4
+
+- Don't add `permalink` and `path` properties in every page temporarily
+
+### 0.4.5
+
+- Fixed ignore theme installation
 
 ## 0.3.2 (2012-12-27)
 
