@@ -1,11 +1,15 @@
 ## Watch
 
-Auto detect source file changes so you don't have execute `hexo generate` every time. It's hard to detect what thing needs to regenerate. I am still finding a way to solve it.
+I'm working on this feature and hope it can release in 0.5.
 
 ```
 hexo generate -w
 hexo generate --watch
 ```
+
+### Known Issues
+
+- Error occurred when trying to edit files
 
 ## More deployment options
 
