@@ -55,7 +55,7 @@
   serverOn -> server
   ```
 
-- Fixed duplicated <pre><code> in backtick code block [#49]
+- Fixed duplicated `<pre><code>` in backtick code block [#49]
 - Decrease synchronized I/O to 512 [#45]
 - More detailed error infomation [#40]
 - Modified default format of articles [#47]
