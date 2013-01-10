@@ -2,6 +2,36 @@
 ## 0.5.0
 
 - **Scaffolds**
+- Merge `new_post` and `new_page` command to one command `new`
+
+  ```
+  hexo new [layout] <title>
+  ```
+
+  e.g.
+  
+  ```
+  hexo new "New Post"
+  hexo new page "New Page"
+  hexo new draft "New Draft"
+  ```
+
+- **New setting**: default_layout (`post` as default)
+- Escape reserved characters in filename
+- Rename automatically when the file already exists
+- Delete `-v`, `--version`, `ver` commands
+- Accept category settings in post
+
+  ``` yaml
+  # Split by slash
+  categories: foo/bar
+
+  # Or use an array
+  categories:
+  - foo
+  - bar
+  ```
+
 - **Server**: Redirect to root automatically
 
   e.g. root setting is `/child/`
