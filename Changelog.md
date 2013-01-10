@@ -1,7 +1,7 @@
 ## 0.5.0
 
 - **Scaffolds**
-- Merge `new_post` & `new_page` commands into one command **new**
+- Merge `new_post` & `new_page` commands into one command `new`
 
   ```
   hexo new [layout] <title>
