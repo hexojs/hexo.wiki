@@ -41,12 +41,24 @@
   ```
 
 - Server: Added **-p/--port** option for port setting
+- Colorize CLI with [colors](https://github.com/marak/colors.js/)
 - Parse command with [optimist](https://github.com/substack/node-optimist)
 - Fallback to installing local theme when failed to download theme by git
+- Replace all tabs with spaces before rendering YAML
 - Added some tests
+- Added some examples
+- Added `Route.clear()` for clear all routes
+- Events renamed
+
+  ```
+  previewOn -> preview
+  serverOn -> server
+  ```
+
+- Fixed duplicated <pre><code> in backtick code block [#49]
 - Decrease synchronized I/O to 512 [#45]
 - More detailed error infomation [#40]
-- Modified default format of article [#47]
+- Modified default format of articles [#47]
 
   Post, Draft: `post` as default layout. Comment enabled by default
 
@@ -276,6 +288,7 @@ git pull
 [#40]: https://github.com/tommy351/hexo/issues/40
 [#45]: https://github.com/tommy351/hexo/issues/45
 [#47]: https://github.com/tommy351/hexo/issues/47
+[#49]: https://github.com/tommy351/hexo/issues/49
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
