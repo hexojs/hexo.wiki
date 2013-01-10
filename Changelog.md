@@ -1,8 +1,7 @@
-<!--
 ## 0.5.0
 
 - **Scaffolds**
-- Merge `new_post` and `new_page` command to one command `new`
+- Merge `new_post` and `new_page` command to one command **new**
 
   ```
   hexo new [layout] <title>
@@ -10,7 +9,7 @@
 
   e.g.
   
-  ```
+  ``` bash
   hexo new "New Post"
   hexo new page "New Page"
   hexo new draft "New Draft"
@@ -27,6 +26,7 @@
   categories: foo/bar
 
   # Or use an array
+  categories: [foo, bar]
   categories:
   - foo
   - bar
@@ -40,10 +40,32 @@
   http://localhost:4000/ -> http://localhost:4000/child/ (302 redirect)
   ```
 
+- Server: Added **-p/--port** option for port setting
+- Parse command with [optimist](https://github.com/substack/node-optimist)
 - Fallback to installing local theme when failed to download theme by git
 - Added some tests
-- Decrease synchronized I/O to 512
--->
+- Decrease synchronized I/O to 512 [#45]
+- More detailed error infomation [#40]
+- Modified default format of article [#47]
+
+  Post, Draft: `post` as default layout. Comment enabled by default
+
+  ``` yaml
+  ---
+  title:
+  date:
+  tags:
+  ---
+  ```
+
+  Page: `page` as default layout. Commment enabled by default
+  
+  ``` yaml
+  ---
+  title:
+  date:
+  ---
+  ```
 
 ## 0.4.0 (2013-01-06)
 
@@ -251,6 +273,9 @@ git pull
 [#19]: https://github.com/tommy351/hexo/issues/19
 [#20]: https://github.com/tommy351/hexo/issues/20
 [#24]: https://github.com/tommy351/hexo/issues/24
+[#40]: https://github.com/tommy351/hexo/issues/40
+[#45]: https://github.com/tommy351/hexo/issues/45
+[#47]: https://github.com/tommy351/hexo/issues/47
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
