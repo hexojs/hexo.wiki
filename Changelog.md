@@ -1,3 +1,20 @@
+<!--
+## 0.5.0
+
+- **Scaffolds**
+- **Server**: Redirect to root automatically
+
+  e.g. root setting is `/child/`
+
+  ```
+  http://localhost:4000/ -> http://localhost:4000/child/ (302 redirect)
+  ```
+
+- Fallback to installing local theme when failed to download theme by git
+- Added some tests
+- Decrease synchronized I/O to 512
+-->
+
 ## 0.4.0 (2013-01-06)
 
 - **[Events](http://zespia.tw/hexo/docs/events.html)**
