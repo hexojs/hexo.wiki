@@ -3,6 +3,7 @@
 ### Article
 
 - **Scaffolds**: Template of new articles
+- Merge `newPost` & `newPage` events into one event `new`
 - Merge `new_post` & `new_page` commands into one command `new`
 
   ```
@@ -86,9 +87,8 @@
 ### Miscellaneous
 
 - Added some tests
-- Added some examples
 - Added `Route.clear()` to clear all routes
-- Fallback to local files when failed to download theme with git
+- Install theme with local files instead of git when initializing
 - Replace all tabs with spaces before rendering YAML
 - Events renamed
 
