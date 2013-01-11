@@ -73,6 +73,13 @@
   http://localhost:4000/ -> http://localhost:4000/child/ (302 redirect)
   ```
 
+- Events renamed
+
+  ```
+  previewOn -> preview
+  serverOn -> server
+  ```
+
 ### CLI
 
 - Delete `-v`, `--version`, `ver` commands
@@ -90,13 +97,6 @@
 - Added `Route.clear()` to clear all routes
 - Install theme with local files instead of git when initializing
 - Replace all tabs with spaces before rendering YAML
-- Events renamed
-
-  ```
-  previewOn -> preview
-  serverOn -> server
-  ```
-
 - More detailed error infomation [#40]
 
 ## 0.4.0 (2013-01-06)
