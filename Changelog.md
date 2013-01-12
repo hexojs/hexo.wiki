@@ -98,7 +98,7 @@ hexo generate -d/--deploy
 
 ### CLI
 
-- Hide some commands when folder is not setup yet
+- Hide some commands when folder isn't setup
 - Delete `-v`, `--version`, `ver` commands
 - Colorize CLI with [colors](https://github.com/marak/colors.js/)
 - Parse command with [optimist](https://github.com/substack/node-optimist)
