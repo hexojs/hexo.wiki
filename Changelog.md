@@ -82,7 +82,8 @@
 
 ### Deploy
 
-- Delete `setup_deploy` command. Hexo will setup automatically before deployment. You can add `--setup` option to setup without deployment
+- Delete `setup_deploy` command.
+- Setup automatically before deployment. You can add `--setup` option to setup without deployment
 
 ```
 hexo deploy --setup
