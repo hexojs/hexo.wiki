@@ -58,7 +58,7 @@
 
 ### Server
 
-- Added `-p` & `--port` option for port setting
+- Added `-p` & `--port` option: Port setting
 
   ```
   hexo server -p 1234
@@ -80,8 +80,24 @@
   serverOn -> server
   ```
 
+### Deploy
+
+- Delete `setup_deploy` command. Hexo will setup automatically before deployment. You can add `--setup` option to setup without deployment
+
+```
+hexo deploy --setup
+```
+
+- Added `--generate` option: Generate before deploy
+
+```
+hexo deploy --generate
+hexo generate -d/--deploy
+```
+
 ### CLI
 
+- Hide some commands when folder is not setup yet
 - Delete `-v`, `--version`, `ver` commands
 - Colorize CLI with [colors](https://github.com/marak/colors.js/)
 - Parse command with [optimist](https://github.com/substack/node-optimist)
@@ -94,7 +110,8 @@
 ### Miscellaneous
 
 - Added some tests
-- Added `Route.clear()` to clear all routes
+- Added `Route.clear()`: Clear all routes
+- Added `hexo.cache`: Load/Save cache in `.cache`
 - Install theme with local files instead of git when initializing
 - Replace all tabs with spaces before rendering YAML
 - More detailed error infomation [#40]
