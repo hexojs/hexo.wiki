@@ -18,7 +18,15 @@
   hexo new draft "New Draft"
   ```
 
-- **New setting**: default_layout (`post` as default)
+- **New settings**: default_layout (`post` as default), `highlight.tab_replace`
+
+  e.g. Replace tabs in code block with two spaces
+
+  ``` yaml
+  highlight:
+    tab_replace: '  '
+  ```
+
 - Escape reserved characters in filename
 - Rename automatically when the file already exists
 - Category settings in post
