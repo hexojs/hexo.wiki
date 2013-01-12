@@ -86,9 +86,9 @@
 - Colorize CLI with [colors](https://github.com/marak/colors.js/)
 - Parse command with [optimist](https://github.com/substack/node-optimist)
 
-### Fixes
+### Fix
 
-- Fixed duplicated `<pre><code>` in backtick code block [#49]
+- Duplicated `<pre><code>` in backtick code block [#49]
 - Decrease synchronized I/O to 512 [#45]
 
 ### Miscellaneous
