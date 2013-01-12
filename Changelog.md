@@ -18,7 +18,8 @@
   hexo new draft "New Draft"
   ```
 
-- **New settings**: default_layout (`post` as default), highlight.tab_replace
+- **New setting**: default_layout (`post` as default)
+- **New setting**: highlight.tab_replace
 
   e.g. Replace tabs in code block with two spaces
 
