@@ -64,6 +64,13 @@
   date:
   ---
   ```
+  
+- Watch file changes (Testing)
+
+  ```
+  hexo generate -w/--watch
+  hexo preview -w/--watch
+  ```
 
 ### Server
 
