@@ -123,6 +123,7 @@ hexo generate -d/--deploy
 
 - Duplicated `<pre><code>` in backtick code block [#49]
 - Decrease synchronized I/O to 512 [#45]
+- **0.5.1**: Fixed initializing error [#54]
 
 ### Miscellaneous
 
@@ -343,6 +344,7 @@ git pull
 [#45]: https://github.com/tommy351/hexo/issues/45
 [#47]: https://github.com/tommy351/hexo/issues/47
 [#49]: https://github.com/tommy351/hexo/issues/49
+[#54]: https://github.com/tommy351/hexo/issues/54
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
