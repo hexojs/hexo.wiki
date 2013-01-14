@@ -101,16 +101,16 @@
 - Delete `setup_deploy` command.
 - Setup automatically before deployment. You can add `--setup` option to setup without deployment
 
-```
-hexo deploy --setup
-```
+  ```
+  hexo deploy --setup
+  ```
 
 - Added `--generate` option: Generate before deploy
 
-```
-hexo deploy --generate
-hexo generate -d/--deploy
-```
+  ```
+  hexo deploy --generate
+  hexo generate -d/--deploy
+  ```
 
 ### CLI
 
