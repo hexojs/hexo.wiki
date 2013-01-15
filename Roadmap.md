@@ -1,16 +1,3 @@
-## Watch
-
-I'm working on this feature and hope it can release in 0.5.
-
-```
-hexo generate -w
-hexo generate --watch
-```
-
-### Known Issues
-
-- Error occurred when trying to edit files
-
 ## More deployment options
 
 Hexo can deploy to GitHub and Heroku now. It still needs more deployment options...
