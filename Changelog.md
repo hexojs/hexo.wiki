@@ -123,7 +123,8 @@
 
 - Duplicated `<pre><code>` in backtick code block [#49]
 - Decrease synchronized I/O to 512 [#45]
-- **0.5.1**: Fixed initializing error [#54]
+- **0.5.1**: Initializing error [#54]
+- **0.5.2**: Preview: Watching enabled by default
 
 ### Miscellaneous
 
