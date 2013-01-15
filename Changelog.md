@@ -69,7 +69,6 @@
 
   ```
   hexo generate -w/--watch
-  hexo preview -w/--watch
   ```
 
 ### Server
@@ -124,6 +123,7 @@
 - Duplicated `<pre><code>` in backtick code block [#49]
 - Decrease synchronized I/O to 512 [#45]
 - **0.5.1**: Initializing error [#54]
+- **0.5.2**: Watching error [#59]
 - **0.5.2**: Preview: Watching enabled by default
 
 ### Miscellaneous
@@ -346,6 +346,7 @@ git pull
 [#47]: https://github.com/tommy351/hexo/issues/47
 [#49]: https://github.com/tommy351/hexo/issues/49
 [#54]: https://github.com/tommy351/hexo/issues/54
+[#59]: https://github.com/tommy351/hexo/issues/59
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
