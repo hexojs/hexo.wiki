@@ -71,7 +71,8 @@
   hexo generate -w/--watch
   ```
   
-- **0.5.4**: New setting: `default_category` - replace the old `category_dir` and new `category_dir` will be category archive link
+- **0.5.4**: Read date from filename when `new_post_name` set and `date` setting in file undefined. [#60]
+- **0.5.4**: New setting `default_category` replaces the old `category_dir` and new `category_dir` will be category archive link [#62]
 
 ### Server
 
@@ -353,6 +354,8 @@ git pull
 [#49]: https://github.com/tommy351/hexo/issues/49
 [#54]: https://github.com/tommy351/hexo/issues/54
 [#59]: https://github.com/tommy351/hexo/issues/59
+[#60]: https://github.com/tommy351/hexo/issues/60
+[#62]: https://github.com/tommy351/hexo/issues/62
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
