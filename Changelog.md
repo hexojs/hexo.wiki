@@ -70,6 +70,8 @@
   ```
   hexo generate -w/--watch
   ```
+  
+- **0.5.4**: New setting: `default_category` - replace the old `category_dir` and new `category_dir` will be category archive link
 
 ### Server
 
@@ -117,14 +119,16 @@
 - Delete `-v`, `--version`, `ver` commands
 - Colorize CLI with [colors](https://github.com/marak/colors.js/)
 - Parse command with [optimist](https://github.com/substack/node-optimist)
+- **0.5.4**: Display more detailed version information
+- **0.5.4**: Display process when generating
 
 ### Fix
 
 - Duplicated `<pre><code>` in backtick code block [#49]
-- Decrease synchronized I/O to 512 [#45]
+- ~~Decrease synchronized I/O to 512 [#45]~~
 - **0.5.1**: Initializing error [#54]
 - **0.5.2**: Watching error [#59]
-- **0.5.2**: Preview: Watching enabled by default
+- **0.5.4**: Decrease synchronized I/O to 100. You can increase it by editing `max_open_file` setting.
 
 ### Miscellaneous
 
@@ -134,6 +138,8 @@
 - Install theme with local files instead of git when initializing
 - Replace all tabs with spaces before rendering YAML
 - More detailed error infomation [#40]
+- **0.5.2**: Preview: Watching enabled by default
+- **0.5.4**: Added `process` to hexo namespace
 
 ## 0.4.0 (2013-01-06)
 
