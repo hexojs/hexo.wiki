@@ -8,25 +8,6 @@ Execute the following command.
 npm install <plugin-name> --save
 ```
 
-### Enable
-
-Add plugin name to `plugins` in `_config.yml`.
-
-``` plain
-plugins:
-- plugin-one
-- plugin-name
-```
-
-### Disable
-
-Remove plugin name from `plugins` in `_config.yml`.
-
-``` plain
-plugins:
-- plugin-one
-```
-
 ### Update
 
 Execute the following command.
