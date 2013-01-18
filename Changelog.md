@@ -73,6 +73,25 @@
   
 - **0.5.4**: Read date from filename when `new_post_name` set and `date` setting in file undefined. [#60]
 - **0.5.4**: New setting `default_category` replaces the old `category_dir` and new `category_dir` will be category archive link [#62]
+- **0.5.5**: Escape special characters in category, tag and post file name [#66]
+- **0.5.5**: New settings: category_map, tag_map
+  
+  Now you can set the slug of categories and tags. For example:
+  
+  ``` yaml
+  category_map:
+    Apple: apple
+    Node.js: nodejs
+  ```
+  
+- **0.5.5**: Ignore the first `---` in YAML front matter
+
+  ```
+  title: Post Title
+  date: 2013-01-18
+  ---
+  ```
+  
 
 ### Server
 
@@ -141,6 +160,7 @@
 - More detailed error infomation [#40]
 - **0.5.2**: Preview: Watching enabled by default
 - **0.5.4**: Added `process` to hexo namespace
+- **0.5.5**: Remove setting: plugins. All plugins in `node_modules` will be loaded.
 
 ## 0.4.0 (2013-01-06)
 
@@ -356,6 +376,7 @@ git pull
 [#59]: https://github.com/tommy351/hexo/issues/59
 [#60]: https://github.com/tommy351/hexo/issues/60
 [#62]: https://github.com/tommy351/hexo/issues/62
+[#66]: https://github.com/tommy351/hexo/issues/66
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
