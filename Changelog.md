@@ -76,7 +76,7 @@
 - **0.5.5**: Escape special characters in category, tag and post file name [#66]
 - **0.5.5**: New settings: category_map, tag_map
   
-  Now you can set the slug of categories and tags. For example:
+  Now you can set the slug for categories and tags. For example:
   
   ``` yaml
   category_map:
