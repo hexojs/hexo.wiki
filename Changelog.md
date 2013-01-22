@@ -149,6 +149,8 @@
 - **0.5.1**: Initializing error [#54]
 - **0.5.2**: Watching error [#59]
 - **0.5.4**: Decrease synchronized I/O to 100. You can increase it by editing `max_open_file` setting.
+- **0.5.8**: Generating process display bug on Windows
+- **0.5.8**: Delete some files accidentally when generating [#65]
 
 ### Miscellaneous
 
@@ -376,6 +378,7 @@ git pull
 [#59]: https://github.com/tommy351/hexo/issues/59
 [#60]: https://github.com/tommy351/hexo/issues/60
 [#62]: https://github.com/tommy351/hexo/issues/62
+[#65]: https://github.com/tommy351/hexo/issues/65
 [#66]: https://github.com/tommy351/hexo/issues/66
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
