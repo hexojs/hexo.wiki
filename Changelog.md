@@ -149,7 +149,7 @@
 - **0.5.1**: Initializing error [#54]
 - **0.5.2**: Watching error [#59]
 - **0.5.4**: Decrease synchronized I/O to 100. You can increase it by editing `max_open_file` setting.
-- **0.5.7**: YAML Front matter parsing bug [#69]
+- **0.5.7**: YAML front matter parsing bug [#69]
 - **0.5.8**: Generating process display bug on Windows
 - **0.5.8**: Delete some files accidentally when generating [#65]
 
