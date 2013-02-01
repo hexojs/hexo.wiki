@@ -152,7 +152,7 @@
 - **0.5.7**: YAML front matter parsing bug [#69]
 - **0.5.8**: Generating process display bug on Windows
 - **0.5.8**: Delete some files accidentally when generating [#65]
-- **0.5.9**: `comments: false` doesn't work [#76]
+- **0.5.9**: `comments` option in posts doesn't work [#76]
 - **0.5.10**: Numeric title [#80]
 
 ### Miscellaneous
@@ -384,7 +384,7 @@ git pull
 [#65]: https://github.com/tommy351/hexo/issues/65
 [#66]: https://github.com/tommy351/hexo/issues/66
 [#69]: https://github.com/tommy351/hexo/issues/69
-[#76] https://github.com/tommy351/hexo/issues/76
+[#76]: https://github.com/tommy351/hexo/issues/76
 [#80]: https://github.com/tommy351/hexo/issues/80
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
