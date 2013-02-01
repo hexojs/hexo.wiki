@@ -1,3 +1,36 @@
+<!--
+## 0.6.0
+
+**Please update your theme after this update.**
+
+```
+cd themes/light
+git pull
+```
+
+or
+
+```
+git clone git://github.com/tommy351/hexo-theme-light.git themes/light
+```
+
+or you can follow [this commit](https://github.com/tommy351/hexo-theme-light/commit/6fb68153b10a5378e9669783327239ccc23dc014) to modify your theme.
+
+- Refactory
+- JSON-based database module
+- New processor API
+- Emit "exit" event when the process is about to exit
+- Replace `\` with `/` in filename
+- Removed cache module
+- Removed `process` from hexo namespace
+- Watch file changes with [watchr](https://github.com/bevry/watchr)
+- Layout watching in preview mode
+- Smart generate - decide files to regenerate by their modified date. Force rebuild all files with `-r/--rebuild` option
+
+```
+hexo geneate -r/--rebuild
+```
+-->
 ## 0.5.0 (2013-01-13)
 
 ### Article
