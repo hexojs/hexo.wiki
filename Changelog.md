@@ -25,11 +25,6 @@ or you can follow [this commit](https://github.com/tommy351/hexo-theme-light/com
 - Removed `process` from hexo namespace
 - Watch file changes with [watchr](https://github.com/bevry/watchr)
 - Layout watching in preview mode
-- Smart generate - decide files to regenerate by their modified date. Force rebuild all files with `-r/--rebuild` option
-
-```
-hexo geneate -r/--rebuild
-```
 -->
 ## 0.5.0 (2013-01-13)
 
