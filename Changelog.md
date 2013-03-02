@@ -1,4 +1,4 @@
-## 1.0.0
+## 1.0.0 (2013-03-02)
 
 To build database, first generating may be slower than before. Once the database is built, generating will be much faster.
 
