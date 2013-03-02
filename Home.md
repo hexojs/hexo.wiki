@@ -2,7 +2,6 @@ Hexo is a fast, simple & powerful blog framework. Don't forget to read the [docu
 
 - [Documentation][1]
 - [Changelog](wiki/Changelog)
-- [Roadmap](wiki/Roadmap)
 - [Plugins](wiki/Plugins)
 - [Themes](wiki/Themes)
 - [FAQ](wiki/FAQ)
