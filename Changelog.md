@@ -1,31 +1,44 @@
-<!--
-## 0.6.0
+## 1.0.0
 
-**Please update your theme after this update.**
+To build database, first generating may be slower than before. Once the database is built, generating will be much faster.
 
-```
-cd themes/light
-git pull
-```
+### Migrating from 0.5.x
 
-or
+- Update the theme
 
-```
-git clone git://github.com/tommy351/hexo-theme-light.git themes/light
-```
+  ```
+  cd themes/light
+  git pull 
+  ```
+  
+  or
+  
+  ```
+  git clone git://github.com/tommy351/hexo-theme-light.git themes/light
+  ```
+  
+  or you can follow [this commit](https://github.com/tommy351/hexo-theme-light/commit/6fb68153b10a5378e9669783327239ccc23dc014) to modify your theme.
 
-or you can follow [this commit](https://github.com/tommy351/hexo-theme-light/commit/6fb68153b10a5378e9669783327239ccc23dc014) to modify your theme.
+- Update the plugins
 
-- Refactory
-- JSON-based database module
-- New processor API
-- Emit "exit" event when the process is about to exit
-- Replace `\` with `/` in filename
-- Removed cache module
+  ```
+  npm update
+  ```
+  
+### Key changes
+
+- [New process API](http://zespia.tw/hexo/docs/plugin-development.html#processor)
+- [New render API](http://zespia.tw/hexo/docs/render.html)
+- Cache with [Warehouse](https://github.com/tommy351/warehouse) database
+- More stable file watching with [watchr](https://github.com/bevry/watchr)
+- Preview console is merged with server console ([Detail](http://zespia.tw/hexo/docs/server.html))
+
+### Removed
+
+- Old cache module
 - Removed `process` from hexo namespace
-- Watch file changes with [watchr](https://github.com/bevry/watchr)
-- Layout watching in preview mode
--->
+- Render console
+
 ## 0.5.0 (2013-01-13)
 
 ### Article
