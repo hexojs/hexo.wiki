@@ -39,6 +39,21 @@ To build database, first generating may be slower than before. Once the database
 - Removed `process` from hexo namespace
 - Render console
 
+### Patches
+
+- **1.0.1**:
+  - Fixed wrong post url [#100]
+- **1.0.2**:
+  - Simplify model
+  - Fixed space escape
+  - Fixed duplicated categories [#101]
+  - Fixed tag cloud helper [#102]
+  - Added category/tag map back
+- **1.0.4**:
+  - Simplify helper API
+  - Fixed render cache
+  - Process: skip files that don't exist
+
 ## 0.5.0 (2013-01-13)
 
 ### Article
@@ -427,6 +442,9 @@ git pull
 [#69]: https://github.com/tommy351/hexo/issues/69
 [#76]: https://github.com/tommy351/hexo/issues/76
 [#80]: https://github.com/tommy351/hexo/issues/80
+[#100]: https://github.com/tommy351/hexo/issues/100
+[#101]: https://github.com/tommy351/hexo/issues/101
+[#102]: https://github.com/tommy351/hexo/issues/102
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
