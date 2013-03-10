@@ -54,6 +54,12 @@ To build database, first generating may be slower than before. Once the database
   - Fixed render cache
   - Process: skip files that don't exist
 
+- **1.0.5**:
+  - Ignore files whose name ended with "~" [#109]
+  - Fixed `category_dir` not working [#103]
+  - Fixed empty post bug [#111]
+  - Fixed tag bug after post updating [#110]
+
 ## 0.5.0 (2013-01-13)
 
 ### Article
@@ -445,6 +451,10 @@ git pull
 [#100]: https://github.com/tommy351/hexo/issues/100
 [#101]: https://github.com/tommy351/hexo/issues/101
 [#102]: https://github.com/tommy351/hexo/issues/102
+[#103]: https://github.com/tommy351/hexo/issues/103
+[#109]: https://github.com/tommy351/hexo/issues/109
+[#110]: https://github.com/tommy351/hexo/issues/110
+[#111]: https://github.com/tommy351/hexo/issues/111
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
