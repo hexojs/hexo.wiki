@@ -454,6 +454,7 @@ git pull
 [#101]: https://github.com/tommy351/hexo/issues/101
 [#102]: https://github.com/tommy351/hexo/issues/102
 [#103]: https://github.com/tommy351/hexo/issues/103
+[#104]: https://github.com/tommy351/hexo/issues/104
 [#109]: https://github.com/tommy351/hexo/issues/109
 [#110]: https://github.com/tommy351/hexo/issues/110
 [#111]: https://github.com/tommy351/hexo/issues/111
