@@ -6,14 +6,14 @@ To build database, first generating may be slower than before. Once the database
 
 - Update the theme
 
-  ```
+  ``` bash
   cd themes/light
   git pull 
   ```
   
   or
   
-  ```
+  ``` bash
   git clone git://github.com/tommy351/hexo-theme-light.git themes/light
   ```
   
@@ -21,7 +21,7 @@ To build database, first generating may be slower than before. Once the database
 
 - Update the plugins
 
-  ```
+  ``` bash
   npm update
   ```
   
