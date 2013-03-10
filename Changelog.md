@@ -58,6 +58,7 @@ To build database, first generating may be slower than before. Once the database
   - Fixed `category_dir` not working [#103]
   - Fixed empty post bug [#111]
   - Fixed tag bug after post updating [#110]
+
 <!--
 - **1.0.6**:
   - Fixed multi line content not escaped in markdown [#112]
