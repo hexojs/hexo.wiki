@@ -61,6 +61,16 @@ To build database, first generating may be slower than before. Once the database
 - **1.0.6**:
   - Fixed multi line content not escaped in markdown [#112]
   - Removed UTF BOM [#104]
+- **1.0.7**:
+  - Fixed tag cloud [#117]
+  - Fixed [#103]
+  - Fixed server redirection
+  - Fixed [#105]
+- **1.0.8**:
+  - Added HTML renderer [#123]
+  - CSS / JS helper support for array
+  - Added Markdown helper
+  - Fixed [#126]
 
 ## 0.5.0 (2013-01-13)
 
@@ -455,10 +465,13 @@ git pull
 [#102]: https://github.com/tommy351/hexo/issues/102
 [#103]: https://github.com/tommy351/hexo/issues/103
 [#104]: https://github.com/tommy351/hexo/issues/104
+[#105]: https://github.com/tommy351/hexo/issues/105
 [#109]: https://github.com/tommy351/hexo/issues/109
 [#110]: https://github.com/tommy351/hexo/issues/110
 [#111]: https://github.com/tommy351/hexo/issues/111
 [#112]: https://github.com/tommy351/hexo/issues/112
+[#117]: https://github.com/tommy351/hexo/issues/117
+[#126]: https://github.com/tommy351/hexo/issues/126
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
