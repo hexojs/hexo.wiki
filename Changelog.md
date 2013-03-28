@@ -471,6 +471,7 @@ git pull
 [#111]: https://github.com/tommy351/hexo/issues/111
 [#112]: https://github.com/tommy351/hexo/issues/112
 [#117]: https://github.com/tommy351/hexo/issues/117
+[#123]: https://github.com/tommy351/hexo/issues/123
 [#126]: https://github.com/tommy351/hexo/issues/126
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
