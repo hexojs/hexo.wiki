@@ -71,6 +71,9 @@ To build database, first generating may be slower than before. Once the database
   - CSS / JS helper support for array
   - Added Markdown helper
   - Fixed [#126]
+- **1.0.9**:
+  - CoffeeScript highlight alias [#131]
+  - Added `id` in post config [#130]
 
 ## 0.5.0 (2013-01-13)
 
@@ -473,6 +476,8 @@ git pull
 [#117]: https://github.com/tommy351/hexo/issues/117
 [#123]: https://github.com/tommy351/hexo/issues/123
 [#126]: https://github.com/tommy351/hexo/issues/126
+[#130]: https://github.com/tommy351/hexo/issues/130
+[#131]: https://github.com/tommy351/hexo/issues/131
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
