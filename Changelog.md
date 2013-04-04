@@ -1,3 +1,39 @@
+## 1.1.0 (2013-04-04)
+
+### New helpers
+
+- **Conditional**: is_current, is_home, is_post, is_archive, is_year, is_month, is_category, is_tag
+- **Date**: date, date_xml, time, full_date, time_tag, moment
+- **Form**: search_form
+- **Format**: word_wrap, truncate, truncate_words
+- **Link**: link_to, mail_to
+- **List**: list_categories, list_tags, list_archives
+- **Number**: number_format
+
+### Render console
+
+Usage:
+
+```
+hexo render <input1> [input2] ... -o/--output [output]
+```
+
+### Minor changes
+
+- **Generator**: Simplify render process
+- **CSS/JS helper**: Add `/` and extension automatically
+- **Pullquote tag**: Markdown render
+- **Render API**: Added **isRenderable**, **isRenderableSync**, **getOutput** method
+- **Server**: Enable error handler in debug mode
+- Update package.json when initialization
+- Ignore empty category/tag when generating
+
+### Fixes
+
+- **1.1.0**:
+  - Fixed partial helper bug occurred when file is empty or file not exists
+  - Fixed server redirection bug
+
 ## 1.0.0 (2013-03-02)
 
 To build database, first generating may be slower than before. Once the database is built, generating will be much faster.
