@@ -12,6 +12,7 @@ git clone <repository> themes/<theme-name>
 - **[Phase]** - The most beautiful theme for Hexo.
 - **[Memoir]** - A simple theme for Hexo.
 - **[Persona Dark]** - A beautiful dark theme based on Light
+
 ## Development
 
 Reference [theme development](http://zespia.tw/hexo/docs/theme-development.html) for more info
