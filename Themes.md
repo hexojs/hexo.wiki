@@ -11,8 +11,9 @@ git clone <repository> themes/<theme-name>
 - **[Light]** - The default theme of Hexo.
 - **[Phase]** - The most beautiful theme for Hexo.
 - **[Memoir]** - A simple theme for Hexo.
-- **[Persona Dark]** - A beautiful dark theme based on Light
-
+- **[Persona Dark]** - A beautiful dark theme based on Light.
+- **[Pithiness]** - The theme for Hexo. Work in Progress. Responsive fancybox.
+- **[paperbox]** - A simple papaer like theme for hexo, forked from light.
 ## Development
 
 Reference [theme development](http://zespia.tw/hexo/docs/theme-development.html) for more info
@@ -21,3 +22,5 @@ Reference [theme development](http://zespia.tw/hexo/docs/theme-development.html)
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [Memoir]: https://github.com/yhben/hexo-theme-memoir
 [Persona Dark]: https://github.com/thiagopnts/hexo-persona-dark
+[Pithiness]: https://github.com/okoala/hexo-theme-pithiness
+[paperbox]: https://github.com/sun11/hexo-theme-paperbox
