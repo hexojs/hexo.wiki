@@ -33,6 +33,9 @@ hexo render <input1> [input2] ... -o/--output [output]
 - **1.1.0**:
   - Fixed partial helper bug occurred when file is empty or file not exists
   - Fixed server redirection bug
+- **1.1.3**:
+  - Fixed `layout: false` not working [#158]
+  - Added **iframe** tag plugin, updated **jsfiddle** tag plugin [#162]
 
 ## 1.0.0 (2013-03-02)
 
@@ -514,6 +517,8 @@ git pull
 [#126]: https://github.com/tommy351/hexo/issues/126
 [#130]: https://github.com/tommy351/hexo/issues/130
 [#131]: https://github.com/tommy351/hexo/issues/131
+[#158]: https://github.com/tommy351/hexo/issues/158
+[#162]: https://github.com/tommy351/hexo/issues/162
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
