@@ -14,6 +14,7 @@ git clone <repository> themes/<theme-name>
 - **[Persona Dark]** - A beautiful dark theme based on Light.
 - **[Pithiness]** - The theme for Hexo. Work in Progress. Responsive fancybox.
 - **[paperbox]** - A simple papaer like theme for hexo, forked from light.
+- **[DamnClean]** - A clean and minimalist theme based on [Light]
 
 ## Development
 
@@ -24,4 +25,5 @@ Reference [theme development](http://zespia.tw/hexo/docs/theme-development.html)
 [Memoir]: https://github.com/yhben/hexo-theme-memoir
 [Persona Dark]: https://github.com/thiagopnts/hexo-persona-dark
 [Pithiness]: https://github.com/okoala/hexo-theme-pithiness
+[DamnClean]: https://github.com/shulhi/hexo-theme-damnclean
 [paperbox]: https://github.com/sun11/hexo-theme-paperbox
