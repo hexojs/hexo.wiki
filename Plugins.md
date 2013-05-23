@@ -49,6 +49,10 @@ Migrator helps you migrate from other system easily.
 - [hexo-migrator-rss] - RSS
 - [hexo-migrator-wordpress] - WordPress
 
+## Helper
+
+- [hexo-summarizer] - Automatic summarization
+
 ## Development
 
 Reference [plugin development](../docs/plugin-development.html) for more info.
@@ -64,4 +68,5 @@ If you wanna your plugin listed in this page. Please add it to the [wiki].
 [hexo-migrator-rss]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/rss
 [hexo-migrator-wordpress]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/wordpress
 [hexo-renderer-discount]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/discount
+[hexo-summarizer]: https://github.com/vfasky/hexo-summarizer
 [wiki]: https://github.com/tommy351/hexo/wiki/Plugins
