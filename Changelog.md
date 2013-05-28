@@ -36,6 +36,8 @@ hexo render <input1> [input2] ... -o/--output [output]
 - **1.1.3**:
   - Fixed `layout: false` not working [#158]
   - Added **iframe** tag plugin, updated **jsfiddle** tag plugin [#162]
+- **1.1.4**:
+  - Fixed special characters in URI [#187]
 
 ## 1.0.0 (2013-03-02)
 
@@ -519,6 +521,7 @@ git pull
 [#131]: https://github.com/tommy351/hexo/issues/131
 [#158]: https://github.com/tommy351/hexo/issues/158
 [#162]: https://github.com/tommy351/hexo/issues/162
+[#187]: https://github.com/tommy351/hexo/issues/187
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
