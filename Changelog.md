@@ -33,8 +33,12 @@ Now you can access to console more quickly.
 
 ## Fixes
 
-- Backtick code block escaping [#175]
-- Excerpt bug
+- **1.2.0**:
+  - Backtick code block escaping [#175]
+  - Excerpt bug
+
+- **1.2.1**:
+  - Fixed server redirection
 
 ## 1.1.0 (2013-04-04)
 
