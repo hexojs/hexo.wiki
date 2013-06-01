@@ -1,6 +1,6 @@
 ## 1.2.0 (2013-06-01)
 
-## Filters
+### Filters
 
 Filter is a new type of extension for processing uncompiled contents.
 
@@ -11,7 +11,7 @@ Filter is a new type of extension for processing uncompiled contents.
 
 Documentation will be released soon. For more info, check source code [here](https://github.com/tommy351/hexo/tree/master/lib/plugins/filter).
 
-## Console Aliases
+### Console Aliases
 
 Now you can access to console more quickly.
 
@@ -21,17 +21,17 @@ Now you can access to console more quickly.
 - server - **s**
 - version - **v**
 
-## Tag
+### Tag
 
 - Include code [#189]
 
-## Minor changes
+### Minor changes
 
 - Removed `highlight.backtick_code_block` option.
 - Modified HTML structure of code block.
 - Specify version of dependencies.
 
-## Fixes
+### Fixes
 
 - **1.2.0**:
   - Backtick code block escaping [#175]
