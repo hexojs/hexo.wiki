@@ -1,3 +1,41 @@
+## 1.2.0 (2013-06-01)
+
+## Filters
+
+Filter is a new type of extension for processing uncompiled contents.
+
+- Auto spacing
+- Backtick code block
+- Excerpt
+- Titlecase
+
+Documentation will be released soon. For more info, check source code [here](https://github.com/tommy351/hexo/tree/master/lib/plugins/filter).
+
+## Console Aliases
+
+Now you can access to console more quickly.
+
+- deploy - **d**
+- generate - **g**
+- new - **n**
+- server - **s**
+- version - **v**
+
+## Tag
+
+- Include code [#189]
+
+## Minor changes
+
+- Removed `highlight.backtick_code_block` option.
+- Modified HTML structure of code block.
+- Specify version of dependencies.
+
+## Fixes
+
+- Backtick code block escaping [#175]
+- Excerpt bug
+
 ## 1.1.0 (2013-04-04)
 
 ### New helpers
@@ -521,7 +559,9 @@ git pull
 [#131]: https://github.com/tommy351/hexo/issues/131
 [#158]: https://github.com/tommy351/hexo/issues/158
 [#162]: https://github.com/tommy351/hexo/issues/162
+[#175]: https://github.com/tommy351/hexo/issues/175
 [#187]: https://github.com/tommy351/hexo/issues/187
+[#189]: https://github.com/tommy351/hexo/issues/189
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
