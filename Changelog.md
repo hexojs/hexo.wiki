@@ -40,6 +40,15 @@ Now you can access to console more quickly.
 - **1.2.1**:
   - Fixed server redirection
 
+- **1.2.2**:
+  - Fixed `render.renderFile` layout always use layout
+  - Fixed css & js helper [#193] [#194]
+  - Fixed server error when there's a blank file
+  - Fixed processor remove blank line when escaping
+
+- **1.2.3**:
+  - Fixed duplicated category [#195]
+
 ## 1.1.0 (2013-04-04)
 
 ### New helpers
@@ -566,6 +575,9 @@ git pull
 [#175]: https://github.com/tommy351/hexo/issues/175
 [#187]: https://github.com/tommy351/hexo/issues/187
 [#189]: https://github.com/tommy351/hexo/issues/189
+[#193]: https://github.com/tommy351/hexo/issues/193
+[#194]: https://github.com/tommy351/hexo/issues/194
+[#195]: https://github.com/tommy351/hexo/issues/195
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
