@@ -42,7 +42,7 @@ Now you can access to console more quickly.
 
 - **1.2.2**:
   - Fixed `render.renderFile` layout always use layout
-  - Fixed css & js helper [#193](#193) [#194](#194)
+  - Fixed css & js helper [#193][#193] [#194][#194]
   - Fixed server error when there's a blank file
   - Fixed processor remove blank line when escaping
 
