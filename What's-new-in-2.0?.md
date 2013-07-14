@@ -1,3 +1,5 @@
+## 2.0.0-beta1
+
 ### Key Changes
 
 - Multi-thread generate
@@ -26,3 +28,21 @@
 ### Fixed
 
 - Suffix `archive_dir` only if non-empty (#237)
+
+## 2.0.0-beta2
+
+### New API
+
+- file2.watch
+
+### Minor changes
+
+- Modified match rule of `is_current` helper.
+- Added lodash (`_`) to theme variable.
+- Display theme source file render error in console directly.
+
+### Fixed
+
+- Deleted all categories/tags before updating posts.
+- Fixed `Error: Callback was already called.`
+- Code block indent
