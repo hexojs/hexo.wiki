@@ -55,7 +55,7 @@ Migrator helps you migrate from other system easily.
 
 ## Development
 
-Reference [plugin development](http://zespia.tw/docs/plugin-development.html) for more info.
+Reference [plugin development](http://zespia.tw/hexo/docs/plugin-development.html) for more info.
 
 If you wanna your plugin listed in this page. Please add it to the [wiki].
 
