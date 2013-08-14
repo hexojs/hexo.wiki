@@ -49,6 +49,10 @@ Migrator helps you migrate from other system easily.
 - [hexo-migrator-rss] - RSS
 - [hexo-migrator-wordpress] - WordPress
 
+## Tag
+
+- [hexo-tag-vimhighlight](https://github.com/ppwwyyxx/hexo-tag-vimhighlight) - Use vim to highlight code in your markdown source.
+
 ## Helper
 
 - [hexo-summarizer] - Automatic summarization
