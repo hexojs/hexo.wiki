@@ -18,6 +18,7 @@ git clone <repository> themes/<theme-name>
 - **[Modernist]** - Another Hexo theme, simple, responsive. Added [duoshuo](http://duoshuo.com/) comment plugin.
 - **[Perry]** - A clean, minimalist theme, one column, no sidebar. 
 - **[flat]** - A simple Theme for hexo. based at the default theme "light"
+- **[pacman]** - A theme for hexo.
 
 ## Development
 
@@ -33,3 +34,4 @@ Reference [theme development](http://zespia.tw/hexo/docs/theme-development.html)
 [Modernist]: https://github.com/heroicyang/hexo-theme-modernist
 [Perry]: https://github.com/cinvro/hexo-theme-perry
 [flat]: https://github.com/reee/hexo-theme-flat
+[pacman]: https://github.com/A-limon/pacman
