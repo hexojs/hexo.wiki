@@ -17,6 +17,7 @@ git clone <repository> themes/<theme-name>
 - **[DamnClean]** - A clean and minimalist theme based on [Light]
 - **[Modernist]** - Another Hexo theme, simple, responsive. Added [duoshuo](http://duoshuo.com/) comment plugin.
 - **[Perry]** - A clean, minimalist theme, one column, no sidebar. 
+- **[flat]** - A simple Theme for hexo. based at the default theme "light"
 
 ## Development
 
@@ -31,3 +32,4 @@ Reference [theme development](http://zespia.tw/hexo/docs/theme-development.html)
 [paperbox]: https://github.com/sun11/hexo-theme-paperbox
 [Modernist]: https://github.com/heroicyang/hexo-theme-modernist
 [Perry]: https://github.com/cinvro/hexo-theme-perry
+[flat]: https://github.com/reee/hexo-theme-flat
