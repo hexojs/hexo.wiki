@@ -80,6 +80,10 @@ Most of modules were refactored in 2.0.0-rc2. Some APIs were changed.
 - 404/500 page
 - Batch deploy (#267)
 
+### Removed
+
+- Folder as category.
+
 ### API Changes
 
 - i18n
