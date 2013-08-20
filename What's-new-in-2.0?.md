@@ -69,3 +69,87 @@
 - Version console typo (#248)
 - rsync deployer plugin: fixed `delete` option bug (#245)
 - Replace post/page data instead of update after source file updated
+
+## 2.0.0-rc2
+
+Most of modules have been refactored in 2.0.0-rc2. Some API has changed.
+
+### New
+
+- **help** command. Now you can use `hexo help <command>` to get detailed information of a command.
+- 404/500 page
+- Batch deploy (#267)
+
+### API Changes
+
+- i18n
+  - Added support for [sprintf](https://github.com/alexei/sprintf.js)
+  - Language fallback
+  - Usage of `i18n.get` is changed. For example:
+  
+  ``` js
+  var locale = i18n.get('zh-tw');
+  locale(key);
+  ```
+  
+  - Added `i18n.plural`. You can see the [test files](https://github.com/tommy351/hexo/blob/dev/test/i18n.test.js#L60) for example.
+  
+- router
+  - Deleted `router.list`
+  - Deleted `router.clear`
+
+- processor
+  - Added support for Backbone-style URL params.
+  
+- `create` is renamed to `post.create`
+- `process` is renamed to `post.process`
+- Added `post.load`
+- Added `post.render`
+- Warehouse is updated to 0.1
+  - More powerful query: Added logical operators `$or`, `$and`, `$nor` and `$not`.
+  - Nested query.
+  - Population.
+  - Custom type.
+  - More query and update operators.
+  - Pre/post save/remove hooks.
+  - Mongoose-style. For example:
+  
+  ``` js
+  var doc = Post.new({title: 'Hello World'});
+  
+  doc.save();
+  ```
+  
+- logger
+  - Added `log.setLevel`, `log.setColor`, `log.setAlias`, `log.setHide`, `log.setDefault`
+  - Added `log.toString`, `log.trim`, `log.toJSON`.
+  - Removed `log.save`, `log.saveSync`
+  - Save log file in debug mode
+  
+- Model
+  - `_id` uses random ID instead.
+  - Removed `post.ctime`, `post.mtime`.
+  - Removed `page.ctime`, `page.mtime`.
+  - Renamed `post.full_path` to `post.full_source`.
+  - Renamed `page.full_path` to `page.full_path`.
+  - Renamed `post.original_content` to `post.raw`.
+  - Renamed `page.original_content` to `page.raw`.
+  - Added `category.parent`.
+    
+- Added support for absolute path to `render.renderFile` & partial helper
+- Template data changed
+  - Archive layout (archive: 1): `page` is renamed to `page.posts`. ([Example](https://github.com/tommy351/hexo-theme-light/blob/2.0/layout/_partial/archive.ejs#L20))
+  
+- Get config in stylus file. For example: (#265)
+
+  ``` stylus
+  #foo
+    content: hexo-config('title')
+  ```
+
+### Fixed
+
+- Use `path.join` instead
+- Filter: external link
+- Tag: Blockquote URL truncate
+- Helper: format
