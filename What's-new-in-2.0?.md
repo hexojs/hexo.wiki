@@ -72,7 +72,7 @@
 
 ## 2.0.0-rc2
 
-Most of modules have been refactored in 2.0.0-rc2. Some API has changed.
+Most of modules were refactored in 2.0.0-rc2. Some APIs were changed.
 
 ### New
 
@@ -146,6 +146,8 @@ Most of modules have been refactored in 2.0.0-rc2. Some API has changed.
   #foo
     content: hexo-config('title')
   ```
+
+- Changed list console export style
 
 ### Fixed
 
