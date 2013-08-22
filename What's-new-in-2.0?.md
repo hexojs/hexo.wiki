@@ -72,7 +72,11 @@
 
 ## 2.0.0-rc2
 
-Most of modules were refactored in 2.0.0-rc2. Some APIs were changed.
+Most of modules were refactored in 2.0.0-rc2. Some APIs were changed. After updating, you have to update the theme.
+
+```
+git clone git://github.com/tommy351/hexo-theme-light.git -b 2.0 themes/light 
+```
 
 ### New
 
