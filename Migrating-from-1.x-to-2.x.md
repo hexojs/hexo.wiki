@@ -12,7 +12,7 @@ Now you can run `hexo help <command>` for more useful information!
 
 ## Error Handling
 
-Error handling is better in Hexo 2.0. When an error occurred or debug mode, Hexo'll dump log file to `debug.log` in the following format. Please report your issue with this file.
+Error handling is better in Hexo 2.0. When an error occurred or in debug mode, Hexo'll dump log file to `debug.log` in the following format. Please report your issue with this file.
 
 ```
 date: 2013-08-23 22:48:44.561
