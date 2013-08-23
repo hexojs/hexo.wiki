@@ -163,3 +163,22 @@ git clone git://github.com/tommy351/hexo-theme-light.git -b 2.0 themes/light
 - Filter: external link
 - Tag: Blockquote URL truncate
 - Helper: format
+
+## 2.0.0-rc3
+
+### New
+
+- Displays os information in `hexo version`
+- Dumps log file when error occurred
+
+### API Changes
+
+- Added `processor.format` method
+- Replaced `file2.watch` with [watch](https://github.com/mikeal/watch)
+- Refactor logger
+
+### Fixed
+
+- Processor didn't work on Windows
+- Log file can't be saved on Windows
+- Deployer plugins
