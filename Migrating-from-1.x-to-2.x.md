@@ -29,4 +29,8 @@ version:
   modules: 11
   openssl: 1.0.1e
 ---
+
+[debug] 22:48:44.597 Configuration file load successfully
+[debug] 22:48:44.609 Version info checked successfully
+[debug] 22:48:44.612 Loading the database...
 ```
