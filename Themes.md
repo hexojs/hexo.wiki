@@ -36,3 +36,4 @@ Reference [theme development](http://zespia.tw/hexo/docs/theme-development.html)
 [Perry]: https://github.com/cinvro/hexo-theme-perry
 [flat]: https://github.com/reee/hexo-theme-flat
 [pacman]: https://github.com/A-limon/pacman
+[Greyshade]: https://github.com/nuklly/hexo-theme-greyshade
