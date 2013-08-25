@@ -19,6 +19,7 @@ git clone <repository> themes/<theme-name>
 - **[Perry]** - A clean, minimalist theme, one column, no sidebar. 
 - **[flat]** - A simple Theme for hexo. based at the default theme "light"
 - **[pacman]** - A theme for hexo.
+- **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 
 ## Development
 
