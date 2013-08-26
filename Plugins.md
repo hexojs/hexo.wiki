@@ -31,7 +31,6 @@ Generator is used to generate static files.
 - [hexo-generator-feed] - RSS Feed
 - [hexo-generator-sitemap] - Sitemap
 
-<a id="renderer"></a>
 ## Renderer
 
 Renderer is used to process specific files.
@@ -59,9 +58,9 @@ Migrator helps you migrate from other system easily.
 
 ## Development
 
-Reference [plugin development](http://zespia.tw/hexo/docs/plugin-development.html) for more info.
+Check [plugin development](http://zespia.tw/hexo/docs/plugins.html) for more info.
 
-If you wanna your plugin listed in this page. Please add it to the [wiki].
+You can edit this page to add your plugin in the list.
 
 [hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
 [hexo-generator-sitemap]: https://github.com/tommy351/hexo-plugins/tree/master/generator/sitemap
@@ -73,4 +72,3 @@ If you wanna your plugin listed in this page. Please add it to the [wiki].
 [hexo-migrator-wordpress]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/wordpress
 [hexo-renderer-discount]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/discount
 [hexo-summarizer]: https://github.com/vfasky/hexo-summarizer
-[wiki]: https://github.com/tommy351/hexo/wiki/Plugins
