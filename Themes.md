@@ -23,7 +23,9 @@ git clone <repository> themes/<theme-name>
 
 ## Development
 
-Reference [theme development](http://zespia.tw/hexo/docs/theme-development.html) for more info
+Check [theme development](http://zespia.tw/hexo/docs/themes.html) for more info.
+
+You can edit this page to add your theme to the list.
 
 [Light]: https://github.com/tommy351/hexo-theme-light
 [Phase]: https://github.com/tommy351/hexo-theme-phase
