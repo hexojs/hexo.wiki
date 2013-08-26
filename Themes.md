@@ -20,6 +20,7 @@ git clone <repository> themes/<theme-name>
 - **[flat]** - A simple Theme for hexo. based at the default theme "light"
 - **[pacman]** - A theme for hexo.
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
+- **[Sagi]** - Another theme for hexo
 
 ## Development
 
@@ -39,3 +40,4 @@ You can edit this page to add your theme to the list.
 [flat]: https://github.com/reee/hexo-theme-flat
 [pacman]: https://github.com/A-limon/pacman
 [Greyshade]: https://github.com/nuklly/hexo-theme-greyshade
+[Sagi]: https://github.com/xinlinqi/hexo-theme-sagi
