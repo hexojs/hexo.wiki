@@ -56,6 +56,10 @@ Migrator helps you migrate from other system easily.
 
 - [hexo-summarizer] - Automatic summarization
 
+## Console
+
+- [hexo-gzip] - gzip hexo static files, in order to avoid Apache2/Nginx gzipping at the fly (better performance)
+
 ## Development
 
 Check [plugin development](http://zespia.tw/hexo/docs/plugins.html) for more info.
@@ -72,3 +76,4 @@ You can edit this page to add your plugin to the list.
 [hexo-migrator-wordpress]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/wordpress
 [hexo-renderer-discount]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/discount
 [hexo-summarizer]: https://github.com/vfasky/hexo-summarizer
+[hexo-gzip]: https://github.com/itwars/hexo-gzip
