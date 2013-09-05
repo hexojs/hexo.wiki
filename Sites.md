@@ -4,3 +4,4 @@ Are you using Hexo? Enter your site here!
 - [Zespia](http://zespia.tw/)
 - [Lucifr](http://lucifr.com/)
 - [Heroic Yang](http://heroicyang.com/)
+- [Ferrari](http://blog.sylee.tw)
