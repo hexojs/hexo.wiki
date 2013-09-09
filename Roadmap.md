@@ -1,38 +1,43 @@
-- Add `published` property to the Post model
+### Add `published` property to the Post model
 
-  TODO:
+**TODO:**
   
-  - More powerfule populate options for Warehouse.
+- More powerfule populate options for Warehouse.
 
-- Add `future` config
+### Add `future` config
   
-  Publishs future posts.
+Publishs future posts.
   
-  TODO:
+**TODO:**
   
-  - More powerful populate options for Warehouse.
+- More powerful populate options for Warehouse.
   
-- Watch i18n file changes
-- Watch config changes
-- Auto title
+### Watch i18n file changes
 
-  If title is not defined in a post, takes the first h1/h2/h3/... as the title automatically.
+### Watch config changes
 
-- Add `related_posts` method to the Post model
+### Auto title
 
-  Finds posts of same categories/tags.
+If title is not defined in a post, takes the first h1/h2/h3/... as the title automatically.
 
-- Post contents
+### Add `related_posts` method to the Post model
 
-  Finds h1/h2/h3/... in the posts and creates the contents of the post.
+Finds posts of same categories/tags.
 
-- Post-renderer
+### Post contents
 
-  Post-renderer renders contents after renderer. It can be used for compress HTML/CSS/JS or other files.
+Finds h1/h2/h3/... in the posts and creates the contents of the post.
 
-- Better way to organize post assets files [#263](https://github.com/tommy351/hexo/issues/263)
-- Custom source/public folder
+### Post-renderer
 
-  Adds `source_dir` and `public_dir` config.
+Post-renderer renders contents after renderer. It can be used for compress HTML/CSS/JS or other files.
 
-- Web UI
+### Better way to organize post assets files
+
+Creates a folder with the same name when creating a new post. [#263](https://github.com/tommy351/hexo/issues/263)
+
+###Custom source/public folder
+
+Adds `source_dir` and `public_dir` config.
+
+### Web UI
