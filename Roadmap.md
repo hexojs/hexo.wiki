@@ -1,0 +1,9 @@
+- Add `published` option to the Post model
+- Add `future` config
+- Watch i18n file changes
+- Watch config changes
+- Auto title
+- Add `related_posts` method to the Post model
+- Post-renderer
+- Better way to organize post assets files #263
+- Custom source/public folder
