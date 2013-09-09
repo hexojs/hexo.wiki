@@ -4,6 +4,7 @@
 - Watch config changes
 - Auto title
 - Add `related_posts` method to the Post model
+- Post contents
 - Post-renderer
 - Better way to organize post assets files #263
 - Custom source/public folder
