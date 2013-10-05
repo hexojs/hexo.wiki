@@ -22,6 +22,7 @@ git clone <repository> themes/<theme-name>
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 - **[Sagi]** - Another theme for hexo
 - **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
+- **[tyrant]** - A simple Theme for hexo whitch based at the default theme "light".
 
 ## Development
 
@@ -43,3 +44,4 @@ You can edit this page to add your theme to the list.
 [Greyshade]: https://github.com/nuklly/hexo-theme-greyshade
 [Sagi]: https://github.com/xinlinqi/hexo-theme-sagi
 [Raytaylorism]: https://github.com/raytaylorlin/hexo-theme-raytaylorism
+[tyrant]: https://github.com/acgtyrant/hexo-theme-tyrant
