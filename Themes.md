@@ -23,6 +23,7 @@ git clone <repository> themes/<theme-name>
 - **[Sagi]** - Another theme for hexo
 - **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
 - **[tyrant]** - A simple Theme for hexo whitch based at the default theme "light".
+- **[MoHexo]** - A hexo theme,base on bootstrap.
 
 ## Development
 
@@ -45,3 +46,4 @@ You can edit this page to add your theme to the list.
 [Sagi]: https://github.com/xinlinqi/hexo-theme-sagi
 [Raytaylorism]: https://github.com/raytaylorlin/hexo-theme-raytaylorism
 [tyrant]: https://github.com/acgtyrant/hexo-theme-tyrant
+[MoHexo]: https://github.com/moyuqi/hexo-theme-MoHexo
