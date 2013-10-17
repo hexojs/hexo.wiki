@@ -50,6 +50,7 @@ Migrator helps you migrate from other system easily.
 
 ## Tag
 
+- [hexo-tag-gdriveimage](https://github.com/sergiolepore/hexo-tag-gdriveimage) - Allows you to embed an image stored on your Google Drive account.
 - [hexo-tag-vimhighlight](https://github.com/ppwwyyxx/hexo-tag-vimhighlight) - Use vim to highlight code in your markdown source.
 
 ## Helper
