@@ -5,3 +5,4 @@ Are you using Hexo? Enter your site here!
 - [Lucifr](http://lucifr.com/)
 - [Heroic Yang](http://heroicyang.com/)
 - [Ferrari](http://blog.sylee.tw)
+- [Jordi Vilaplana](http://blog.jordiv.com/)
