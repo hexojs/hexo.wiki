@@ -6,4 +6,5 @@ Are you using Hexo? Enter your site here!
 - [Heroic Yang](http://heroicyang.com/)
 - [Ferrari](http://blog.sylee.tw)
 - [Jordi Vilaplana](http://blog.jordiv.com/)
-- [wearther blog](http://blog.wearther.cc)
+- [wearther blog](http://blog.wearther.cc/)
+- [Ronald Suwandi](http://ronaldsuwandi.com/)
