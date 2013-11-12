@@ -8,3 +8,4 @@ Are you using Hexo? Enter your site here!
 - [Jordi Vilaplana](http://blog.jordiv.com/)
 - [wearther blog](http://blog.wearther.cc/)
 - [Ronald Suwandi](http://ronaldsuwandi.com/)
+- [Frederic Cambus](http://www.cambus.net)
