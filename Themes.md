@@ -24,6 +24,7 @@ git clone <repository> themes/<theme-name>
 - **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
 - **[tyrant]** - A simple Theme for hexo whitch based at the default theme "light".
 - **[MoHexo]** - A hexo theme,base on bootstrap.
+- **[writing]** - A small and sample hexo theme base on light
 
 ## Development
 
@@ -47,3 +48,4 @@ You can edit this page to add your theme to the list.
 [Raytaylorism]: https://github.com/raytaylorlin/hexo-theme-raytaylorism
 [tyrant]: https://github.com/acgtyrant/hexo-theme-tyrant
 [MoHexo]: https://github.com/moyuqi/hexo-theme-MoHexo
+[writing]: https://github.com/yunlzheng/hexo-themes-writing
