@@ -9,3 +9,4 @@ Are you using Hexo? Enter your site here!
 - [wearther blog](http://blog.wearther.cc/)
 - [Ronald Suwandi](http://ronaldsuwandi.com/)
 - [Frederic Cambus](http://www.cambus.net)
+- [Mitch Pirtle](http://mitchitize.me/)
