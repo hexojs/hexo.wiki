@@ -40,6 +40,7 @@ Renderer is used to process specific files.
 - [hexo-renderer-haml] - Haml
 - [hexo-renderer-jade] - Jade
 - [hexo-renderer-less] - Less
+- [hexo-renderer-markdownjs] - Markdown
 
 ## Migrator
 
@@ -80,3 +81,4 @@ You can edit this page to add your plugin to the list.
 [hexo-renderer-discount]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/discount
 [hexo-summarizer]: https://github.com/vfasky/hexo-summarizer
 [hexo-gzip]: https://github.com/itwars/hexo-gzip
+[hexo-renderer-markdownjs]: https://github.com/battlemidget/hexo-renderer-markdownjs
