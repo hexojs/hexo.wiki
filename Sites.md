@@ -10,3 +10,4 @@ Are you using Hexo? Enter your site here!
 - [Ronald Suwandi](http://ronaldsuwandi.com/)
 - [Frederic Cambus](http://www.cambus.net)
 - [Mitch Pirtle](http://mitchitize.me/)
+- [Bert's Blog](blog.lazywei.com) ([Source](https://github.com/lazywei/lazywei.github.io/tree/source))
