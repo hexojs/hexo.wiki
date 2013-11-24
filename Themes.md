@@ -25,6 +25,7 @@ git clone <repository> themes/<theme-name>
 - **[tyrant]** - A simple Theme for hexo whitch based at the default theme "light".
 - **[MoHexo]** - A hexo theme,base on bootstrap.
 - **[writing]** - A small and sample hexo theme base on light
+- **[Striped]** - html5/css3/responsive theme
 
 ## Development
 
@@ -49,3 +50,4 @@ You can edit this page to add your theme to the list.
 [tyrant]: https://github.com/acgtyrant/hexo-theme-tyrant
 [MoHexo]: https://github.com/moyuqi/hexo-theme-MoHexo
 [writing]: https://github.com/yunlzheng/hexo-themes-writing
+[Striped]: https://github.com/battlemidget/hexo-theme-striped
