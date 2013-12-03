@@ -26,7 +26,7 @@ git clone <repository> themes/<theme-name>
 - **[MoHexo]** - A hexo theme,base on bootstrap.
 - **[writing]** - A small and sample hexo theme base on light
 - **[Striped]** - html5/css3/responsive theme
-- **[Winterland]** - A minimalist theme based on light with living background
+- **[Winterland]** - A minimalist theme based on [Light] with living background
 ## Development
 
 Check [theme development](http://zespia.tw/hexo/docs/themes.html) for more info.
@@ -51,3 +51,4 @@ You can edit this page to add your theme to the list.
 [MoHexo]: https://github.com/moyuqi/hexo-theme-MoHexo
 [writing]: https://github.com/yunlzheng/hexo-themes-writing
 [Striped]: https://github.com/battlemidget/hexo-theme-striped
+[Winterland]:https://github.com/winterland1989/hexo-theme-winterland
