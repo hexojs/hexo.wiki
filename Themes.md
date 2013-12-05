@@ -27,6 +27,8 @@ git clone <repository> themes/<theme-name>
 - **[writing]** - A small and sample hexo theme base on light
 - **[Striped]** - html5/css3/responsive theme
 - **[Winterland]** - A minimalist theme based on [Light] with living background
+- **[Coolblue]** - Styleshout's Coolblue ported to Hexo
+
 ## Development
 
 Check [theme development](http://zespia.tw/hexo/docs/themes.html) for more info.
@@ -52,3 +54,4 @@ You can edit this page to add your theme to the list.
 [writing]: https://github.com/yunlzheng/hexo-themes-writing
 [Striped]: https://github.com/battlemidget/hexo-theme-striped
 [Winterland]:https://github.com/winterland1989/hexo-theme-winterland
+[Coolblue]: https://github.com/battlemidget/hexo-theme-coolblue
