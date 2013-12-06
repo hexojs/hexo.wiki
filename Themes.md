@@ -28,7 +28,7 @@ git clone <repository> themes/<theme-name>
 - **[Striped]** - html5/css3/responsive theme
 - **[Winterland]** - A minimalist theme based on [Light] with living background
 - **[Coolblue]** - Styleshout's Coolblue ported to Hexo
-- **[Mame]** - another minimalism theme for hexo
+- **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
 
 ## Development
 
