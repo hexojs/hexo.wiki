@@ -29,6 +29,7 @@ git clone <repository> themes/<theme-name>
 - **[Winterland]** - A minimalist theme based on [Light] with living background
 - **[Coolblue]** - Styleshout's Coolblue ported to Hexo
 - **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
+- **[sidebar](https://github.com/hardywu/hexo-theme-sidebar)** - another theme based on light with a simple sidebar.
 
 ## Development
 
