@@ -30,6 +30,7 @@ git clone <repository> themes/<theme-name>
 - **[Coolblue]** - Styleshout's Coolblue ported to Hexo
 - **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
 - **[sidebar](https://github.com/hardywu/hexo-theme-sidebar)** - another theme based on light with a simple sidebar.
+- **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
 
 ## Development
 
