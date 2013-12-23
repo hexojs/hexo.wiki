@@ -64,6 +64,7 @@ Migrator helps you migrate from other system easily.
 ## Console
 
 - [hexo-gzip] - gzip hexo static files, in order to avoid Apache2/Nginx gzipping at the fly (better performance)
+- [hexo-broken-link-checker](https://github.com/sergiolepore/hexo-broken-link-checker) - Detects links that don't work, missing images and redirects.
 
 ## Development
 
