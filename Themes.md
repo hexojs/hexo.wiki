@@ -31,6 +31,7 @@ git clone <repository> themes/<theme-name>
 - **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
 - **[sidebar](https://github.com/hardywu/hexo-theme-sidebar)** - another theme based on light with a simple sidebar.
 - **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
+- **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架.
 
 ## Development
 
@@ -58,3 +59,4 @@ You can edit this page to add your theme to the list.
 [Striped]: https://github.com/battlemidget/hexo-theme-striped
 [Winterland]:https://github.com/winterland1989/hexo-theme-winterland
 [Coolblue]: https://github.com/battlemidget/hexo-theme-coolblue
+[chenall]: https://github.com/chenall/hexo-theme-chenall
