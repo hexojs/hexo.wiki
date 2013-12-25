@@ -41,7 +41,7 @@ Renderer is used to process specific files.
 - [hexo-renderer-jade] - Jade
 - [hexo-renderer-less] - Less
 - [hexo-renderer-markdownjs] - Markdown
-- [hexo-renderer-pandoc] - Markdown
+- [hexo-renderer-pandoc] - [Markdown, Textile, reST]
 
 ## Migrator
 
