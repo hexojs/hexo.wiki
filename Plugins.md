@@ -65,6 +65,7 @@ Migrator helps you migrate from other system easily.
 
 - [hexo-gzip] - gzip hexo static files, in order to avoid Apache2/Nginx gzipping at the fly (better performance)
 - [hexo-broken-link-checker](https://github.com/sergiolepore/hexo-broken-link-checker) - Detects links that don't work, missing images and redirects.
+- [hexo-relative-path] - Replaces links to local file with relative path, easier publish to any web hosts.
 
 ## Development
 
@@ -85,3 +86,4 @@ You can edit this page to add your plugin to the list.
 [hexo-gzip]: https://github.com/itwars/hexo-gzip
 [hexo-renderer-markdownjs]: https://github.com/battlemidget/hexo-renderer-markdownjs
 [hexo-renderer-pandoc]: https://github.com/wzpan/hexo-renderer-pandoc
+[hexo-relative-path]: https://github.com/kywk/hexo-relative-path
