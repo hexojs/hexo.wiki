@@ -33,6 +33,7 @@ git clone <repository> themes/<theme-name>
 - **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
 - **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架.
 - **[hexo-jade-barebone]** - Barebone theme for Hexo implemented with Jade and Less.
+- **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo. 
 
 ## Development
 
@@ -62,3 +63,4 @@ You can edit this page to add your theme to the list.
 [Coolblue]: https://github.com/battlemidget/hexo-theme-coolblue
 [chenall]: https://github.com/chenall/hexo-theme-chenall
 [hexo-jade-barebone]: https://github.com/widatama/hexo-jade-barebone
+[biture]: https://github.com/kywk/hexo-theme-biture
