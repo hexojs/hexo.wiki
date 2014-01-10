@@ -31,7 +31,7 @@ git clone <repository> themes/<theme-name>
 - **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
 - **[sidebar](https://github.com/hardywu/hexo-theme-sidebar)** - another theme based on light with a simple sidebar.
 - **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
-- **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架.
+- **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架,支持多个分类,用户配置,更多功能请看介绍.
 - **[hexo-jade-barebone]** - Barebone theme for Hexo implemented with Jade and Less.
 - **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo. 
 
