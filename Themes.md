@@ -34,6 +34,7 @@ git clone <repository> themes/<theme-name>
 - **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架,支持多个分类,用户配置,更多功能请看介绍.
 - **[hexo-jade-barebone]** - Barebone theme for Hexo implemented with Jade and Less.
 - **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo. 
+- **[casper]** - Ghost Casper hexo port.
 
 ## Development
 
@@ -64,3 +65,4 @@ You can edit this page to add your theme to the list.
 [chenall]: https://github.com/chenall/hexo-theme-chenall
 [hexo-jade-barebone]: https://github.com/widatama/hexo-jade-barebone
 [biture]: https://github.com/kywk/hexo-theme-biture
+[casper]: https://github.com/kywk/hexo-theme-casper
