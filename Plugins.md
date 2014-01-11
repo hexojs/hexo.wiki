@@ -5,7 +5,7 @@
 Execute the following command.
 
 ``` bash
-npm install <plugin-name> --save
+$ npm install <plugin-name> --save
 ```
 
 ### Update
@@ -13,7 +13,7 @@ npm install <plugin-name> --save
 Execute the following command.
 
 ``` bash
-npm update
+$ npm update
 ```
 
 ### Uninstall
@@ -21,7 +21,7 @@ npm update
 Execute the following command. Don't forget to disable the plugin before uninstalling.
 
 ``` bash
-npm uninstall <plugin-name>
+$ npm uninstall <plugin-name>
 ```
 
 ## Generator
@@ -36,7 +36,7 @@ Generator is used to generate static files.
 Renderer is used to process specific files.
 
 - [hexo-renderer-coffeescript] - CoffeeScript
-- ~~[hexo-renderer-discount] - Discount~~ Not recommended, it doesn't support Node.js 0.10+
+- ~~hexo-renderer-discount - Discount~~ Not recommended, it doesn't support Node.js 0.10+
 - [hexo-renderer-haml] - Haml
 - [hexo-renderer-jade] - Jade
 - [hexo-renderer-less] - Less
@@ -73,15 +73,14 @@ Check [plugin development](http://zespia.tw/hexo/docs/plugins.html) for more inf
 
 You can edit this page to add your plugin to the list.
 
-[hexo-generator-feed]: https://github.com/tommy351/hexo-plugins/tree/master/generator/feed
-[hexo-generator-sitemap]: https://github.com/tommy351/hexo-plugins/tree/master/generator/sitemap
-[hexo-renderer-coffeescript]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/coffeescript
-[hexo-renderer-haml]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/haml
-[hexo-renderer-jade]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/jade
-[hexo-renderer-less]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/less
-[hexo-migrator-rss]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/rss
-[hexo-migrator-wordpress]: https://github.com/tommy351/hexo-plugins/tree/master/migrator/wordpress
-[hexo-renderer-discount]: https://github.com/tommy351/hexo-plugins/tree/master/renderer/discount
+[hexo-generator-feed]: https://github.com/hexojs/hexo-generator-feed
+[hexo-generator-sitemap]: https://github.com/hexojs/hexo-generator-sitemap
+[hexo-renderer-coffeescript]: https://github.com/hexojs/hexo-renderer-coffeescript
+[hexo-renderer-haml]: https://github.com/hexojs/hexo-renderer-haml
+[hexo-renderer-jade]: https://github.com/hexojs/hexo-renderer-jade
+[hexo-renderer-less]: https://github.com/hexojs/hexo-renderer-less
+[hexo-migrator-rss]: https://github.com/hexojs/hexo-migrator-rss
+[hexo-migrator-wordpress]: https://github.com/hexojs/hexo-migrator-wordpress
 [hexo-summarizer]: https://github.com/vfasky/hexo-summarizer
 [hexo-gzip]: https://github.com/itwars/hexo-gzip
 [hexo-renderer-markdownjs]: https://github.com/battlemidget/hexo-renderer-markdownjs
