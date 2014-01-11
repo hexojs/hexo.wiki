@@ -3,12 +3,13 @@
 Execute the following command, and modify `theme` in `_config.yml` to `theme-name`。
 
 ``` bash
-git clone <repository> themes/<theme-name>
+$ git clone <repository> themes/<theme-name>
 ```
 
 ## List
 
-- **[Light]** - The default theme of Hexo.
+- **[Landscape]** - The default theme of Hexo 2.4+.
+- **[Light]** - The default theme of legacy Hexo.
 - **[Phase]** - The most beautiful theme for Hexo.
 - **[Memoir]** - A simple theme for Hexo.
 - **[Persona Dark]** - A beautiful dark theme based on Light.
@@ -42,8 +43,9 @@ Check [theme development](http://zespia.tw/hexo/docs/themes.html) for more info.
 
 You can edit this page to add your theme to the list.
 
-[Light]: https://github.com/tommy351/hexo-theme-light
-[Phase]: https://github.com/tommy351/hexo-theme-phase
+[Landscape]: https://github.com/hexojs/hexo-theme-landscape
+[Light]: https://github.com/hexojs/hexo-theme-light
+[Phase]: https://github.com/hexojs/hexo-theme-phase
 [Memoir]: https://github.com/yhben/hexo-theme-memoir
 [Persona Dark]: https://github.com/thiagopnts/hexo-persona-dark
 [Pithiness]: https://github.com/okoala/hexo-theme-pithiness
