@@ -36,7 +36,7 @@ Generator is used to generate static files.
 Renderer is used to process specific files.
 
 - [hexo-renderer-coffeescript] - CoffeeScript
-- ~~hexo-renderer-discount - Discount~~ Not recommended, it doesn't support Node.js 0.10+
+- ~~hexo-renderer-discount - Discount~~ Deprecated, it doesn't support Node.js 0.10+
 - [hexo-renderer-haml] - Haml
 - [hexo-renderer-jade] - Jade
 - [hexo-renderer-less] - Less
