@@ -19,7 +19,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Modernist]** - Another Hexo theme, simple, responsive. Added [duoshuo](http://duoshuo.com/) comment plugin.
 - **[Perry]** - A clean, minimalist theme, one column, no sidebar. 
 - **[flat]** - A simple Theme for hexo. based at the default theme "light"
-- **[pacman]** - A theme for hexo.
+- **[pacman]** - A flat and responsive design theme for Hexo.
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 - **[Sagi]** - Another theme for hexo
 - **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
