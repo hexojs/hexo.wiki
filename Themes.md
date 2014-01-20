@@ -36,6 +36,7 @@ $ git clone <repository> themes/<theme-name>
 - **[hexo-jade-barebone]** - Barebone theme for Hexo implemented with Jade and Less.
 - **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo. 
 - **[casper]** - Ghost Casper hexo port.
+- **[AWE]** - An Awesome UI Kit based theme for Hexo.
 
 ## Development
 
@@ -68,3 +69,4 @@ You can edit this page to add your theme to the list.
 [hexo-jade-barebone]: https://github.com/widatama/hexo-jade-barebone
 [biture]: https://github.com/kywk/hexo-theme-biture
 [casper]: https://github.com/kywk/hexo-theme-casper
+[AWE]: https://github.com/kywk/hexo-theme-awe
