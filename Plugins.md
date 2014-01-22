@@ -56,6 +56,7 @@ Migrator helps you migrate from other system easily.
 - [hexo-tag-emojis](https://github.com/sergiolepore/hexo-tag-emojis) - Allows you to insert [emojis](http://www.emoji-cheat-sheet.com/) on your blog posts.
 - [hexo-tag-gdriveimage](https://github.com/sergiolepore/hexo-tag-gdriveimage) - Allows you to embed an image stored on your Google Drive account.
 - [hexo-tag-vimhighlight](https://github.com/ppwwyyxx/hexo-tag-vimhighlight) - Use vim to highlight code in your markdown source.
+- [hexo-tag-eval] - Execute helper in your post.
 
 ## Helper
 
@@ -86,3 +87,4 @@ You can edit this page to add your plugin to the list.
 [hexo-renderer-markdownjs]: https://github.com/battlemidget/hexo-renderer-markdownjs
 [hexo-renderer-pandoc]: https://github.com/wzpan/hexo-renderer-pandoc
 [hexo-relative-path]: https://github.com/kywk/hexo-relative-path
+[hexo-tag-eval]: https://github.com/kywk/hexo-tag-eval
