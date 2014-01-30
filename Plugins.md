@@ -30,6 +30,7 @@ Generator is used to generate static files.
 
 - [hexo-generator-feed] - RSS Feed
 - [hexo-generator-sitemap] - Sitemap
+- [hexo-generator-minify] - generate site with minified CSS and JS
 
 ## Renderer
 
@@ -88,3 +89,4 @@ You can edit this page to add your plugin to the list.
 [hexo-renderer-pandoc]: https://github.com/wzpan/hexo-renderer-pandoc
 [hexo-relative-path]: https://github.com/kywk/hexo-relative-path
 [hexo-tag-eval]: https://github.com/kywk/hexo-tag-eval
+[hexo-generator-minify]: https://github.com/flerro/hexo-generator-minify
