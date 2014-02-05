@@ -56,6 +56,7 @@ Migrator helps you migrate from other system easily.
 - [hexo-local-images](https://github.com/wsk3201/hexo-local-image) - Allows you to embed images stored on github
 - [hexo-tag-emojis](https://github.com/sergiolepore/hexo-tag-emojis) - Allows you to insert [emojis](http://www.emoji-cheat-sheet.com/) on your blog posts.
 - [hexo-tag-gdriveimage](https://github.com/sergiolepore/hexo-tag-gdriveimage) - Allows you to embed an image stored on your Google Drive account.
+- [hexo-qiniu-sync](https://github.com/gyk001/hexo-qiniu-sync) - This is a hexo tag plugin which help you to embed static file stored on qiniu. 
 - [hexo-tag-vimhighlight](https://github.com/ppwwyyxx/hexo-tag-vimhighlight) - Use vim to highlight code in your markdown source.
 - [hexo-tag-eval] - Execute helper in your post.
 
