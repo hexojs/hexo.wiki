@@ -20,6 +20,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Perry]** - A clean, minimalist theme, one column, no sidebar. 
 - **[flat]** - A simple Theme for hexo. based at the default theme "light"
 - **[pacman]** - A flat and responsive design theme for Hexo.
+- **[pacmanhover]** - 基于pacman，改变颜色和添加了一些浮动效果。
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 - **[Sagi]** - Another theme for hexo
 - **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
@@ -56,6 +57,7 @@ You can edit this page to add your theme to the list.
 [Perry]: https://github.com/cinvro/hexo-theme-perry
 [flat]: https://github.com/reee/hexo-theme-flat
 [pacman]: https://github.com/A-limon/pacman
+[pacmanhover]: https://github.com/uruir/pacmanhover
 [Greyshade]: https://github.com/nuklly/hexo-theme-greyshade
 [Sagi]: https://github.com/xinlinqi/hexo-theme-sagi
 [Raytaylorism]: https://github.com/raytaylorlin/hexo-theme-raytaylorism
