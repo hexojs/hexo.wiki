@@ -21,6 +21,7 @@ $ git clone <repository> themes/<theme-name>
 - **[flat]** - A simple Theme for hexo. based at the default theme "light"
 - **[pacman]** - A flat and responsive design theme for Hexo.
 - **[pacmanhover]** - 基于pacman，改变颜色和添加了一些浮动效果。
+- **[pacmanBlue]** - A simple blue theme, base on pacman.
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 - **[Sagi]** - Another theme for hexo
 - **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
