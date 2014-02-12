@@ -12,3 +12,4 @@ Are you using Hexo? Enter your site here!
 - [Mitch Pirtle](http://mitchitize.me/)
 - [Bert's Blog](blog.lazywei.com) ([Source](https://github.com/lazywei/lazywei.github.io/tree/source))
 - [HaHack](http://hahack.com)
+- [StanZheng's Blog](http://stanzh.com)
