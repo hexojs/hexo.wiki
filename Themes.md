@@ -58,6 +58,7 @@ You can edit this page to add your theme to the list.
 [flat]: https://github.com/reee/hexo-theme-flat
 [pacman]: https://github.com/A-limon/pacman
 [pacmanhover]: https://github.com/uruir/pacmanhover
+[pacmanBlue]: https://github.com/youfei/pacmanBlue
 [Greyshade]: https://github.com/nuklly/hexo-theme-greyshade
 [Sagi]: https://github.com/xinlinqi/hexo-theme-sagi
 [Raytaylorism]: https://github.com/raytaylorlin/hexo-theme-raytaylorism
