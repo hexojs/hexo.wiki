@@ -39,6 +39,7 @@ $ git clone <repository> themes/<theme-name>
 - **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo. 
 - **[casper]** - Ghost Casper hexo port.
 - **[AWE]** - An Awesome UI Kit based theme for Hexo.
+- **[Cover]** - A chic Hexo theme with facebook-like cover photo. Forked from [writing](https://github.com/yunlzheng/hexo-themes-writing).
 
 ## Development
 
