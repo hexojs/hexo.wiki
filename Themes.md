@@ -75,3 +75,4 @@ You can edit this page to add your theme to the list.
 [biture]: https://github.com/kywk/hexo-theme-biture
 [casper]: https://github.com/kywk/hexo-theme-casper
 [AWE]: https://github.com/kywk/hexo-theme-awe
+[Cover]: https://github.com/daisygao/hexo-themes-cover
