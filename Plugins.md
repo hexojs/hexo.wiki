@@ -70,6 +70,10 @@ Migrator helps you migrate from other system easily.
 - [hexo-broken-link-checker](https://github.com/sergiolepore/hexo-broken-link-checker) - Detects links that don't work, missing images and redirects.
 - [hexo-relative-path] - Replaces links to local file with relative path, easier publish to any web hosts.
 
+## Others
+
+- [hexo-livereload] - Refresh the browser when files changed
+
 ## Development
 
 Check [plugin development](http://zespia.tw/hexo/docs/plugins.html) for more info.
@@ -91,3 +95,4 @@ You can edit this page to add your plugin to the list.
 [hexo-relative-path]: https://github.com/kywk/hexo-relative-path
 [hexo-tag-eval]: https://github.com/kywk/hexo-tag-eval
 [hexo-generator-minify]: https://github.com/flerro/hexo-generator-minify
+[hexo-livereload]: https://github.com/hexojs/hexo-livereload
