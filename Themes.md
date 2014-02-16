@@ -32,6 +32,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Winterland]** - A minimalist theme based on [Light] with living background
 - **[Coolblue]** - Styleshout's Coolblue ported to Hexo
 - **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
+- **[forked mame](https://github.com/rwxes/hexo-theme-mame)** - A forked & modified version of mame.
 - **[sidebar](https://github.com/hardywu/hexo-theme-sidebar)** - another theme based on light with a simple sidebar.
 - **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
 - **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架,支持多个分类,用户配置,更多功能请看介绍.
