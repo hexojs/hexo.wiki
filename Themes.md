@@ -41,6 +41,7 @@ $ git clone <repository> themes/<theme-name>
 - **[casper]** - Ghost Casper hexo port.
 - **[AWE]** - An Awesome UI Kit based theme for Hexo.
 - **[Cover]** - A chic Hexo theme with facebook-like cover photo. Forked from [writing](https://github.com/yunlzheng/hexo-themes-writing).
+- **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
 
 ## Development
 
@@ -77,3 +78,4 @@ You can edit this page to add your theme to the list.
 [casper]: https://github.com/kywk/hexo-theme-casper
 [AWE]: https://github.com/kywk/hexo-theme-awe
 [Cover]: https://github.com/daisygao/hexo-themes-cover
+[nut]: https://github.com/seff/nut
