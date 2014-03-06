@@ -50,6 +50,7 @@ Migrator helps you migrate from other system easily.
 
 - [hexo-migrator-rss] - RSS
 - [hexo-migrator-wordpress] - WordPress
+- [hexo-migrator-image](https://github.com/akfish/hexo-migrator-image) - Migrates any remote or local images referenced in Markdown files
 
 ## Tag
 
