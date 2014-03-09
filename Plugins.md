@@ -60,6 +60,7 @@ Migrator helps you migrate from other system easily.
 - [hexo-qiniu-sync](https://github.com/gyk001/hexo-qiniu-sync) - This is a hexo tag plugin which help you to embed static file stored on qiniu. 
 - [hexo-tag-vimhighlight](https://github.com/ppwwyyxx/hexo-tag-vimhighlight) - Use vim to highlight code in your markdown source.
 - [hexo-tag-eval] - Execute helper in your post.
+- [hexo-math](https://github.com/akfish/hexo-math) - Render math equations with [MathJax](http://www.mathjax.org/)
 
 ## Helper
 
