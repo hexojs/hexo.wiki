@@ -43,6 +43,8 @@ Renderer is used to process specific files.
 - [hexo-renderer-less] - Less
 - [hexo-renderer-markdownjs] - Markdown
 - [hexo-renderer-pandoc] - [Markdown, Textile, reST]
+- [hexo-renderer-sass] - SCSS (using Node-Sass)
+- [hexo-renderer-ruby-sass] - Sass (Ruby Sass with Compass support)
 
 ## Migrator
 
@@ -98,3 +100,5 @@ You can edit this page to add your plugin to the list.
 [hexo-tag-eval]: https://github.com/kywk/hexo-tag-eval
 [hexo-generator-minify]: https://github.com/flerro/hexo-generator-minify
 [hexo-livereload]: https://github.com/hexojs/hexo-livereload
+[hexo-renderer-sass]: https://github.com/knksmith57/hexo-renderer-sass
+[hexo-renderer-ruby-sass]: https://github.com/abstracthat/hexo-renderer-ruby-sass
