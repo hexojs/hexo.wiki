@@ -42,7 +42,7 @@ $ git clone <repository> themes/<theme-name>
 - **[AWE]** - An Awesome UI Kit based theme for Hexo.
 - **[Cover]** - A chic Hexo theme with facebook-like cover photo. Forked from [writing](https://github.com/yunlzheng/hexo-themes-writing).
 - **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
-- **[strict]** - A clean, minimal theme for hexo.
+- **[Strict]** - A clean, minimal theme for hexo.
 
 ## Development
 
@@ -80,4 +80,4 @@ You can edit this page to add your theme to the list.
 [AWE]: https://github.com/kywk/hexo-theme-awe
 [Cover]: https://github.com/daisygao/hexo-themes-cover
 [nut]: https://github.com/seff/nut
-[strict]: https://github.com/unmric/hexo-theme-strict
+[Strict]: https://github.com/unmric/hexo-theme-strict
