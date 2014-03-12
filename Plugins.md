@@ -63,6 +63,7 @@ Migrator helps you migrate from other system easily.
 - [hexo-tag-vimhighlight](https://github.com/ppwwyyxx/hexo-tag-vimhighlight) - Use vim to highlight code in your markdown source.
 - [hexo-tag-eval] - Execute helper in your post.
 - [hexo-math](https://github.com/akfish/hexo-math) - Render math equations with [MathJax](http://www.mathjax.org/)
+- [hexo-uml-tag](https://github.com/akfish/hexo-tag-uml) - Render UML sequence diagram in your blog powered by [Jumly](http://jumly.tmtk.net/)
 
 ## Helper
 
