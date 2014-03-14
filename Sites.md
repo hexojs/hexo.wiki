@@ -1,6 +1,6 @@
 Are you using Hexo? Enter your site here!
 
-- [Hexo](http://zespia.tw/hexo/) ([Source](https://github.com/tommy351/hexo/tree/site))
+- [Hexo](http://zespia.tw/hexo/) ([Source](https://github.com/hexojs/hexo.io))
 - [Zespia](http://zespia.tw/)
 - [Lucifr](http://lucifr.com/)
 - [Heroic Yang](http://heroicyang.com/)
