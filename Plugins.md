@@ -57,6 +57,8 @@ Migrator helps you migrate from other system easily.
 
 ## Tag
 
+Tag helps you insert specified content in your post quickly.
+
 - [hexo-local-images](https://github.com/wsk3201/hexo-local-image) - Allows you to embed images stored on github
 - [hexo-tag-emojis](https://github.com/sergiolepore/hexo-tag-emojis) - Allows you to insert [emojis](http://www.emoji-cheat-sheet.com/) on your blog posts.
 - [hexo-tag-gdriveimage](https://github.com/sergiolepore/hexo-tag-gdriveimage) - Allows you to embed an image stored on your Google Drive account.
@@ -68,9 +70,13 @@ Migrator helps you migrate from other system easily.
 
 ## Helper
 
+Helper is used in theme to help you insert specified content quickly.
+
 - [hexo-summarizer] - Automatic summarization
 
 ## Console
+
+Console is the interface between Hexo and you.
 
 - [hexo-gzip] - gzip hexo static files, in order to avoid Apache2/Nginx gzipping at the fly (better performance)
 - [hexo-broken-link-checker](https://github.com/sergiolepore/hexo-broken-link-checker) - Detects links that don't work, missing images and redirects.
