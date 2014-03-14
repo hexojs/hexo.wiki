@@ -20,7 +20,6 @@ $ git clone <repository> themes/<theme-name>
 - **[Perry]** - A clean, minimalist theme, one column, no sidebar. 
 - **[flat]** - A simple Theme for hexo. based at the default theme "light"
 - **[pacman]** - A flat and responsive design theme for Hexo.
-- **[Jacman]** - A simple and cool theme based on pacman.Modified some colors features and display.
 - **[pacmanhover]** - 基于pacman，改变颜色和添加了一些浮动效果。
 - **[pacmanBlue]** - A simple blue theme, base on pacman.
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
@@ -44,6 +43,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Cover]** - A chic Hexo theme with facebook-like cover photo. Forked from [writing](https://github.com/yunlzheng/hexo-themes-writing).
 - **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
 - **[Strict]** - A clean, minimal and responsive theme for hexo．
+- **[Jacman]** - A simple and cool theme based on [pacman].Modified some colors features and display.
 
 ## Development
 
