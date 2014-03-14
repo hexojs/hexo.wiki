@@ -81,7 +81,7 @@ Migrator helps you migrate from other system easily.
 
 ## Development
 
-Check [plugin development](http://zespia.tw/hexo/docs/plugins.html) for more info.
+Check [plugin development](http://hexo.io/docs/plugins.html) for more info.
 
 You can edit this page to add your plugin to the list.
 
