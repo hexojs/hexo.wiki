@@ -31,6 +31,7 @@ Generator is used to generate static files.
 - [hexo-generator-feed] - RSS Feed
 - [hexo-generator-sitemap] - Sitemap
 - [hexo-generator-minify] - generate site with minified CSS and JS
+- [hexo-yuidoc] - Generate YUIDoc
 
 ## Renderer
 
@@ -103,3 +104,4 @@ You can edit this page to add your plugin to the list.
 [hexo-livereload]: https://github.com/hexojs/hexo-livereload
 [hexo-renderer-sass]: https://github.com/knksmith57/hexo-renderer-sass
 [hexo-renderer-ruby-sass]: https://github.com/abstracthat/hexo-renderer-ruby-sass
+[hexo-yuidoc]: https://github.com/hexojs/hexo-yuidoc
