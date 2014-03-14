@@ -47,7 +47,7 @@ $ git clone <repository> themes/<theme-name>
 
 ## Development
 
-Check [theme development](http://zespia.tw/hexo/docs/themes.html) for more info.
+Check [theme development](http://hexo.io/docs/themes.html) for more info.
 
 You can edit this page to add your theme to the list.
 
