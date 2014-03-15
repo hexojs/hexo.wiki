@@ -44,6 +44,7 @@ $ git clone <repository> themes/<theme-name>
 - **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
 - **[Strict]** - A clean, minimal and responsive theme for hexo．
 - **[Jacman]** - A simple and cool theme based on [pacman].Modified some colors features and display.
+- **[Noderce]** - Just anthor hexo theme.
 
 ## Development
 
@@ -83,3 +84,4 @@ You can edit this page to add your theme to the list.
 [Cover]: https://github.com/daisygao/hexo-themes-cover
 [nut]: https://github.com/seff/nut
 [Strict]: https://github.com/unmric/hexo-theme-strict
+[Noderce]: https://github.com/willerce/hexo-theme-noderce
