@@ -68,6 +68,7 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-tag-eval] - Execute helper in your post.
 - [hexo-math](https://github.com/akfish/hexo-math) - Render math equations with [MathJax](http://www.mathjax.org/)
 - [hexo-uml-tag](https://github.com/akfish/hexo-tag-uml) - Render UML sequence diagram in your blog powered by [Jumly](http://jumly.tmtk.net/)
+- [hexo-tag-bootstrap] - A collections of Hexo tag plugins.
 
 ## Helper
 
@@ -107,6 +108,7 @@ You can edit this page to add your plugin to the list.
 [hexo-renderer-pandoc]: https://github.com/wzpan/hexo-renderer-pandoc
 [hexo-relative-path]: https://github.com/kywk/hexo-relative-path
 [hexo-tag-eval]: https://github.com/kywk/hexo-tag-eval
+[hexo-tag-bootstrap]: https://github.com/wzpan/hexo-tag-bootstrap
 [hexo-generator-minify]: https://github.com/flerro/hexo-generator-minify
 [hexo-livereload]: https://github.com/hexojs/hexo-livereload
 [hexo-renderer-sass]: https://github.com/knksmith57/hexo-renderer-sass
