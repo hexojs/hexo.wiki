@@ -45,6 +45,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Strict]** - A clean, minimal and responsive theme for hexo．
 - **[Jacman]** - A simple and cool theme based on [pacman].Modified some colors features and display.
 - **[Noderce]** - Just anthor hexo theme.
+- **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
 
 ## Development
 
@@ -85,3 +86,4 @@ You can edit this page to add your theme to the list.
 [nut]: https://github.com/seff/nut
 [Strict]: https://github.com/unmric/hexo-theme-strict
 [Noderce]: https://github.com/willerce/hexo-theme-noderce
+[Freemind]: https://github.com/wzpan/freemind
