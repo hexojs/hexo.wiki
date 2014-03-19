@@ -46,6 +46,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Jacman]** - A simple and cool theme based on [pacman].Modified some colors features and display.
 - **[Noderce]** - Just anthor hexo theme.
 - **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
+- **[Redirect]** - A theme that generates 301 redirection pages for site migration
 
 ## Development
 
@@ -87,3 +88,4 @@ You can edit this page to add your theme to the list.
 [Strict]: https://github.com/unmric/hexo-theme-strict
 [Noderce]: https://github.com/willerce/hexo-theme-noderce
 [Freemind]: https://github.com/wzpan/freemind
+[Redirect]: https://github.com/akfish/hexo-theme-redirect
