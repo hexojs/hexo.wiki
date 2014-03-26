@@ -87,5 +87,5 @@ You can edit this page to add your theme to the list.
 [nut]: https://github.com/seff/nut
 [Strict]: https://github.com/unmric/hexo-theme-strict
 [Noderce]: https://github.com/willerce/hexo-theme-noderce
-[Freemind]: https://github.com/wzpan/freemind
+[Freemind]: https://github.com/wzpan/hexo-theme-freemind
 [Redirect]: https://github.com/akfish/hexo-theme-redirect
