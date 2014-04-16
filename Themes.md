@@ -47,6 +47,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Noderce]** - Just anthor hexo theme.
 - **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration
+- **[RagingCat]** - A clean, simple and colorful theme based on [pacman].  
 
 ## Development
 
@@ -89,3 +90,4 @@ You can edit this page to add your theme to the list.
 [Noderce]: https://github.com/willerce/hexo-theme-noderce
 [Freemind]: https://github.com/wzpan/hexo-theme-freemind
 [Redirect]: https://github.com/akfish/hexo-theme-redirect
+[RagingCat]: https://github.com/RagingCat/hexo-theme-ragingcat
