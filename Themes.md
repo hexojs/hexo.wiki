@@ -49,6 +49,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration
 - **[Ragingcat]** - A clean, simple and colorful theme based on [pacman].  
 - **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
+
 ## Development
 
 Check [theme development](http://hexo.io/docs/themes.html) for more info.
