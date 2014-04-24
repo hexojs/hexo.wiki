@@ -46,6 +46,7 @@ Renderer is used to process specific files.
 - [hexo-renderer-pandoc] - [Markdown, Textile, reST]
 - [hexo-renderer-sass] - SCSS (using Node-Sass)
 - [hexo-renderer-ruby-sass] - Sass (Ruby Sass with Compass support)
+- [hexo-renderer-myth](https://github.com/deepak1556/hexo-renderer-myth) - Myth support
 
 ## Migrator
 
