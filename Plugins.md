@@ -47,6 +47,7 @@ Renderer is used to process specific files.
 - [hexo-renderer-sass] - SCSS (using Node-Sass)
 - [hexo-renderer-ruby-sass] - Sass (Ruby Sass with Compass support)
 - [hexo-renderer-myth](https://github.com/deepak1556/hexo-renderer-myth) - Myth support
+- [hexo-renderer-dot] - doT
 
 ## Migrator
 
@@ -115,3 +116,4 @@ You can edit this page to add your plugin to the list.
 [hexo-renderer-sass]: https://github.com/knksmith57/hexo-renderer-sass
 [hexo-renderer-ruby-sass]: https://github.com/abstracthat/hexo-renderer-ruby-sass
 [hexo-yuidoc]: https://github.com/hexojs/hexo-yuidoc
+[hexo-renderer-dot]: https://github.com/hexojs/hexo-renderer-dot
