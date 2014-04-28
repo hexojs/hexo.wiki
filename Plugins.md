@@ -32,6 +32,7 @@ Generator is used to generate static files.
 - [hexo-generator-sitemap] - Sitemap
 - [hexo-generator-minify] - generate site with minified CSS and JS
 - [hexo-yuidoc] - Generate YUIDoc
+- [hexo-generator-alias] - Generate alias pages for redirecting to posts, pages or URL.
 
 ## Renderer
 
@@ -117,3 +118,4 @@ You can edit this page to add your plugin to the list.
 [hexo-renderer-ruby-sass]: https://github.com/abstracthat/hexo-renderer-ruby-sass
 [hexo-yuidoc]: https://github.com/hexojs/hexo-yuidoc
 [hexo-renderer-dot]: https://github.com/hexojs/hexo-renderer-dot
+[hexo-generator-alias]: https://github.com/hexojs/hexo-generator-alias
