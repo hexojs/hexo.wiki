@@ -38,6 +38,8 @@ Generator is used to generate static files.
 
 Renderer is used to process specific files.
 
+- [hexo-renderer-ejs] - EJS
+- [hexo-renderer-stylus] - Stylus
 - [hexo-renderer-coffeescript] - CoffeeScript
 - ~~hexo-renderer-discount - Discount~~ Deprecated, it doesn't support Node.js 0.10+
 - [hexo-renderer-haml] - Haml
@@ -119,3 +121,5 @@ You can edit this page to add your plugin to the list.
 [hexo-yuidoc]: https://github.com/hexojs/hexo-yuidoc
 [hexo-renderer-dot]: https://github.com/hexojs/hexo-renderer-dot
 [hexo-generator-alias]: https://github.com/hexojs/hexo-generator-alias
+[hexo-renderer-ejs]: https://github.com/hexojs/hexo-renderer-ejs
+[hexo-renderer-stylus]: https://github.com/hexojs/hexo-renderer-stylus
