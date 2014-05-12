@@ -2,11 +2,11 @@
 
 **TODO:**
   
-- More powerfule populate options for Warehouse.
+- More powerful populate options for Warehouse.
 
 ### Add `future` config
   
-Publishs future posts.
+Publishes future posts.
   
 **TODO:**
   
