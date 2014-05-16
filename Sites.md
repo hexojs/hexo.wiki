@@ -14,3 +14,4 @@ Are you using Hexo? Enter your site here!
 - [HaHack](http://hahack.com)
 - [StanZheng's Blog](http://stanzh.com)
 - [WOOMOO](http://woomoo.in/) ([Source](https://github.com/woomooinc/woomoo))
+- [Sergio Lepore](http://www.sergiolepore.net/) ([Source](https://github.com/sergiolepore/sergiolepore.github.io/tree/source))
