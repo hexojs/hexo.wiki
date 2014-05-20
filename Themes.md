@@ -12,43 +12,49 @@ $ git clone <repository> themes/<theme-name>
 - **[Light]** - The default theme of legacy Hexo.
 - **[Phase]** - The most beautiful theme for Hexo.
 - **[Memoir]** - A simple theme for Hexo.
-- **[Persona Dark]** - A beautiful dark theme based on Light.
 - **[Pithiness]** - The theme for Hexo. Work in Progress. Responsive fancybox.
-- **[paperbox]** - A simple papaer like theme for hexo, forked from light.
-- **[DamnClean]** - A clean and minimalist theme based on [Light]
 - **[Modernist]** - Another Hexo theme, simple, responsive. Added [duoshuo](http://duoshuo.com/) comment plugin.
-- **[Perry]** - A clean, minimalist theme, one column, no sidebar. 
-- **[flat]** - A simple Theme for hexo. based at the default theme "light"
-- **[pacman]** - A flat and responsive design theme for Hexo.
-- **[pacmanhover]** - 基于pacman，改变颜色和添加了一些浮动效果。
-- **[pacmanBlue]** - A simple blue theme, base on pacman.
+- **[Perry]** - A clean, minimalist theme, one column, no sidebar.
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 - **[Sagi]** - Another theme for hexo
 - **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
-- **[tyrant]** - A simple Theme for hexo whitch based at the default theme "light".
 - **[MoHexo]** - A hexo theme,base on bootstrap.
-- **[writing]** - A small and sample hexo theme base on light
 - **[Striped]** - html5/css3/responsive theme
-- **[Winterland]** - A minimalist theme based on [Light] with living background
 - **[Coolblue]** - Styleshout's Coolblue ported to Hexo
 - **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
 - **[forked mame](https://github.com/rwxes/hexo-theme-mame)** - A forked & modified version of mame.
-- **[sidebar](https://github.com/hardywu/hexo-theme-sidebar)** - another theme based on light with a simple sidebar.
 - **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
 - **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架,支持多个分类,用户配置,更多功能请看介绍.
 - **[hexo-jade-barebone]** - Barebone theme for Hexo implemented with Jade and Less.
 - **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo. 
 - **[casper]** - Ghost Casper hexo port.
 - **[AWE]** - An Awesome UI Kit based theme for Hexo.
-- **[Cover]** - A chic Hexo theme with facebook-like cover photo. Forked from [writing](https://github.com/yunlzheng/hexo-themes-writing).
 - **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
 - **[Strict]** - A clean, minimal and responsive theme for hexo．
-- **[Jacman]** - A simple and cool theme based on [pacman].Modified some colors features and display.
 - **[Noderce]** - Just anthor hexo theme.
 - **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration
-- **[Ragingcat]** - A clean, simple and colorful theme based on [pacman].  
 - **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
+
+### Light
+
+- **[Persona Dark]** - A beautiful dark theme based on Light.
+- **[paperbox]** - A simple papaer like theme for hexo, forked from light.
+- **[DamnClean]** - A clean and minimalist theme based on [Light]
+- **[flat]** - A simple Theme for hexo. based at the default theme "light"
+- **[tyrant]** - A simple Theme for hexo whitch based at the default theme "light".
+- **[writing]** - A small and sample hexo theme base on light
+- **[Winterland]** - A minimalist theme based on [Light] with living background
+- **[sidebar](https://github.com/hardywu/hexo-theme-sidebar)** - another theme based on light with a simple sidebar.
+- **[Cover]** - A chic Hexo theme with facebook-like cover photo. Forked from [writing](https://github.com/yunlzheng/hexo-themes-writing).
+
+### Pacman
+
+- **[pacman]** - A flat and responsive design theme for Hexo.
+- **[pacmanhover]** - 基于pacman，改变颜色和添加了一些浮动效果。
+- **[pacmanBlue]** - A simple blue theme, base on pacman.
+- **[Jacman]** - A simple and cool theme based on [pacman].Modified some colors features and display.
+- **[Ragingcat]** - A clean, simple and colorful theme based on [pacman].
 
 ## Development
 
