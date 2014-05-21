@@ -14,6 +14,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Memoir]** - A simple theme for Hexo.
 - **[Pithiness]** - The theme for Hexo. Work in Progress. Responsive fancybox.
 - **[Modernist]** - Another Hexo theme, simple, responsive. Added [duoshuo](http://duoshuo.com/) comment plugin.
+- **[Hexadillax]** - It's another version of [GhoSadillaX](https://github.com/XadillaX/ghosadillax). And it's for hexo. [demo](http://xcoder.in/) and [Github](https://github.com/XadillaX/hexadillax).
 - **[Perry]** - A clean, minimalist theme, one column, no sidebar.
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 - **[Sagi]** - Another theme for hexo
