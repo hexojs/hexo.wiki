@@ -100,3 +100,4 @@ You can edit this page to add your theme to the list.
 [Redirect]: https://github.com/akfish/hexo-theme-redirect
 [Ragingcat]: https://github.com/RagingCat/hexo-theme-ragingcat
 [daisy]: https://github.com/imbyron/hexo-theme-daisy
+[HexadillaX]: https://github.com/XadillaX/hexadillax
