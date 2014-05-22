@@ -23,4 +23,8 @@ mv _config_backup.yml _config.yml`
 
 `mv -f themes_backup themes`
 
+# Check and deploy 
+
 Now you can generate the blog and deploy it as previous.
+
+`hexo generate`
