@@ -36,6 +36,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration
 - **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
+- **[kael]** - A Clean design theme with Inline comment and Multi-level-push-menu.
 
 ### Light
 
@@ -101,3 +102,4 @@ You can edit this page to add your theme to the list.
 [Ragingcat]: https://github.com/RagingCat/hexo-theme-ragingcat
 [daisy]: https://github.com/imbyron/hexo-theme-daisy
 [HexadillaX]: https://github.com/XadillaX/hexadillax
+[kael]: https://github.com/yuche/hexo-theme-kael
