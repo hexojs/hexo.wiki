@@ -6,7 +6,7 @@ $ npm update hexo -g
 
 ## Install Renderer Plugins
 
-EJS, Stylus, Marked renderer plugins are removed from the core module since 2.6. You have to install them manually.
+[EJS](https://github.com/hexojs/hexo-renderer-ejs), [Stylus](https://github.com/hexojs/hexo-renderer-stylus), [Marked](https://github.com/hexojs/hexo-renderer-marked) renderer plugins are removed from the core module since 2.6. You have to install them manually.
 
 ``` bash
 $ npm install hexo-renderer-ejs --save
