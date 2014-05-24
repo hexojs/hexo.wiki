@@ -1,30 +1,23 @@
-# Update hexo to 2.6
-`npm update hexo -g`
+## Update to 2.6
 
-# Backup your blog
-The hexo 2.6 has changed the structure of renderer, so you cannot run `hexo generate` directly if your blog is initialized by previous version of hexo. The blog needs to be re-initialized by hexo 2.6.
+``` bash
+$ npm update hexo -g
+```
 
-`mv _config.yml _config_backup.yml`
+## Install Renderer Plugins
 
-`mv source source_backup`
+EJS, Stylus, Marked renderer plugins are removed from the core module since 2.6. You have to install them manually.
 
-`cp -R themes themes_backup`
+``` bash
+$ npm install hexo-renderer-ejs --save
+$ npm install hexo-renderer-stylus --save
+$ npm install hexo-renderer-marked --save
+```
 
-# Initialization
-`
-hexo init
-`
+Or you can re-initialize your blog.
 
-# Restore your blog
-`
-mv _config_backup.yml _config.yml`
-
-`mv source_backup source`
-
-`mv -f themes_backup themes`
-
-# Check and deploy 
-
-Now you can generate the blog and deploy it as previous.
-
-`hexo generate`
+``` bash
+$ hexo init <folder>
+$ cd <folder>
+$ npm install
+```
