@@ -31,25 +31,25 @@ Generator is used to generate static files.
 - [hexo-generator-feed] - RSS Feed
 - [hexo-generator-sitemap] - Sitemap
 - [hexo-generator-minify] - generate site with minified CSS and JS
-- [hexo-yuidoc] - Generate YUIDoc
 - [hexo-generator-alias] - Generate alias pages for redirecting to posts, pages or URL.
+- [hexo-yuidoc] - Generate YUIDoc
 
 ## Renderer
 
 Renderer is used to process specific files.
 
 - [hexo-renderer-ejs] - EJS
-- [hexo-renderer-stylus] - Stylus
-- [hexo-renderer-marked] - Markdown
 - [hexo-renderer-coffeescript] - CoffeeScript
 - ~~hexo-renderer-discount - Discount~~ Deprecated, it doesn't support Node.js 0.10+
+- [hexo-renderer-stylus] - Stylus
 - [hexo-renderer-haml] - Haml
 - [hexo-renderer-jade] - Jade
 - [hexo-renderer-less] - Less
-- [hexo-renderer-markdownjs] - Markdown
-- [hexo-renderer-pandoc] - [Markdown, Textile, reST]
 - [hexo-renderer-sass] - SCSS (using Node-Sass)
 - [hexo-renderer-ruby-sass] - Sass (Ruby Sass with Compass support)
+- [hexo-renderer-marked] - Markdown
+- [hexo-renderer-markdownjs] - Markdown
+- [hexo-renderer-pandoc] - [Markdown, Textile, reST]
 - [hexo-renderer-myth](https://github.com/deepak1556/hexo-renderer-myth) - Myth support
 - [hexo-renderer-dot] - doT
 
