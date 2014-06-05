@@ -11,20 +11,21 @@ $ git clone <repository> themes/<theme-name>
 - **[Landscape]** - The default theme of Hexo 2.4+.
 - **[Light]** - The default theme of legacy Hexo.
 - **[Phase]** - The most beautiful theme for Hexo.
-- **[Memoir]** - A simple theme for Hexo.
 - **[Pithiness]** - The theme for Hexo. Work in Progress. Responsive fancybox.
 - **[Modernist]** - Another Hexo theme, simple, responsive. Added [duoshuo](http://duoshuo.com/) comment plugin.
+- **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
 - **[Hexadillax]** - It's another version of [GhoSadillaX](https://github.com/XadillaX/ghosadillax). And it's for hexo. [demo](http://xcoder.in/) and [Github](https://github.com/XadillaX/hexadillax).
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 - **[Sagi]** - Another theme for hexo
 - **[Noderce]** - Just anthor hexo theme.
-- **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
+- **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
 - **[Striped]** - html5/css3/responsive theme
 - **[Coolblue]** - Styleshout's Coolblue ported to Hexo
+- **[Memoir]** - A simple theme for Hexo.
 - **[Perry]** - A clean, minimalist theme, one column, no sidebar.
-- **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
 - **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo.
 - **[Strict]** - A clean, minimal and responsive theme for hexo．
+- **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
 - **[forked mame](https://github.com/rwxes/hexo-theme-mame)** - A forked & modified version of mame.
 - **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
 - **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架,支持多个分类,用户配置,更多功能请看介绍.
@@ -33,7 +34,6 @@ $ git clone <repository> themes/<theme-name>
 - **[AWE]** - An Awesome UI Kit based theme for Hexo.
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration
 - **[kael]** - A Clean design theme with Inline comment and Multi-level-push-menu.
-- **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
 
 
 ### Landscape
