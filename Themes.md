@@ -15,35 +15,41 @@ $ git clone <repository> themes/<theme-name>
 - **[Pithiness]** - The theme for Hexo. Work in Progress. Responsive fancybox.
 - **[Modernist]** - Another Hexo theme, simple, responsive. Added [duoshuo](http://duoshuo.com/) comment plugin.
 - **[Hexadillax]** - It's another version of [GhoSadillaX](https://github.com/XadillaX/ghosadillax). And it's for hexo. [demo](http://xcoder.in/) and [Github](https://github.com/XadillaX/hexadillax).
-- **[Perry]** - A clean, minimalist theme, one column, no sidebar.
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 - **[Sagi]** - Another theme for hexo
+- **[Noderce]** - Just anthor hexo theme.
 - **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
-- **[MoHexo]** - A hexo theme,base on bootstrap.
 - **[Striped]** - html5/css3/responsive theme
 - **[Coolblue]** - Styleshout's Coolblue ported to Hexo
+- **[Perry]** - A clean, minimalist theme, one column, no sidebar.
 - **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
+- **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo.
+- **[Strict]** - A clean, minimal and responsive theme for hexo．
 - **[forked mame](https://github.com/rwxes/hexo-theme-mame)** - A forked & modified version of mame.
 - **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
 - **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架,支持多个分类,用户配置,更多功能请看介绍.
 - **[hexo-jade-barebone]** - Barebone theme for Hexo implemented with Jade and Less.
-- **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo. 
 - **[casper]** - Ghost Casper hexo port.
 - **[AWE]** - An Awesome UI Kit based theme for Hexo.
-- **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
-- **[Strict]** - A clean, minimal and responsive theme for hexo．
-- **[Noderce]** - Just anthor hexo theme.
-- **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration
-- **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
 - **[kael]** - A Clean design theme with Inline comment and Multi-level-push-menu.
+- **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
+
 
 ### Landscape
+
 - **[Landscape]** - The default theme of Hexo 2.4+.
 - **[YesLandscape](https://github.com/yekz/YesLandscape)** - A simple and cool theme based on [Landscape]. Modified some colors and display, add some features(duoshuo, toc, etc...).
 
+### Bootstrap
+
+- **[MoHexo]** - A hexo theme,base on bootstrap.
+- **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
+- **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
+
 ### Light
 
+- **[Light]** - The default theme of legacy Hexo.
 - **[Persona Dark]** - A beautiful dark theme based on Light.
 - **[paperbox]** - A simple papaer like theme for hexo, forked from light.
 - **[DamnClean]** - A clean and minimalist theme based on [Light]
