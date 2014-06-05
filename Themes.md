@@ -38,6 +38,10 @@ $ git clone <repository> themes/<theme-name>
 - **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
 - **[kael]** - A Clean design theme with Inline comment and Multi-level-push-menu.
 
+### Landscape
+- **[Landscape]** - The default theme of Hexo 2.4+.
+- **[YesLandscape](https://github.com/yekz/YesLandscape)** - A simple and cool theme based on [Landscape]. Modified some colors and display, add some features(duoshuo, toc, etc...).
+
 ### Light
 
 - **[Persona Dark]** - A beautiful dark theme based on Light.
