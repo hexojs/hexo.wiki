@@ -45,6 +45,7 @@ $ git clone <repository> themes/<theme-name>
 - **[MoHexo]** - A hexo theme,base on bootstrap.
 - **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
 - **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
+- **[Ewal]** - 2 column theme based on bootstrap and Less, optimized for reading, and offline-blogging
 - **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架,支持多个分类,用户配置,更多功能请看介绍.
 
 ### Light
@@ -115,3 +116,4 @@ You can edit this page to add your theme to the list.
 [HexadillaX]: https://github.com/XadillaX/hexadillax
 [kael]: https://github.com/yuche/hexo-theme-kael
 [Persona Color]: https://github.com/heruoxin/hexo-persona-color
+[Ewal]: https://github.com/philippkeller/hexo-theme-ewal
