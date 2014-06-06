@@ -69,6 +69,7 @@ $ git clone <repository> themes/<theme-name>
 - **[pacmanBlue]** - A simple blue theme, base on pacman.
 - **[Jacman]** - A simple and cool theme based on [pacman].Modified some colors features and display.
 - **[Ragingcat]** - A clean, simple and colorful theme based on [pacman].
+- **[Tinny]** - A simple theme based on [pacman].
 
 ## Development
 
