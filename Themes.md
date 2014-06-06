@@ -59,6 +59,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Winterland]** - A minimalist theme based on [Light] with living background
 - **[sidebar](https://github.com/hardywu/hexo-theme-sidebar)** - another theme based on light with a simple sidebar.
 - **[Cover]** - A chic Hexo theme with facebook-like cover photo. Forked from [writing](https://github.com/yunlzheng/hexo-themes-writing).
+- **[Persona Color]** - A responsive web design Hexo theme with 4 color schemes. Forked from [Persona Dark].
 
 ### Pacman
 
@@ -113,3 +114,4 @@ You can edit this page to add your theme to the list.
 [daisy]: https://github.com/imbyron/hexo-theme-daisy
 [HexadillaX]: https://github.com/XadillaX/hexadillax
 [kael]: https://github.com/yuche/hexo-theme-kael
+[Persona Color]: https://github.com/heruoxin/hexo-persona-color
