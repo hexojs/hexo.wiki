@@ -33,7 +33,7 @@ $ git clone <repository> themes/<theme-name>
 - **[AWE]** - An Awesome UI Kit based theme for Hexo.
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration
 - **[kael]** - A Clean design theme with Inline comment and Multi-level-push-menu.
-
+- **[Huno]** - A responsible theme for Hexo, based on Ghost Uno theme.
 
 ### Landscape
 
@@ -119,3 +119,4 @@ You can edit this page to add your theme to the list.
 [kael]: https://github.com/yuche/hexo-theme-kael
 [Persona Color]: https://github.com/heruoxin/hexo-persona-color
 [Ewal]: https://github.com/philippkeller/hexo-theme-ewal
+[Huno]: https://github.com/someus/huno
