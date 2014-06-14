@@ -40,7 +40,7 @@ Renderer is used to process specific files.
 
 - [hexo-renderer-ejs] - EJS
 - [hexo-renderer-coffeescript] - CoffeeScript
-- ~~hexo-renderer-discount - Discount~~ Deprecated, it doesn't support Node.js 0.10+
+- ~~hexo-renderer-discount - Discount~~ Deprecated since Node.js 0.10+
 - [hexo-renderer-stylus] - Stylus
 - [hexo-renderer-haml] - Haml
 - [hexo-renderer-jade] - Jade
