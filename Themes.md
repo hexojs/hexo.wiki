@@ -34,7 +34,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration
 - **[kael]** - A Clean design theme with Inline comment and Multi-level-push-menu.
 - **[Huno]** - A responsible theme for Hexo, based on Ghost Uno theme.
-- **[Apollo]** - A clean, minimal and responsive theme for hexo．Modified from tumblr theme: [Apollo](http://sanographix.github.io/tumblr/apollo/) by [SANOGRAPHIX.NET](http://www.sanographix.net/)
+- **[Apollo]** - A clean, minimal and responsive theme for Hexo．Modify from tumblr theme: [Apollo](http://sanographix.github.io/tumblr/apollo/) by [SANOGRAPHIX.NET](http://www.sanographix.net/)
 
 ### Landscape
 
