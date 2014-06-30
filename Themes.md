@@ -9,6 +9,7 @@ $ git clone <repository> themes/<theme-name>
 ## List
 
 - **[Landscape]** - The default theme of Hexo 2.4+.
+- **[Landscape+]** - Modify the default theme of Hexo 2.4+ for the mainland of china.
 - **[Light]** - The default theme of legacy Hexo.
 - **[Phase]** - The most beautiful theme for Hexo.
 - **[Pithiness]** - The theme for Hexo. Work in Progress. Responsive fancybox.
