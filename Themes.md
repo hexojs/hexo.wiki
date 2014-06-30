@@ -40,6 +40,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Landscape]** - The default theme of Hexo 2.4+.
 - **[YesLandscape](https://github.com/yekz/YesLandscape)** - A simple and cool theme based on [Landscape]. Modified some colors and display, add some features(duoshuo, toc, etc...).
+- **[Landscape+]** 针对大陆地区对landscape主题进行优化，[demo](http://reqianduan.com) and [Github](https://github.com/xiangming/hexo).
 
 ### Bootstrap
 
@@ -79,6 +80,7 @@ Check [theme development](http://hexo.io/docs/themes.html) for more info.
 You can edit this page to add your theme to the list.
 
 [Landscape]: https://github.com/hexojs/hexo-theme-landscape
+[Landscape+]: https://github.com/xiangming/hexo
 [Light]: https://github.com/hexojs/hexo-theme-light
 [Phase]: https://github.com/hexojs/hexo-theme-phase
 [Memoir]: https://github.com/yhben/hexo-theme-memoir
