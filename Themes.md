@@ -48,6 +48,7 @@ $ git clone <repository> themes/<theme-name>
 - **[MoHexo]** - A hexo theme,base on bootstrap.
 - **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
 - **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
+- **[Wixo]** - Turn your Hexo into a Wiki!
 - **[Ewal]** - 2 column theme based on bootstrap and Less, optimized for reading, and offline-blogging
 - **[chenall]** - 一个模块化的HEXO主题,使用twitter-bootstrap 3框架,支持多个分类,用户配置,更多功能请看介绍.
 
@@ -115,6 +116,7 @@ You can edit this page to add your theme to the list.
 [Strict]: https://github.com/unmric/hexo-theme-strict
 [Noderce]: https://github.com/willerce/hexo-theme-noderce
 [Freemind]: https://github.com/wzpan/hexo-theme-freemind
+[Wixo]: https://github.com/wzpan/hexo-theme-wixo
 [Redirect]: https://github.com/akfish/hexo-theme-redirect
 [Ragingcat]: https://github.com/RagingCat/hexo-theme-ragingcat
 [Tinny]: https://github.com/zhanglun/Tinny
