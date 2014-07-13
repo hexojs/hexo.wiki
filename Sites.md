@@ -18,3 +18,4 @@ Are you using Hexo? Enter your site here!
 - [chenall's Blog](http://chenall.net) ([source](https://github.com/chenall/chenall/tree/site))
 - [ibrother's blog](http://ibrother.github.io)
 - [FreeTymeKiyan's Blog](http://freetymekiyan.github.io)
+- [Xuanwo's Bolg](http://xuanwo.tk/)
