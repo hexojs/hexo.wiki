@@ -129,3 +129,4 @@ You can edit this page to add your plugin to the list.
 [hexo-renderer-stylus]: https://github.com/hexojs/hexo-renderer-stylus
 [hexo-renderer-marked]: https://github.com/hexojs/hexo-renderer-marked
 [hexo-tag-flickr]: https://github.com/visioncan/hexo-tag-flickr
+[hexo-console-optimize]: https://github.com/FlashSoft/hexo-console-optimize
