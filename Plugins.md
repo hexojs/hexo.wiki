@@ -33,6 +33,7 @@ Generator is used to generate static files.
 - [hexo-generator-minify] - generate site with minified CSS and JS
 - [hexo-generator-alias] - Generate alias pages for redirecting to posts, pages or URL.
 - [hexo-yuidoc] - Generate YUIDoc
+- [hexo-console-optimize] - To optimize CSS/JS/HTML/Image
 
 ## Renderer
 
