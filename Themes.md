@@ -75,6 +75,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Jacman]** - A simple and cool theme based on [pacman].Modified some colors features and display.
 - **[Ragingcat]** - A clean, simple and colorful theme based on [pacman].
 - **[Tinny]** - A simple theme based on [pacman].
+- **[Orange]** - A cool theme based on [pacmanhover]. Modified the color style and some special features.
 
 ## Development
 
@@ -128,3 +129,4 @@ You can edit this page to add your theme to the list.
 [Ewal]: https://github.com/philippkeller/hexo-theme-ewal
 [Huno]: https://github.com/someus/huno
 [Apollo]: https://github.com/joyceim/hexo-theme-apollo
+[Orange]: https://github.com/pwh11/Orange
