@@ -56,6 +56,7 @@ $ git clone <repository> themes/<theme-name>
 ### Light
 
 - **[Light]** - The default theme of legacy Hexo.
+- **[Metro-Light]** - A metro, flat and responsive theme based on Light
 - **[Persona Dark]** - A beautiful dark theme based on Light.
 - **[paperbox]** - A simple papaer like theme for hexo, forked from light.
 - **[DamnClean]** - A clean and minimalist theme based on [Light]
@@ -130,3 +131,4 @@ You can edit this page to add your theme to the list.
 [Huno]: https://github.com/someus/huno
 [Apollo]: https://github.com/joyceim/hexo-theme-apollo
 [Orange]: https://github.com/pwh11/Orange
+[Metro-Light]: https://github.com/halfer53/metro-light
