@@ -78,6 +78,7 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-math](https://github.com/akfish/hexo-math) - Render math equations with [MathJax](http://www.mathjax.org/)
 - [hexo-uml-tag](https://github.com/akfish/hexo-tag-uml) - Render UML sequence diagram in your blog powered by [Jumly](http://jumly.tmtk.net/)
 - [hexo-tag-bootstrap] - A collections of [Bootstrap](http://getbootstrap.com) tag plugins.
+- [hexo-tag-owl] - An tag about Hexo with media plug-in.
 
 ## Helper
 
@@ -130,3 +131,4 @@ You can edit this page to add your plugin to the list.
 [hexo-renderer-marked]: https://github.com/hexojs/hexo-renderer-marked
 [hexo-tag-flickr]: https://github.com/visioncan/hexo-tag-flickr
 [hexo-console-optimize]: https://github.com/FlashSoft/hexo-console-optimize
+[hexo-tag-owl]: https://github.com/m80126colin/hexo-tag-owl
