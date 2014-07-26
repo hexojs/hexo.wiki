@@ -2,6 +2,7 @@ Are you using Hexo? Enter your site here!
 
 - [Hexo](http://hexo.io/) ([Source](https://github.com/hexojs/site))
 - [Zespia](http://zespia.tw/) ([Source](https://github.com/tommy351/blog))
+- [Jeremy's Blog](http://Jeremyhe-cn.github.io)
 - [Lucifr](http://lucifr.com/)
 - [Heroic Yang](http://heroicyang.com/)
 - [Ferrari](http://blog.sylee.tw)
