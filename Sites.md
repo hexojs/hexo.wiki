@@ -20,3 +20,4 @@ Are you using Hexo? Enter your site here!
 - [ibrother's blog](http://ibrother.github.io)
 - [FreeTymeKiyan's Blog](http://freetymekiyan.github.io)
 - [Xuanwo's Bolg](http://xuanwo.tk/)
+- [GeekPlux's Blog](http://geekplux.github.io/)
