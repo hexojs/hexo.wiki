@@ -122,7 +122,7 @@ You can edit this page to add your theme to the list.
 [Wixo]: https://github.com/wzpan/hexo-theme-wixo
 [Redirect]: https://github.com/akfish/hexo-theme-redirect
 [Ragingcat]: https://github.com/RagingCat/hexo-theme-ragingcat
-[Tinny]: https://github.com/zhanglun/hexo-theme/Tinny
+[Tinny]: https://github.com/zhanglun/hexo-theme/tree/master/Tinny
 [daisy]: https://github.com/imbyron/hexo-theme-daisy
 [HexadillaX]: https://github.com/XadillaX/hexadillax
 [kael]: https://github.com/yuche/hexo-theme-kael
