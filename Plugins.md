@@ -24,6 +24,9 @@ Execute the following command. Don't forget to disable the plugin before uninsta
 $ npm uninstall <plugin-name>
 ```
 
+## Server
+- [hexo-admin](http://jaredly.github.io/hexo-admin/) - a GUI for editing posts, runs at localhost:4000/admin
+
 ## Generator
 
 Generator is used to generate static files.
