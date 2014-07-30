@@ -21,3 +21,4 @@ Are you using Hexo? Enter your site here!
 - [FreeTymeKiyan's Blog](http://freetymekiyan.github.io)
 - [Xuanwo's Bolg](http://xuanwo.tk/)
 - [GeekPlux's Blog](http://geekplux.github.io/)
+- [Hexo Admin](http://jaredly.github.io/hexo-admin/) ([Source](https://github.com/jaredly/hexo-admin/tree/hexo))
