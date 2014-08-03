@@ -23,3 +23,4 @@ Are you using Hexo? Enter your site here!
 - [GeekPlux's Blog](http://geekplux.github.io/)
 - [Hexo Admin](http://jaredly.github.io/hexo-admin/) ([Source](https://github.com/jaredly/hexo-admin/tree/hexo))
 - [m80126colin's blog](http://m80126colin.github.io/blog/)
+- [Gary Blog](http://emptyzone.github.io/) ([Source](https://github.com/emptyzone/emptyzone.github.com))
