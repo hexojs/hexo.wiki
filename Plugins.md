@@ -90,6 +90,12 @@ Helper is used in theme to help you insert specified content quickly.
 
 - [hexo-summarizer] - Automatic summarization
 
+## Deployer
+
+Deployer plugin helps you deploy your site on web without complicated commands.
+
+- [hexo-deployer-jsftp](https://github.com/frikeldon/hexo-deployer-jsftp) - Deploy your blog to remote FTP server.
+
 ## Console
 
 Console is the interface between Hexo and you.
