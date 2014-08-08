@@ -67,6 +67,7 @@ Migrator helps you migrate from other system easily.
 - [hexo-migrator-image](https://github.com/akfish/hexo-migrator-image) - Migrates any remote or local images referenced in Markdown files
 - [hexo-migrator-cnblogs](https://github.com/htynkn/hexo-migrator-cnblogs/) - Migrate from your CnBlogs to Hexo
 - [hexo-migrator-dropbox](http://kywk.github.io/hexo-migrator-dropbox/) - Download the posts form Dropbox to Hexo
+- [hexo-migrator-issue](https://github.com/songchenwen/hexo-migrator-issue) - Pull the issues from a Github repository into Hexo as posts.
 
 ## Tag
 
