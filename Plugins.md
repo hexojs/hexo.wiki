@@ -144,5 +144,5 @@ You can edit this page to add your plugin to the list.
 [hexo-tag-flickr]: https://github.com/visioncan/hexo-tag-flickr
 [hexo-console-optimize]: https://github.com/FlashSoft/hexo-console-optimize
 [hexo-tag-owl]: https://github.com/m80126colin/hexo-tag-owl
-[hexo-migrator-issue]:https://github.com/songchenwen/hexo-migrator-issue
-[hexo-heroku-auto-publisher]https://github.com/songchenwen/hexo-heroku-auto-publisher
+[hexo-migrator-issue]: https://github.com/songchenwen/hexo-migrator-issue
+[hexo-heroku-auto-publisher]: https://github.com/songchenwen/hexo-heroku-auto-publisher
