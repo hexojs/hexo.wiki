@@ -67,7 +67,7 @@ Migrator helps you migrate from other system easily.
 - [hexo-migrator-image](https://github.com/akfish/hexo-migrator-image) - Migrates any remote or local images referenced in Markdown files
 - [hexo-migrator-cnblogs](https://github.com/htynkn/hexo-migrator-cnblogs/) - Migrate from your CnBlogs to Hexo
 - [hexo-migrator-dropbox](http://kywk.github.io/hexo-migrator-dropbox/) - Download the posts form Dropbox to Hexo
-- [hexo-migrator-issue](https://github.com/songchenwen/hexo-migrator-issue) - Pull the issues from a Github repository into Hexo as posts.
+- [hexo-migrator-issue] - Pull the issues from a Github repository into Hexo as posts.
 
 ## Tag
 
@@ -108,6 +108,7 @@ Console is the interface between Hexo and you.
 ## Others
 
 - [hexo-livereload] - Refresh the browser when files changed
+- [hexo-heroku-auto-publisher] - Pull github issues to Hexo as posts automatically on Heroku. This plugin can transform Hexo project to a Heroku app.
 
 ## Development
 
@@ -143,3 +144,5 @@ You can edit this page to add your plugin to the list.
 [hexo-tag-flickr]: https://github.com/visioncan/hexo-tag-flickr
 [hexo-console-optimize]: https://github.com/FlashSoft/hexo-console-optimize
 [hexo-tag-owl]: https://github.com/m80126colin/hexo-tag-owl
+[hexo-migrator-issue]:https://github.com/songchenwen/hexo-migrator-issue
+[hexo-heroku-auto-publisher]https://github.com/songchenwen/hexo-heroku-auto-publisher
