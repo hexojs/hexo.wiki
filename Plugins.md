@@ -37,6 +37,7 @@ Generator is used to generate static files.
 - [hexo-generator-alias] - Generate alias pages for redirecting to posts, pages or URL.
 - [hexo-yuidoc] - Generate YUIDoc
 - [hexo-console-optimize] - To optimize CSS/JS/HTML/Image
+- [hexo-generator-atom-markdown-writer-meta] - Generate Json files used by Atom [Markdown-Writer](https://github.com/zhuochun/md-writer)
 
 ## Renderer
 
@@ -146,3 +147,4 @@ You can edit this page to add your plugin to the list.
 [hexo-tag-owl]: https://github.com/m80126colin/hexo-tag-owl
 [hexo-migrator-issue]: https://github.com/songchenwen/hexo-migrator-issue
 [hexo-heroku-auto-publisher]: https://github.com/songchenwen/hexo-heroku-auto-publisher
+[hexo-generator-atom-markdown-writer-meta]: https://github.com/timnew/hexo-generator-atom-markdown-writer-meta
