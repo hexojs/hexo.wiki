@@ -85,6 +85,7 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-uml-tag](https://github.com/akfish/hexo-tag-uml) - Render UML sequence diagram in your blog powered by [Jumly](http://jumly.tmtk.net/)
 - [hexo-tag-bootstrap] - A collections of [Bootstrap](http://getbootstrap.com) tag plugins.
 - [hexo-tag-owl] - A tag about Hexo with media plug-in.
+- [hexo-tag-asset-res] - Tag to reference img or file in [post asset](http://hexo.io/docs/writing.html#Asset_Folder) with relative path.
 
 ## Helper
 
@@ -148,3 +149,4 @@ You can edit this page to add your plugin to the list.
 [hexo-migrator-issue]: https://github.com/songchenwen/hexo-migrator-issue
 [hexo-heroku-auto-publisher]: https://github.com/songchenwen/hexo-heroku-auto-publisher
 [hexo-generator-atom-markdown-writer-meta]: https://github.com/timnew/hexo-generator-atom-markdown-writer-meta
+[hexo-tag-asset-res]: https://github.com/timnew/hexo-tag-asset-res
