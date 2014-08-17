@@ -86,6 +86,7 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-tag-bootstrap] - A collections of [Bootstrap](http://getbootstrap.com) tag plugins.
 - [hexo-tag-owl] - A tag about Hexo with media plug-in.
 - [hexo-tag-asset-res] - Tag to reference img or file in [post asset](http://hexo.io/docs/writing.html#Asset_Folder) with relative path.
+- [hexo-tag-codepen] - Embed code from [CodePen](http://codepen.io/)
 
 ## Helper
 
@@ -150,3 +151,4 @@ You can edit this page to add your plugin to the list.
 [hexo-heroku-auto-publisher]: https://github.com/songchenwen/hexo-heroku-auto-publisher
 [hexo-generator-atom-markdown-writer-meta]: https://github.com/timnew/hexo-generator-atom-markdown-writer-meta
 [hexo-tag-asset-res]: https://github.com/timnew/hexo-tag-asset-res
+[hexo-tag-codepen]: https://github.com/timnew/hexo-tag-codepen
