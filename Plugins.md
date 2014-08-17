@@ -112,6 +112,7 @@ Console is the interface between Hexo and you.
 
 - [hexo-livereload] - Refresh the browser when files changed
 - [hexo-heroku-auto-publisher] - Pull github issues to Hexo as posts automatically on Heroku. This plugin can transform Hexo project to a Heroku app.
+- [hexo-processor-copyassets] - You can customize what files are not rendered but can direct copy while executing hexo generate.
 
 ## Development
 
@@ -152,3 +153,4 @@ You can edit this page to add your plugin to the list.
 [hexo-generator-atom-markdown-writer-meta]: https://github.com/timnew/hexo-generator-atom-markdown-writer-meta
 [hexo-tag-asset-res]: https://github.com/timnew/hexo-tag-asset-res
 [hexo-tag-codepen]: https://github.com/timnew/hexo-tag-codepen
+[hexo-processor-copyassets]: https://github.com/f111fei/hexo-processor-copyassets
