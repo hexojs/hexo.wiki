@@ -107,7 +107,7 @@ Console is the interface between Hexo and you.
 - [hexo-gzip] - gzip hexo static files, in order to avoid Apache2/Nginx gzipping at the fly (better performance)
 - [hexo-broken-link-checker](https://github.com/sergiolepore/hexo-broken-link-checker) - Detects links that don't work, missing images and redirects.
 - [hexo-relative-path] - Replaces links to local file with relative path, easier publish to any web hosts.
-
+- [hexo-console-rename] - Rename post file(.md) according to the title of the post.
 ## Others
 
 - [hexo-livereload] - Refresh the browser when files changed
@@ -154,3 +154,4 @@ You can edit this page to add your plugin to the list.
 [hexo-tag-asset-res]: https://github.com/timnew/hexo-tag-asset-res
 [hexo-tag-codepen]: https://github.com/timnew/hexo-tag-codepen
 [hexo-processor-copyassets]: https://github.com/f111fei/hexo-processor-copyassets
+[hexo-console-rename]: https://github.com/timnew/hexo-console-rename
