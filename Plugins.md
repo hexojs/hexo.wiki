@@ -107,12 +107,11 @@ Console is the interface between Hexo and you.
 - [hexo-gzip] - gzip hexo static files, in order to avoid Apache2/Nginx gzipping at the fly (better performance)
 - [hexo-broken-link-checker](https://github.com/sergiolepore/hexo-broken-link-checker) - Detects links that don't work, missing images and redirects.
 - [hexo-relative-path] - Replaces links to local file with relative path, easier publish to any web hosts.
-- [hexo-console-rename] - Rename post file(.md) according to the title of the post.
-- [hexo-console-clean-asset-folder] - Clean empty asset folders.
-
 - [hexo-livereload] - Refresh the browser when files changed
 - [hexo-heroku-auto-publisher] - Pull github issues to Hexo as posts automatically on Heroku. This plugin can transform Hexo project to a Heroku app.
 - [hexo-processor-copyassets] - You can customize what files are not rendered but can direct copy while executing hexo generate.
+- [hexo-console-rename] - Rename post file(.md) according to the title of the post.
+- [hexo-console-clean-asset-folder] - Clean empty asset folders.
 
 ## Development
 
