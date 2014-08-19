@@ -12,6 +12,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Landscape+]** - Modify the default theme of Hexo 2.4+ for the mainland of china.
 - **[Light]** - The default theme of legacy Hexo.
 - **[Phase]** - The most beautiful theme for Hexo.
+- **[Athena]** - A clean, minimalist and responsive theme for hexo.
 - **[Pithiness]** - The theme for Hexo. Work in Progress. Responsive fancybox.
 - **[Modernist]** - Another Hexo theme, simple, responsive. Added [duoshuo](http://duoshuo.com/) comment plugin.
 - **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
@@ -132,3 +133,4 @@ You can edit this page to add your theme to the list.
 [Apollo]: https://github.com/joyceim/hexo-theme-apollo
 [Orange]: https://github.com/pwh11/Orange
 [Metro-Light]: https://github.com/halfer53/metro-light
+[Athena]: https://github.com/steven5538/hexo-theme-athena
