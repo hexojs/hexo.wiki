@@ -110,7 +110,7 @@ Console is the interface between Hexo and you.
 - [hexo-livereload] - Refresh the browser when files changed
 - [hexo-heroku-auto-publisher] - Pull github issues to Hexo as posts automatically on Heroku. This plugin can transform Hexo project to a Heroku app.
 - [hexo-processor-copyassets] - You can customize what files are not rendered but can direct copy while executing hexo generate.
-- [hexo-console-rename] - Rename post file(.md) according to the title of the post.
+- [hexo-console-rename] - Update post file name according to `front-matter`. Also can be used to migrate file names when `new_post_name` pattern changed.
 - [hexo-console-clean-asset-folder] - Clean empty asset folders.
 
 ## Development
