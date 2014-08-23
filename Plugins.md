@@ -93,6 +93,7 @@ Tag helps you insert specified content in your post quickly.
 Helper is used in theme to help you insert specified content quickly.
 
 - [hexo-summarizer] - Automatic summarization
+- [hexo-helper-simple-tagcloud] - Pick tags in a more reasonable way, escape characters causes problem.
 
 ## Deployer
 
@@ -155,3 +156,4 @@ You can edit this page to add your plugin to the list.
 [hexo-processor-copyassets]: https://github.com/f111fei/hexo-processor-copyassets
 [hexo-console-rename]: https://github.com/timnew/hexo-console-rename
 [hexo-console-clean-asset-folder]: https://github.com/timnew/hexo-console-clean-asset-folder
+[hexo-helper-simple-tagcloud]: https://github.com/timnew/hexo-helper-simple-tagcloud
