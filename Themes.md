@@ -37,6 +37,7 @@ $ git clone <repository> themes/<theme-name>
 - **[kael]** - A Clean design theme with Inline comment and Multi-level-push-menu.
 - **[Huno]** - A responsible theme for Hexo, based on Ghost Uno theme.
 - **[Apollo]** - A clean, minimal and responsive theme for Hexo．Modify from tumblr theme: [Apollo](http://sanographix.github.io/tumblr/apollo/) by [SANOGRAPHIX.NET](http://www.sanographix.net/)
+- **[BsLight]** - A theme based on Light for Hexo by [Deffi](http://deffi.info)(Demo).
 
 ### Landscape
 
@@ -134,3 +135,4 @@ You can edit this page to add your theme to the list.
 [Orange]: https://github.com/pwh11/Orange
 [Metro-Light]: https://github.com/halfer53/metro-light
 [Athena]: https://github.com/steven5538/hexo-theme-athena
+[BsLight]: https://github.com/DaiXiang/hexo-theme-BsLight
