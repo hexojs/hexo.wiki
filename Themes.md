@@ -48,7 +48,8 @@ $ git clone <repository> themes/<theme-name>
 
 ### Bootstrap
 
-- **[MoHexo]** - A hexo theme,base on bootstrap.
+- **[Freewill]** - Hexo themes, base on [Bootswatch](http://bootswatch.com/).
+- **[MoHexo]** - A hexo theme, base on bootstrap.
 - **[nut]** - A theme based on the new default theme Landscape and Bootstrap.
 - **[Freemind]** - Yet another bootstrap based theme for Hexo, aiming at fully taking advantages of Bootstrap.
 - **[Wixo]** - Turn your Hexo into a Wiki!
@@ -138,3 +139,4 @@ You can edit this page to add your theme to the list.
 [Athena]: https://github.com/steven5538/hexo-theme-athena
 [BsLight]: https://github.com/DaiXiang/hexo-theme-BsLight
 [Dark-Tech]: https://github.com/hijiangtao/dark-tech
+[Freewill]: https://github.com/yieme/hexo-theme-freewill
