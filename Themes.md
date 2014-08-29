@@ -59,6 +59,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Light]** - The default theme of legacy Hexo.
 - **[Metro-Light]** - A metro, flat and responsive theme based on Light
+- **[Dark-Tech]** - A very cool ideal personal-blog resolution, which is inspired by Hacker Cultrue and Metro-light Theme. A flat, minimal and responsive theme designed for hexo. [Demo](http://hijiangtao.github.io/dark-tech/)
 - **[Persona Dark]** - A beautiful dark theme based on Light.
 - **[paperbox]** - A simple papaer like theme for hexo, forked from light.
 - **[DamnClean]** - A clean and minimalist theme based on [Light]
@@ -136,3 +137,4 @@ You can edit this page to add your theme to the list.
 [Metro-Light]: https://github.com/halfer53/metro-light
 [Athena]: https://github.com/steven5538/hexo-theme-athena
 [BsLight]: https://github.com/DaiXiang/hexo-theme-BsLight
+[Dark-Tech]: https://github.com/hijiangtao/dark-tech
