@@ -81,6 +81,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Ragingcat]** - A clean, simple and colorful theme based on [pacman].
 - **[Tinny]** - A simple theme based on [pacman].
 - **[Orange]** - A cool theme based on [pacmanhover]. Modified the color style and some special features.
+- **[iceman]** - A simple theme with some built-in China mainland service, based on [pacman].
 
 ## Development
 
@@ -140,3 +141,4 @@ You can edit this page to add your theme to the list.
 [BsLight]: https://github.com/DaiXiang/hexo-theme-BsLight
 [Dark-Tech]: https://github.com/hijiangtao/dark-tech
 [Freewill]: https://github.com/yieme/hexo-theme-freewill
+[iceman]: https://github.com/wizicer/iceman
