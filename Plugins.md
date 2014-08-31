@@ -58,6 +58,7 @@ Renderer is used to process specific files.
 - [hexo-renderer-myth](https://github.com/deepak1556/hexo-renderer-myth) - Myth support
 - [hexo-renderer-dot] - doT
 - [hexo-renderer-handlebars](https://github.com/jaredly/hexo-renderer-handlebars) - Handlebars
+- [hexo-renderer-mathjax](https://github.com/phoenixcw/hexo-renderer-mathjax) - MathJax
 
 ## Migrator
 
