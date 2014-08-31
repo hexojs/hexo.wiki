@@ -20,6 +20,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
 - **[Sagi]** - Another theme for hexo
 - **[Noderce]** - Just anthor hexo theme.
+- **[yilia](https://github.com/litten/hexo-theme-yilia)** - 伊利亚，突出一个简洁优雅
 - **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
 - **[Striped]** - html5/css3/responsive theme
 - **[Coolblue]** - Styleshout's Coolblue ported to Hexo
