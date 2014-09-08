@@ -88,6 +88,7 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-tag-owl] - A tag about Hexo with media plug-in.
 - [hexo-tag-asset-res] - Tag to reference img or file in [post asset](http://hexo.io/docs/writing.html#Asset_Folder) with relative path.
 - [hexo-tag-codepen] - Embed code from [CodePen](http://codepen.io/)
+- [hexo-tag-githubimage] - Inserts an image tag using a github content distribution
 
 ## Helper
 
@@ -158,3 +159,4 @@ You can edit this page to add your plugin to the list.
 [hexo-console-rename]: https://github.com/timnew/hexo-console-rename
 [hexo-console-clean-asset-folder]: https://github.com/timnew/hexo-console-clean-asset-folder
 [hexo-helper-simple-tagcloud]: https://github.com/timnew/hexo-helper-simple-tagcloud
+[hexo-tag-githubimage]: https://github.com/wizicer/hexo-tag-githubimage
