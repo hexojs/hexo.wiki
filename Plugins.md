@@ -74,7 +74,7 @@ Migrator helps you migrate from other system easily.
 ## Tag
 
 Tag helps you insert specified content in your post quickly.
-
+- [hexo-soundcloud](https://github.com/andrewboni/hexo-soundcloud) - Allows you to embed SoundCloud tracks easily
 - [hexo-local-images](https://github.com/wsk3201/hexo-local-image) - Allows you to embed images stored on github
 - [hexo-tag-gdriveimage](https://github.com/sergiolepore/hexo-tag-gdriveimage) - Allows you to embed an image stored on your Google Drive account.
 - [hexo-tag-flickr] - Embed Flickr photo on your blog posts.
