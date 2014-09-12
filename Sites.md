@@ -26,3 +26,4 @@ Are you using Hexo? Enter your site here!
 - [m80126colin's blog](http://m80126colin.github.io/blog/)
 - [Gary Blog](http://emptyzone.github.io/) ([Source](https://github.com/emptyzone/emptyzone.github.com))
 - [Vigorass's Blog(青劲草)](http://caoqq.net)
+- [小峰网络遨游记](http://xfeng.me)
