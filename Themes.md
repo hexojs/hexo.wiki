@@ -39,6 +39,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Huno]** - A responsible theme for Hexo, based on Ghost Uno theme.
 - **[Apollo]** - A clean, minimal and responsive theme for Hexo．Modify from tumblr theme: [Apollo](http://sanographix.github.io/tumblr/apollo/) by [SANOGRAPHIX.NET](http://www.sanographix.net/)
 - **[BsLight]** - A theme based on Light for Hexo by [Deffi](http://deffi.info)(Demo).
+- **[Lingyu]** - A clean, simple, responsive theme for hexo, [demo here](http://plugins.lingyu.wang)
 
 ### Landscape
 
@@ -143,3 +144,4 @@ You can edit this page to add your theme to the list.
 [Dark-Tech]: https://github.com/hijiangtao/dark-tech
 [Freewill]: https://github.com/yieme/hexo-theme-freewill
 [iceman]: https://github.com/wizicer/iceman
+[Lingyu]: https://github.com/LingyuCoder/lingyu-theme
