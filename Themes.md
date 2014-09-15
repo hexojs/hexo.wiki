@@ -84,6 +84,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Tinny]** - A simple theme based on [pacman].
 - **[Orange]** - A cool theme based on [pacmanhover]. Modified the color style and some special features.
 - **[iceman]** - A simple theme with some built-in China mainland service, based on [pacman].
+- **[coney]** - A simple theme based on [pacman].
 
 ## Development
 
@@ -144,4 +145,5 @@ You can edit this page to add your theme to the list.
 [Dark-Tech]: https://github.com/hijiangtao/dark-tech
 [Freewill]: https://github.com/yieme/hexo-theme-freewill
 [iceman]: https://github.com/wizicer/iceman
+[coney]: https://github.com/coneycode/coney-hexo-theme
 [Lingyu]: https://github.com/LingyuCoder/lingyu-theme
