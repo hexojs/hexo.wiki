@@ -13,7 +13,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
 - **[Phase]** - The most beautiful theme for Hexo - [**_Demo_**](http://hexo.io/hexo-theme-phase/)
 - **[Athena]** - A clean, minimalist and responsive theme for hexo - [**_Demo_**](http://steven5538.tw/)
-- **[Pithiness]** - A work in progress theme for Hexo with responsive fancybox - [**_Demo_**](#)
+- **[Pithiness]** - A work in progress theme with responsive fancybox - [**_Demo_**](#)
 - **[Modernist]** - Theme for Hexo with [duoshuo](http://duoshuo.com/) comment plugin. Based on modernist theme for GitHub Pages - [**_Demo_**](http://heroicyang.com/)
 - **[Raytaylorism]** - A flat style Hexo theme - [**_Demo_**](http://raytaylorlin.com/)
 - **[Hexadillax]** - Another version of [GhoSadillaX](https://github.com/XadillaX/ghosadillax) but for Hexo - [**_Demo_**](http://xcoder.in/)
@@ -22,21 +22,21 @@ $ git clone <repository> themes/<theme-name>
 - **[Noderce]** - Just another Hexo theme - [**_Demo_**](http://willerce.com/)
 - **[Yilia]** - 伊利亚，突出一个简洁优雅 - [**_Demo_**](http://litten.github.io/)
 - **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo - [**_Demo_**](#)
-- **[Striped]** - html5/css3/responsive theme - [**_Demo_**](https://cdn.mediacru.sh/F-HjRlGIXXvl.png)
-- **[Coolblue]** - Styleshout's Coolblue ported to Hexo - [**_Demo_**](https://cdn.mediacru.sh/OvDRymEEm3hc.png)
-- **[Memoir]** - A simple theme for Hexo
-- **[Perry]** - A clean and minimalist theme with one column and no sidebar
-- **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo
-- **[Strict]** - A clean, minimal and responsive theme for hexo．
-- **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
-- **[forked mame](https://github.com/rwxes/hexo-theme-mame)** - A forked & modified version of mame.
+- **[Striped]** - html5/css3/responsive theme - [**_Screenshot_**](https://cdn.mediacru.sh/F-HjRlGIXXvl.png)
+- **[Coolblue]** - Styleshout's Coolblue theme ported to Hexo - [**_Screenshot_**](https://cdn.mediacru.sh/OvDRymEEm3hc.png)
+- **[Memoir]** - A simple theme for Hexo - [**_Demo_**](#)
+- **[Perry]** - A clean and minimalist theme with one column and no sidebar - [**_Screenshot_**](https://cdn.mediacru.sh/g47b9johf0kO.png)
+- **[biture]** - A single column, widget-less, PURE.css based minimalist theme - [**_Demo_**](http://kywk.github.io/hexo-theme-biture/)
+- **[Strict]** - A clean, minimal and responsive theme for hexo - [**_Demo_**](http://unmric.github.io/hexo-theme-strict/)
+- **[mame]** - Another minimalism theme for Hexo - [**_Demo_**](http://yukir.net/nagare/)
+- **[forked mame]** - A forked & modified version of mame - [**_Demo_**](#)
 - **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
-- **[hexo-jade-barebone]** - Barebone theme for Hexo implemented with Jade and Less.
-- **[casper]** - Ghost Casper hexo port.
-- **[AWE]** - An Awesome UI Kit based theme for Hexo.
+- **[hexo-jade-barebone]** - Barebone theme for Hexo implemented with Jade and Less
+- **[casper]** - The Ghost Capsper theme ported to Hexo
+- **[AWE]** - An Awesome UI Kit based theme for Hexo
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration
-- **[kael]** - A Clean design theme with Inline comment and Multi-level-push-menu.
-- **[Huno]** - A responsible theme for Hexo, based on Ghost Uno theme.
+- **[kael]** - A Clean design theme with Inline comments and Multi-level-push-menu
+- **[Huno]** - A responsible theme for Hexo, based on Ghost Uno theme
 - **[Apollo]** - A clean, minimal and responsive theme for Hexo．Modify from tumblr theme: [Apollo](http://sanographix.github.io/tumblr/apollo/) by [SANOGRAPHIX.NET](http://www.sanographix.net/)
 - **[BsLight]** - A theme based on Light for Hexo by [Deffi](http://deffi.info)(Demo).
 - **[Lingyu]** - A clean, simple, responsive theme for hexo, [demo here](http://plugins.lingyu.wang)
@@ -148,3 +148,5 @@ You can edit this page to add your theme to the list.
 [coney]: https://github.com/coneycode/coney-hexo-theme
 [Lingyu]: https://github.com/LingyuCoder/lingyu-theme
 [Yilia]: https://github.com/litten/hexo-theme-yilia
+[mame]: https://github.com/chadluo/hexo-theme-mame
+[forked-mame]: https://github.com/rwxes/hexo-theme-mame
