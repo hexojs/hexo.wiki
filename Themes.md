@@ -1,6 +1,6 @@
 ## Install
 
-Execute the following command, and modify `theme` in `_config.yml` to `theme-name`?
+Execute the following command, and modify `theme` in `_config.yml` to `theme-name`
 
 ``` bash
 $ git clone <repository> themes/<theme-name>
