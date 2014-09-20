@@ -8,25 +8,25 @@ $ git clone <repository> themes/<theme-name>
 
 ## List
 
-- **[Landscape]** - The default theme of Hexo 2.4+.
-- **[Landscape+]** - Modify the default theme of Hexo 2.4+ for the mainland of china.
-- **[Light]** - The default theme of legacy Hexo.
-- **[Phase]** - The most beautiful theme for Hexo.
-- **[Athena]** - A clean, minimalist and responsive theme for hexo.
-- **[Pithiness]** - The theme for Hexo. Work in Progress. Responsive fancybox.
-- **[Modernist]** - Another Hexo theme, simple, responsive. Added [duoshuo](http://duoshuo.com/) comment plugin.
-- **[Raytaylorism]** - A theme with flat design for hexo. It is now in alpha version.
-- **[Hexadillax]** - It's another version of [GhoSadillaX](https://github.com/XadillaX/ghosadillax). And it's for hexo. [demo](http://xcoder.in/) and [Github](https://github.com/XadillaX/hexadillax).
-- **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme.
-- **[Sagi]** - Another theme for hexo
-- **[Noderce]** - Just anthor hexo theme.
-- **[yilia](https://github.com/litten/hexo-theme-yilia)** - 伊利亚，突出一个简洁优雅
-- **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo.
-- **[Striped]** - html5/css3/responsive theme
-- **[Coolblue]** - Styleshout's Coolblue ported to Hexo
-- **[Memoir]** - A simple theme for Hexo.
-- **[Perry]** - A clean, minimalist theme, one column, no sidebar.
-- **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo.
+- **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
+- **[Landscape+]** - Modification of the default theme of Hexo 2.4+: for the mainland of china - [**_Demo_**](http://reqianduan.com/)
+- **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
+- **[Phase]** - The most beautiful theme for Hexo - [**_Demo_**](http://hexo.io/hexo-theme-phase/)
+- **[Athena]** - A clean, minimalist and responsive theme for hexo - [**_Demo_**](http://steven5538.tw/)
+- **[Pithiness]** - A work in progress theme for Hexo with responsive fancybox - [**_Demo_**](#)
+- **[Modernist]** - Theme for Hexo with [duoshuo](http://duoshuo.com/) comment plugin. Based on modernist theme for GitHub Pages - [**_Demo_**](http://heroicyang.com/)
+- **[Raytaylorism]** - A flat style Hexo theme - [**_Demo_**](http://raytaylorlin.com/)
+- **[Hexadillax]** - Another version of [GhoSadillaX](https://github.com/XadillaX/ghosadillax) but for Hexo - [**_Demo_**](http://xcoder.in/)
+- **[Greyshade]** - Ported from Octopress [Greyshade](http://shashankmehta.in/archive/2012/greyshade.html) theme - [**_Demo_**](#)
+- **[Sagi]** - Another theme for Hexo - [**_Demo_**](#)
+- **[Noderce]** - Just another Hexo theme - [**_Demo_**](http://willerce.com/)
+- **[Yilia]** - 伊利亚，突出一个简洁优雅 - [**_Demo_**](http://litten.github.io/)
+- **[daisy]** - 一个简洁、有情调的hexo模板：A simple and noble theme based on [Noderce] for hexo - [**_Demo_**](#)
+- **[Striped]** - html5/css3/responsive theme - [**_Demo_**](https://cdn.mediacru.sh/F-HjRlGIXXvl.png)
+- **[Coolblue]** - Styleshout's Coolblue ported to Hexo - [**_Demo_**](https://cdn.mediacru.sh/OvDRymEEm3hc.png)
+- **[Memoir]** - A simple theme for Hexo
+- **[Perry]** - A clean and minimalist theme with one column and no sidebar
+- **[biture]** - A single column, widget-less, PURE.css based minimalist theme for hexo
 - **[Strict]** - A clean, minimal and responsive theme for hexo．
 - **[mame](https://github.com/chadluo/hexo-theme-mame)** - another minimalism theme for hexo
 - **[forked mame](https://github.com/rwxes/hexo-theme-mame)** - A forked & modified version of mame.
@@ -147,3 +147,4 @@ You can edit this page to add your theme to the list.
 [iceman]: https://github.com/wizicer/iceman
 [coney]: https://github.com/coneycode/coney-hexo-theme
 [Lingyu]: https://github.com/LingyuCoder/lingyu-theme
+[Yilia]: https://github.com/litten/hexo-theme-yilia
