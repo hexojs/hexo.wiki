@@ -29,17 +29,17 @@ $ git clone <repository> themes/<theme-name>
 - **[biture]** - A single column, widget-less, PURE.css based minimalist theme - [**_Demo_**](http://kywk.github.io/hexo-theme-biture/)
 - **[Strict]** - A clean, minimal and responsive theme for hexo - [**_Demo_**](http://unmric.github.io/hexo-theme-strict/)
 - **[mame]** - Another minimalism theme for Hexo - [**_Demo_**](http://yukir.net/nagare/)
-- **[forked mame]** - A forked & modified version of mame - [**_Demo_**](#)
-- **[iOS7](https://github.com/tracy-e/hexo-theme-iOS7)** - an iOS7 style theme for hexo
-- **[hexo-jade-barebone]** - Barebone theme for Hexo implemented with Jade and Less
-- **[casper]** - The Ghost Capsper theme ported to Hexo
-- **[AWE]** - An Awesome UI Kit based theme for Hexo
-- **[Redirect]** - A theme that generates 301 redirection pages for site migration
-- **[kael]** - A Clean design theme with Inline comments and Multi-level-push-menu
-- **[Huno]** - A responsible theme for Hexo, based on Ghost Uno theme
-- **[Apollo]** - A clean, minimal and responsive theme for Hexo．Modify from tumblr theme: [Apollo](http://sanographix.github.io/tumblr/apollo/) by [SANOGRAPHIX.NET](http://www.sanographix.net/)
-- **[BsLight]** - A theme based on Light for Hexo by [Deffi](http://deffi.info)(Demo).
-- **[Lingyu]** - A clean, simple, responsive theme for hexo, [demo here](http://plugins.lingyu.wang)
+- **[forked-mame]** - A forked & modified version of mame - [**_Demo_**](#)
+- **[iOS7]** - An iOS7 style theme for Hexo - [**_Demo_**](http://esoftmobile.com/)
+- **[barebone]** - Barebone theme for Hexo implemented with Jade and Less - [**_Demo_**](http://widatama.github.io/hexo-jade-barebone/)
+- **[casper]** - The Ghost Capsper theme ported to Hexo - [**_Demo_**](http://kywk.github.io/hexo-theme-casper/)
+- **[AWE]** - An Awesome UI Kit based theme for Hexo - [**_Demo_**](http://kywk.github.io/hexo-theme-awe/)
+- **[Redirect]** - A theme that generates 301 redirection pages for site migration - [**_Demo_**](#)
+- **[kael]** - A Clean design theme with Inline comments and Multi-level-push-menu - [**_Demo_**](http://che.gitcafe.com/)
+- **[Huno]** - A responsible theme for Hexo, based on Ghost Uno theme - [**_Demo_**](http://che.gitcafe.com/)
+- **[Apollo]** - A clean, minimal and responsive theme for Hexo．Modified from [the Tumblr theme](http://sanographix.github.io/tumblr/apollo/) - [**_Demo_**](http://joyceim.github.io/hexo-theme-apollo/)
+- **[BsLight]** - A theme based on Light for Hexo - [**_Demo_**](http://deffi.info)
+- **[Lingyu]** - A clean, simple, responsive theme for hexo - [**_Demo_**](http://plugins.lingyu.wang/)
 
 ### Landscape
 
@@ -118,7 +118,7 @@ You can edit this page to add your theme to the list.
 [Winterland]:https://github.com/winterland1989/hexo-theme-winterland
 [Coolblue]: https://github.com/battlemidget/hexo-theme-coolblue
 [chenall]: https://github.com/chenall/hexo-theme-chenall
-[hexo-jade-barebone]: https://github.com/widatama/hexo-jade-barebone
+[barebone]: https://github.com/widatama/hexo-jade-barebone
 [biture]: https://github.com/kywk/hexo-theme-biture
 [casper]: https://github.com/kywk/hexo-theme-casper
 [AWE]: https://github.com/kywk/hexo-theme-awe
@@ -150,3 +150,4 @@ You can edit this page to add your theme to the list.
 [Yilia]: https://github.com/litten/hexo-theme-yilia
 [mame]: https://github.com/chadluo/hexo-theme-mame
 [forked-mame]: https://github.com/rwxes/hexo-theme-mame
+[ios7]: https://github.com/tracy-e/hexo-theme-iOS7
