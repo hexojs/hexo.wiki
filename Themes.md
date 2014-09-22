@@ -36,7 +36,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
 - **[Landscape+]** - Modification of the default theme of Hexo 2.4+ for the mainland of china - [**_Demo_**](http://reqianduan.com/)
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
-- **[Lingyu]** - A clean, simple and responsive theme for Hexo - [**_Demo_**](http://plugins.lingyu.wang/)
+- **[Lingyu]** - A clean, simple and responsive theme for Hexo - [**_Demo_**](http://lingyu.wang/)
 - **[Mame]** - Another minimalistic theme - [**_Demo_**](http://yukir.net/nagare/)
 - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
 - **[Memoir]** - A simple theme - ~~[**_Demo_**](#)~~
