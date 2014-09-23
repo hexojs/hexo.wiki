@@ -68,7 +68,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Wixo]** - Turn your Hexo into a Wiki! - [**_Demo_**](http://hahack.tk/hexo-theme-wixo/)
 - **[Writing]** - A small and simple hexo theme based on [Light] - [**_Demo_**](http://yunlzheng.github.io/)
 - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
-- **[Yilia]** - Responsive and simple style - [**_Demo_**](http://litten.github.io/)
+- **[Yilia]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](http://litten.github.io/)
 
 ## Official Themes
 
