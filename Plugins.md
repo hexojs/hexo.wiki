@@ -59,6 +59,7 @@ Renderer is used to process specific files.
 - [hexo-renderer-dot] - doT
 - [hexo-renderer-handlebars](https://github.com/jaredly/hexo-renderer-handlebars) - Handlebars
 - [hexo-renderer-mathjax](https://github.com/phoenixcw/hexo-renderer-mathjax) - MathJax
+- [hexo-renderer-rider](https://github.com/firede/hexo-renderer-rider) - Stylus with Rider, Autoprefixer
 
 ## Migrator
 
