@@ -27,3 +27,4 @@ Are you using Hexo? Enter your site here!
 - [Gary Blog](http://emptyzone.github.io/) ([Source](https://github.com/emptyzone/emptyzone.github.com))
 - [Vigorass's Blog(青劲草)](http://caoqq.net)
 - [小峰网络遨游记](http://xfeng.me)
+- [Oklahoma City Javascript Usergroup](http://okcjs.com/)
