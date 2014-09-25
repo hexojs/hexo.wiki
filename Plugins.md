@@ -90,6 +90,7 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-tag-asset-res] - Tag to reference img or file in [post asset](http://hexo.io/docs/writing.html#Asset_Folder) with relative path.
 - [hexo-tag-codepen] - Embed code from [CodePen](http://codepen.io/)
 - [hexo-tag-githubimage] - Inserts an image tag using a github content distribution
+- [hexo-tag-googlemaps](https://www.npmjs.org/package/hexo-tag-googlemaps) - Used to add google maps to a page.
 
 ## Helper
 
