@@ -69,6 +69,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Writing]** - A small and simple hexo theme based on [Light] - [**_Demo_**](http://yunlzheng.github.io/)
 - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
 - **[Yilia]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](http://litten.github.io/)
+- **[okcjs]** - Site with an animated banner based in the Landscape layout, but modified. [Demo](http://okcjs.com/)
 
 ## Official Themes
 
