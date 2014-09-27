@@ -38,6 +38,7 @@ Generator is used to generate static files.
 - [hexo-yuidoc] - Generate YUIDoc
 - [hexo-console-optimize] - To optimize CSS/JS/HTML/Image
 - [hexo-generator-atom-markdown-writer-meta] - Generate Json files used by Atom [Markdown-Writer](https://github.com/zhuochun/md-writer)
+- [hexo-generator-autoprefixer] - Autoprefix CSS files after hexo generate
 
 ## Renderer
 
@@ -162,3 +163,4 @@ You can edit this page to add your plugin to the list.
 [hexo-console-clean-asset-folder]: https://github.com/timnew/hexo-console-clean-asset-folder
 [hexo-helper-simple-tagcloud]: https://github.com/timnew/hexo-helper-simple-tagcloud
 [hexo-tag-githubimage]: https://github.com/wizicer/hexo-tag-githubimage
+[hexo-generator-autoprefixer]: https://github.com/LingyuCoder/hexo-generator-autoprefixer
