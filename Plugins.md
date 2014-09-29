@@ -33,6 +33,7 @@ Generator is used to generate static files.
 
 - [hexo-generator-feed] - RSS Feed
 - [hexo-generator-sitemap] - Sitemap
+- [hexo-generator-baidu-sitemap] - Sitemap for baidu, the [hexo-generator-sitemap] is not match for baidu.
 - [hexo-generator-minify] - generate site with minified CSS and JS
 - [hexo-generator-alias] - Generate alias pages for redirecting to posts, pages or URL.
 - [hexo-yuidoc] - Generate YUIDoc
@@ -127,6 +128,7 @@ You can edit this page to add your plugin to the list.
 
 [hexo-generator-feed]: https://github.com/hexojs/hexo-generator-feed
 [hexo-generator-sitemap]: https://github.com/hexojs/hexo-generator-sitemap
+[hexo-generator-baidu-sitemap]: https://github.com/coneycode/hexo-generator-baidu-sitemap
 [hexo-renderer-coffeescript]: https://github.com/hexojs/hexo-renderer-coffeescript
 [hexo-renderer-haml]: https://github.com/hexojs/hexo-renderer-haml
 [hexo-renderer-jade]: https://github.com/hexojs/hexo-renderer-jade
