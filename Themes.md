@@ -105,6 +105,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Persona Color]** - A responsive theme with 4 color schemes. Based on [Persona Dark]. - [**_Demo_**](https://www.1ittlecup.com/)
 - **[Metro Light]** - A metro, flat and responsive theme based on [Light] - [**_Demo_**](http://halfer53.github.io/)
 - **[Dark Tech]** - A flat, minimal and responsive Hacker Culture inspired theme. Based on [Metro Light] - [**_Demo_**](http://hijiangtao.github.io/dark-tech/)
+- **[moon-metro](https://github.com/mugbya/moon-metro)** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on Metro-light. [Demo](http://blog.mugbya.cn/)
 - **[Paperbox]** - A simple paper-like theme, based on [Light] - [**_Screenshot_**](https://cdn.mediacru.sh/kSXJAo_zMr_D.png)
 - **[BsLight]** - A theme based on [Light] - [**_Demo_**](http://deffi.info)
 - **[Chenall]** - Based on the [Light] theme and using the bootstrap framework - [**_Demo_**](http://hexo.chenall.net/)
