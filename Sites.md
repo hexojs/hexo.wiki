@@ -29,3 +29,4 @@ Are you using Hexo? Enter your site here!
 - [小峰网络遨游记](http://xfeng.me)
 - [Oklahoma City Javascript Usergroup](http://okcjs.com/)
 - [OkcSharp.net](http://okcsharp.net/)
+- [热前端](http://reqianduan.com/)
