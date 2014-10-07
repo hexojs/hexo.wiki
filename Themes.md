@@ -71,6 +71,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Yilia]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](http://litten.github.io/)
 - **[okcjs](https://github.com/techlahoma/hexo-theme-okcjs)** - Site with an animated banner based in the Landscape layout, but modified. [Demo](http://okcjs.com/)
 - **[moon-metro](https://github.com/mugbya/moon-metro)** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on Metro-light. [Demo](http://blog.mugbya.cn/)
+- **[NadyMain](https://github.com/nadymain/hexo-theme-nadymain)** - Simple. [Demo](http://nadymain.github.io/hexo-theme-nadymain/)
 
 ## Official Themes
 
