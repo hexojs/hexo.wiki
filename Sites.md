@@ -31,3 +31,4 @@ Are you using Hexo? Enter your site here!
 - [OkcSharp.net](http://okcsharp.net/)
 - [热前端](http://reqianduan.com/)
 - [Vigorass's Blog](http://cscao.com)([Source](https://github.com/Vigorass/Vigorass.github.io))
+- [Afreen's profile](http://afreen.me)(on [Github](https://github.com/4freen/4freen.github.io))
