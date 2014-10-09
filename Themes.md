@@ -119,8 +119,8 @@ $ git clone <repository> themes/<theme-name>
 #### Pacman
 
 - **[Pacman]** - A flat and responsive theme - [**_Demo_**](http://yangjian.me/pacman/)
+- **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on.  - [**_Demo_**](http://gengbiao.me/)
 - **[PacmanBlue]** - A simple blue theme, based on [Pacman] - [**_Demo_**](http://youfei.github.io/)
-- **[Coney]** - A simple theme based on [Pacman],change the style, add baidu share module, up to top button and so on.  - [**_Demo_**](http://gengbiao.me/)
 - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
 - **[Iceman]** - A simple theme with some built-in China mainland service, based on [Pacman] - [**_Demo_**](http://icerdesign.com/)
 - **[Jacman]** - A simple and cool theme based on [Pacman]. Modified some colors, features and display - [**_Demo_**](http://wuchong.me/)
