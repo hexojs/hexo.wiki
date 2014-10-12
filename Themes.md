@@ -67,6 +67,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Winterland]** - A minimalistic theme based on [Light] with living background - [**_Demo_**](http://www.winterland.me/)
 - **[Wixo]** - Turn your Hexo into a Wiki! - [**_Demo_**](http://hahack.tk/hexo-theme-wixo/)
 - **[Writing]** - A small and simple hexo theme based on [Light] - [**_Demo_**](http://yunlzheng.github.io/)
+- **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
 - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
 - **[Yilia]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](http://litten.github.io/)
 - **[okcjs](https://github.com/techlahoma/hexo-theme-okcjs)** - Site with an animated banner based in the Landscape layout, but modified. [Demo](http://okcjs.com/)
@@ -127,6 +128,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Pacmanhover]** - A flat and responsive theme based on [Pacman] - [**_Demo_**](http://www.turuir.cn/)
 - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://zhanglun.github.io/)
 - **[Tinny]** - A simple theme based on [Pacman] - [**_Demo_**](http://zhanglun.github.io/)
+- **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
 
 ## Development
 
@@ -195,3 +197,4 @@ You can edit this page to add your theme to the list.
 [Writing]: https://github.com/yunlzheng/hexo-themes-writing
 [YesLandscape]: https://github.com/yekz/YesLandscape
 [Yilia]: https://github.com/litten/hexo-theme-yilia
+[YAHT]: https://github.com/zhyu/yaht
