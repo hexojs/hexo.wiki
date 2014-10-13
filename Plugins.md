@@ -82,17 +82,20 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-math](https://github.com/akfish/hexo-math) - Render math equations with [MathJax](http://www.mathjax.org/)
 - [hexo-tag-uml](https://github.com/akfish/hexo-tag-uml) - Render UML sequence diagram in your blog powered by [Jumly](http://jumly.tmtk.net/)
 - [hexo-tag-bootstrap] - A collections of [Bootstrap](http://getbootstrap.com) tag plugins.
-- [hexo-tag-gdriveimage](https://github.com/sergiolepore/hexo-tag-gdriveimage) - Allows you to embed an image stored on your Google Drive account.
 - [hexo-tag-googlemaps](https://www.npmjs.org/package/hexo-tag-googlemaps) - Used to add google maps to a page.
 - [hexo-tag-emojis](https://github.com/sergiolepore/hexo-tag-emojis) - Allows you to insert [emojis](http://www.emoji-cheat-sheet.com/) on your blog posts.
 - [hexo-tag-vimhighlight](https://github.com/ppwwyyxx/hexo-tag-vimhighlight) - Use vim to highlight code in your markdown source.
 - [hexo-tag-codepen] - Embed code from [CodePen](http://codepen.io/)
 - [hexo-tag-eval] - Execute helper in your post.
+
+### Multimedia
+
 - [hexo-tag-owl] - A tag about Hexo with media plug-in.
 - [hexo-tag-asset-res] - Tag to reference img or file in [post asset](http://hexo.io/docs/writing.html#Asset_Folder) with relative path.
 - [hexo-tag-githubimage] - Inserts an image tag using a github content distribution
 - [hexo-local-images](https://github.com/wsk3201/hexo-local-image) - Allows you to embed images stored on github
 - [hexo-tag-flickr] - Embed Flickr photo on your blog posts.
+- [hexo-tag-gdriveimage](https://github.com/sergiolepore/hexo-tag-gdriveimage) - Allows you to embed an image stored on your Google Drive account.
 
 ## Helper
 
