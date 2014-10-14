@@ -41,8 +41,8 @@ $ git clone <repository> themes/<theme-name>
 ### F
 
 - **[Flat]** - A simple theme based on [Light] - [**_Demo_**](http://hong.im/)
-- **[Freemind]** - Yet another bootstrap based theme, aiming to take full advantage of Bootstrap - [**_Demo_**](http://hahack.tk/hexo-theme-freemind/)
-- **[Freewill]** - A theme based on [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**](#)~~
+- **[Freemind]** - Yet another Bootstrap based theme, aiming to take full advantage of Bootstrap - [**_Demo_**](http://hahack.tk/hexo-theme-freemind/)
+- **[Freewill]** - A theme based on [Freemind] and [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**](#)~~
 
 ### G
 
@@ -147,8 +147,8 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Chenall]** - Based on the [Light] theme and using the bootstrap framework - [**_Demo_**](http://hexo.chenall.net/)
 - **[Ewal]** - A 2 column theme based on bootstrap and Less, optimized for reading and offline blogging - [**_Demo_**](http://www.philippkeller.com/)
-- **[Freemind]** - Yet another bootstrap based theme, aiming to take full advantage of Bootstrap - [**_Demo_**](http://hahack.tk/hexo-theme-freemind/)
-- **[Freewill]** - A theme based on [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**](#)~~
+- **[Freemind]** - Yet another Bootstrap based theme, aiming to take full advantage of Bootstrap - [**_Demo_**](http://hahack.tk/hexo-theme-freemind/)
+- **[Freewill]** - A theme based on [Freemind] and [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**](#)~~
 - **[MoHexo]** - A theme based on bootstrap - [**_Demo_**](http://zhenghongen.cn/hexo-theme-MoHexo/)
 - **[Nut]** - A theme based on [Landscape] and Bootstrap - [**_Demo_**](http://nutinn.com/)
 - **[Wixo]** - Turn your Hexo into a Wiki! - [**_Demo_**](http://hahack.tk/hexo-theme-wixo/)
@@ -201,6 +201,8 @@ $ git clone <repository> themes/<theme-name>
   - **[Daisy]** - A simple and noble theme based on [Noderce] - ~~[**_Demo_**](#)~~
 - **[Mame]** - Another minimalistic theme - [**_Demo_**](http://yukir.net/nagare/)
   - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
+- **[Freemind]** - Yet another Bootstrap based theme, aiming to take full advantage of Bootstrap - [**_Demo_**](http://hahack.tk/hexo-theme-freemind/)
+  - **[Freewill]** - A theme based on [Freemind] and [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**](#)~~
 
 ## Development
 
