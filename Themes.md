@@ -8,44 +8,94 @@ $ git clone <repository> themes/<theme-name>
 
 ## All Themes
 
+### A
+
 - **[AWE]** - An Awesome UI Kit based theme - [**_Demo_**](http://kywk.github.io/hexo-theme-awe/)
 - **[Apollo]** - A clean, minimal and responsive theme, based on [the Tumblr theme](http://sanographix.github.io/tumblr/apollo/) - [**_Demo_**](http://joyceim.github.io/hexo-theme-apollo/)
 - **[Athena]** - A clean, minimal and responsive theme - [**_Demo_**](http://steven5538.tw/)
+
+### B
+
 - **[Barebone]** - Barebone theme for implemented with Jade and Less - [**_Demo_**](http://widatama.github.io/hexo-jade-barebone/)
 - **[Biture]** - A single column, widget-less, PURE.css based minimalist theme - [**_Demo_**](http://kywk.github.io/hexo-theme-biture/)
 - **[BsLight]** - A theme based on [Light] - [**_Demo_**](http://deffi.info)
+
+### C
+
 - **[Casper]** - The [Ghost Capsper theme](https://github.com/TryGhost/Casper) ported to Hexo - [**_Demo_**](http://kywk.github.io/hexo-theme-casper/)
 - **[Chenall]** - Based on the [Light] theme and using the bootstrap framework - [**_Demo_**](http://hexo.chenall.net/)
 - **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on. - [**_Demo_**](http://gengbiao.me/)
 - **[Coolblue]** - [Styleshout Coolblue theme](http://www.styleshout.com/demo/?theme=coolblue) ported to Hexo - [**_Screenshot_**](https://cdn.mediacru.sh/OvDRymEEm3hc.png)
 - **[Cover]** - A chic theme with facebook-like cover photo. Based on [Writing] - [**_Demo_**](http://daisygao.com/)
+
+### D
+
 - **[Daisy]** - A simple and noble theme based on [Noderce] - ~~[**_Demo_**](#)~~
 - **[DamnClean]** - A clean and minimalist theme based on [Light] - [**_Demo_**](http://shulhi.github.io/)
 - **[Dark Tech]** - A flat, minimal and responsive Hacker Culture inspired theme. Based on [Metro Light] - [**_Demo_**](http://hijiangtao.github.io/dark-tech/)
+
+### E
+
 - **[Ewal]** - A 2 column theme based on bootstrap and Less, optimized for reading and offline blogging - [**_Demo_**](http://www.philippkeller.com/)
+
+### F
+
 - **[Flat]** - A simple theme based on [Light] - [**_Demo_**](http://hong.im/)
 - **[Freemind]** - Yet another bootstrap based theme, aiming to take full advantage of Bootstrap - [**_Demo_**](http://hahack.tk/hexo-theme-freemind/)
 - **[Freewill]** - A theme based on [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**](#)~~
+
+### G
+
 - **[Greyshade]** - The [Octopress Greyshade theme](http://shashankmehta.in/archive/2012/greyshade.html) ported to Hexo - ~~[**_Demo_**](#)~~
+
+### H
+
 - **[Hexadillax]** - The [Ghost GhoSadillaX theme](https://github.com/XadillaX/ghosadillax) ported to Hexo - [**_Demo_**](http://xcoder.in/)
 - **[Huno]** - A responsible theme, based on the [Ghost Uno theme](https://github.com/daleanthony/Uno) - [**_Demo_**](http://letiantian.me/)
+
+### I
+
 - **[IOS7]** - An iOS7 style theme - [**_Demo_**](http://esoftmobile.com/)
 - **[Iceman]** - A simple theme with some built-in China mainland service, based on [Pacman] - [**_Demo_**](http://icerdesign.com/)
+
+### J
+
 - **[Jacman]** - A simple and cool theme based on [Pacman]. Modified some colors, features and display - [**_Demo_**](http://wuchong.me/)
+
+### K
+
 - **[Kael]** - A clean designed theme with inline comments and a fancy menu - [**_Demo_**](http://che.gitcafe.com/)
+
+### L
+
 - **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
 - **[Landscape+]** - Modification of the default theme of Hexo 2.4+ for the mainland of china - [**_Demo_**](http://reqianduan.com/)
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
 - **[Lingyu]** - A clean, simple and responsive theme for Hexo - [**_Demo_**](http://lingyu.wang/)
+
+### M
+
 - **[Mame]** - Another minimalistic theme - [**_Demo_**](http://yukir.net/nagare/)
 - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
 - **[Memoir]** - A simple theme - ~~[**_Demo_**](#)~~
 - **[Metro Light]** - A metro, flat and responsive theme based on [Light] - [**_Demo_**](http://halfer53.github.io/)
 - **[MoHexo]** - A theme based on bootstrap - [**_Demo_**](http://zhenghongen.cn/hexo-theme-MoHexo/)
 - **[Modernist]** - A theme with [duoshuo](http://duoshuo.com/) comments. Based on the [GitHub Pages Modernist theme](https://github.com/orderedlist/modernist) - [**_Demo_**](http://heroicyang.com/)
+- **[moon-metro](https://github.com/mugbya/moon-metro)** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on Metro-light. [Demo](http://blog.mugbya.cn/)
+
+### N
+
 - **[Noderce]** - Just another Hexo theme - [**_Demo_**](http://willerce.com/)
 - **[Nut]** - A theme based on [Landscape] and Bootstrap - [**_Demo_**](http://nutinn.com/)
+- **[NadyMain](https://github.com/nadymain/hexo-theme-nadymain)** - Simple. [Demo](http://nadymain.github.io/hexo-theme-nadymain/)
+
+### O
+
 - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://zhanglun.github.io/)
+- **[okcjs](https://github.com/techlahoma/hexo-theme-okcjs)** - Site with an animated banner based in the Landscape layout, but modified. [Demo](http://okcjs.com/)
+
+### P
+
 - **[Pacman]** - A flat and responsive theme - [**_Demo_**](http://yangjian.me/pacman/)
 - **[PacmanBlue]** - A simple blue theme, based on [Pacman] - [**_Demo_**](http://youfei.github.io/)
 - **[Pacmanhover]** - A flat and responsive theme based on [Pacman] - [**_Demo_**](http://www.turuir.cn/)
@@ -55,24 +105,36 @@ $ git clone <repository> themes/<theme-name>
 - **[Persona Dark]** - A beautiful dark theme based on [Light]. - [**_Demo_**](http://thiago.me/hexo-persona-dark/)
 - **[Phase]** - The most beautiful theme for Hexo - [**_Demo_**](http://hexo.io/hexo-theme-phase/)
 - **[Pithiness]** - A work in progress theme with a responsive fancybox - ~~[**_Demo_**](#)~~
+
+### R
+
 - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
 - **[Raytaylorism]** - A flat style theme - [**_Demo_**](http://raytaylorlin.com/)
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration - ~~[**_Demo_**](#)~~
+
+### S
+
 - **[Sagi]** - Another theme for Hexo - ~~[**_Demo_**](#)~~
 - **[Sidebar]** - Another theme based on [Light] with a simple sidebar - [**_Demo_**](http://www.wuinm.com/hexo-theme-sidebar/)
 - **[Strict]** - A clean, minimal and responsive theme - [**_Demo_**](http://unmric.github.io/hexo-theme-strict/)
 - **[Striped]** - html5/css3/responsive theme - [**_Screenshot_**](https://cdn.mediacru.sh/F-HjRlGIXXvl.png)
+
+### T
+
 - **[Tinny]** - A simple theme based on [Pacman] - [**_Demo_**](http://zhanglun.github.io/)
 - **[Tyrant]** - A simple theme based on [Light] - [**_Demo_**](http://arch.acgtyrant.com/)
+
+### W
+
 - **[Winterland]** - A minimalistic theme based on [Light] with living background - [**_Demo_**](http://www.winterland.me/)
 - **[Wixo]** - Turn your Hexo into a Wiki! - [**_Demo_**](http://hahack.tk/hexo-theme-wixo/)
 - **[Writing]** - A small and simple hexo theme based on [Light] - [**_Demo_**](http://yunlzheng.github.io/)
+
+### Y
+
 - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
 - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
 - **[Yilia]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](http://litten.github.io/)
-- **[okcjs](https://github.com/techlahoma/hexo-theme-okcjs)** - Site with an animated banner based in the Landscape layout, but modified. [Demo](http://okcjs.com/)
-- **[moon-metro](https://github.com/mugbya/moon-metro)** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on Metro-light. [Demo](http://blog.mugbya.cn/)
-- **[NadyMain](https://github.com/nadymain/hexo-theme-nadymain)** - Simple. [Demo](http://nadymain.github.io/hexo-theme-nadymain/)
 
 ## Official Themes
 
