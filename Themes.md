@@ -199,7 +199,6 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Noderce]** - Just another Hexo theme - [**_Demo_**](http://willerce.com/)
   - **[Daisy]** - A simple and noble theme based on [Noderce] - ~~[**_Demo_**](#)~~
-
 - **[Mame]** - Another minimalistic theme - [**_Demo_**](http://yukir.net/nagare/)
   - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
 
