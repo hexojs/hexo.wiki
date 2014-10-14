@@ -81,7 +81,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Metro Light]** - A metro, flat and responsive theme based on [Light] - [**_Demo_**](http://halfer53.github.io/)
 - **[MoHexo]** - A theme based on bootstrap - [**_Demo_**](http://zhenghongen.cn/hexo-theme-MoHexo/)
 - **[Modernist]** - A theme with [duoshuo](http://duoshuo.com/) comments. Based on the [GitHub Pages Modernist theme](https://github.com/orderedlist/modernist) - [**_Demo_**](http://heroicyang.com/)
-- **[moon-metro]** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on Metro-light. [Demo](http://blog.mugbya.cn/)
+- **[moon-metro]** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on [Metro Light]. [Demo](http://blog.mugbya.cn/)
 
 ### N
 
@@ -155,43 +155,53 @@ $ git clone <repository> themes/<theme-name>
 
 ## Themes Based on...
 
-#### Landscape
+### Landscape
 
 - **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
   - **[Landscape+]** - Modification of the default theme of Hexo 2.4+ for the mainland of china - [**_Demo_**](http://reqianduan.com/)
   - **[Nut]** - A theme based on [Landscape] and Bootstrap - [**_Demo_**](http://nutinn.com/)
+  - **[okcjs]** - Site with an animated banner based in the [Landscape] layout, but modified. [Demo](http://okcjs.com/)
   - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
 
-#### Light
+### Light
 
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
-  - **[Flat]** - A simple theme based on [Light] - [**_Demo_**](http://hong.im/)
-  - **[Persona Dark]** - A beautiful dark theme based on [Light]. - [**_Demo_**](http://thiago.me/hexo-persona-dark/)
-    - **[Persona Color]** - A responsive theme with 4 color schemes. Based on [Persona Dark]. - [**_Demo_**](https://www.1ittlecup.com/)
-  - **[Metro Light]** - A metro, flat and responsive theme based on [Light] - [**_Demo_**](http://halfer53.github.io/)
-    - **[Dark Tech]** - A flat, minimal and responsive Hacker Culture inspired theme. Based on [Metro Light] - [**_Demo_**](http://hijiangtao.github.io/dark-tech/)
-    - **[moon-metro](https://github.com/mugbya/moon-metro)** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on Metro-light. [Demo](http://blog.mugbya.cn/)
-  - **[Paperbox]** - A simple paper-like theme, based on [Light] - [**_Screenshot_**](https://cdn.mediacru.sh/kSXJAo_zMr_D.png)
   - **[BsLight]** - A theme based on [Light] - [**_Demo_**](http://deffi.info)
   - **[Chenall]** - Based on the [Light] theme and using the bootstrap framework - [**_Demo_**](http://hexo.chenall.net/)
   - **[DamnClean]** - A clean and minimalist theme based on [Light] - [**_Demo_**](http://shulhi.github.io/)
+  - **[Flat]** - A simple theme based on [Light] - [**_Demo_**](http://hong.im/)
+  - **[Metro Light]** - A metro, flat and responsive theme based on [Light] - [**_Demo_**](http://halfer53.github.io/)
+    - **[Dark Tech]** - A flat, minimal and responsive Hacker Culture inspired theme. Based on [Metro Light] - [**_Demo_**](http://hijiangtao.github.io/dark-tech/)
+    - **[moon-metro](https://github.com/mugbya/moon-metro)** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on [Metro Light]. [Demo](http://blog.mugbya.cn/)
+  - **[Paperbox]** - A simple paper-like theme, based on [Light] - [**_Screenshot_**](https://cdn.mediacru.sh/kSXJAo_zMr_D.png)
+  - **[Persona Dark]** - A beautiful dark theme based on [Light]. - [**_Demo_**](http://thiago.me/hexo-persona-dark/)
+    - **[Persona Color]** - A responsive theme with 4 color schemes. Based on [Persona Dark]. - [**_Demo_**](https://www.1ittlecup.com/)
   - **[Sidebar]** - Another theme based on [Light] with a simple sidebar - [**_Demo_**](http://www.wuinm.com/hexo-theme-sidebar/)
   - **[Tyrant]** - A simple theme based on [Light] - [**_Demo_**](http://arch.acgtyrant.com/)
-  - **[Writing]** - A small and simple hexo theme based on [Light] - [**_Demo_**](http://yunlzheng.github.io/)
   - **[Winterland]** - A minimalistic theme based on [Light] with living background - [**_Demo_**](http://www.winterland.me/)
+  - **[Writing]** - A small and simple hexo theme based on [Light] - [**_Demo_**](http://yunlzheng.github.io/)
+    - **[Cover]** - A chic theme with facebook-like cover photo. Based on [Writing] - [**_Demo_**](http://daisygao.com/)
 
-#### Pacman
+### Pacman
 
 - **[Pacman]** - A flat and responsive theme - [**_Demo_**](http://yangjian.me/pacman/)
   - **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on.  - [**_Demo_**](http://gengbiao.me/)
-  - **[PacmanBlue]** - A simple blue theme, based on [Pacman] - [**_Demo_**](http://youfei.github.io/)
-  - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
   - **[Iceman]** - A simple theme with some built-in China mainland service, based on [Pacman] - [**_Demo_**](http://icerdesign.com/)
   - **[Jacman]** - A simple and cool theme based on [Pacman]. Modified some colors, features and display - [**_Demo_**](http://wuchong.me/)
+  - **[PacmanBlue]** - A simple blue theme, based on [Pacman] - [**_Demo_**](http://youfei.github.io/)
   - **[Pacmanhover]** - A flat and responsive theme based on [Pacman] - [**_Demo_**](http://www.turuir.cn/)
     - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://zhanglun.github.io/)
+  - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
   - **[Tinny]** - A simple theme based on [Pacman] - [**_Demo_**](http://zhanglun.github.io/)
   - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
+
+### Others
+
+- **[Noderce]** - Just another Hexo theme - [**_Demo_**](http://willerce.com/)
+  - **[Daisy]** - A simple and noble theme based on [Noderce] - ~~[**_Demo_**](#)~~
+
+- **[Mame]** - Another minimalistic theme - [**_Demo_**](http://yukir.net/nagare/)
+  - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
 
 ## Development
 
