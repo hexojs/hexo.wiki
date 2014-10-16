@@ -168,6 +168,7 @@ $ git clone <repository> themes/<theme-name>
 ### Light
 
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
+  - **[Air]** - An ultra simple hexo theme you will fall in love with. - [**_Demo_**](http://topdna.org/)
   - **[BsLight]** - A theme based on [Light] - [**_Demo_**](http://deffi.info)
   - **[Chenall]** - Based on the [Light] theme and using the bootstrap framework - [**_Demo_**](http://hexo.chenall.net/)
   - **[DamnClean]** - A clean and minimalist theme based on [Light] - [**_Demo_**](http://shulhi.github.io/)
