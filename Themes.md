@@ -10,6 +10,8 @@ $ git clone <repository> themes/<theme-name>
 
 ### A
 
+
+- **[Air]** - An ultra simple hexo theme you will fall in love with. - [**_Demo_**](http://topdna.org/)
 - **[AWE]** - An Awesome UI Kit based theme - [**_Demo_**](http://kywk.github.io/hexo-theme-awe/)
 - **[Apollo]** - A clean, minimal and responsive theme, based on [the Tumblr theme](http://sanographix.github.io/tumblr/apollo/) - [**_Demo_**](http://joyceim.github.io/hexo-theme-apollo/)
 - **[Athena]** - A clean, minimal and responsive theme - [**_Demo_**](http://steven5538.tw/)
@@ -210,6 +212,7 @@ Check [theme development](http://hexo.io/docs/themes) for more info.
 
 You can edit this page to add your theme to the list.
 
+[Air]: https://github.com/hustcer/hexo-theme-air
 [AWE]: https://github.com/kywk/hexo-theme-awe
 [Apollo]: https://github.com/joyceim/hexo-theme-apollo
 [Athena]: https://github.com/steven5538/hexo-theme-athena
