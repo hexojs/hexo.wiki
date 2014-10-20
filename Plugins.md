@@ -114,6 +114,7 @@ Deployer plugin helps you deploy your site on web without complicated commands.
 
 Console is the interface between Hexo and you.
 
+- [hexo-git-backup] - you can backup your blog by git. but now it is not support themes backup, just your blog. later will be better.
 - [hexo-gzip] - gzip hexo static files, in order to avoid Apache2/Nginx gzipping at the fly (better performance)
 - [hexo-broken-link-checker](https://github.com/sergiolepore/hexo-broken-link-checker) - Detects links that don't work, missing images and redirects.
 - [hexo-relative-path] - Replaces links to local file with relative path, easier publish to any web hosts.
@@ -169,3 +170,4 @@ You can edit this page to add your plugin to the list.
 [hexo-helper-simple-tagcloud]: https://github.com/timnew/hexo-helper-simple-tagcloud
 [hexo-tag-githubimage]: https://github.com/wizicer/hexo-tag-githubimage
 [hexo-generator-autoprefixer]: https://github.com/LingyuCoder/hexo-generator-autoprefixer
+[hexo-git-backup]: https://github.com/coneycode/hexo-git-backup
