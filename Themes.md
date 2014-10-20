@@ -222,7 +222,7 @@ You can edit this page to add your theme to the list.
 [BsLight]: https://github.com/DaiXiang/hexo-theme-BsLight
 [Casper]: https://github.com/kywk/hexo-theme-casper
 [Chenall]: https://github.com/chenall/hexo-theme-chenall
-[Coney]: https://github.com/coneycode/coney-hexo-theme
+[Coney]: https://github.com/coneycode/coney
 [Coolblue]: https://github.com/battlemidget/hexo-theme-coolblue
 [Cover]: https://github.com/daisygao/hexo-themes-cover
 [Daisy]: https://github.com/imbyron/hexo-theme-daisy
