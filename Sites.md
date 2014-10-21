@@ -32,3 +32,4 @@ Are you using Hexo? Enter your site here!
 - [热前端](http://reqianduan.com/)
 - [Vigorass's Blog](http://cscao.com)([Source](https://github.com/Vigorass/Vigorass.github.io))
 - [Afreen's profile](http://4freen.github.io) (on [Github](https://github.com/4freen/4freen.github.io))
+- [Coney's Blog](http://gengbiao.me) (on [Github](https://github.com/coneycode/coneycode.github.io))
