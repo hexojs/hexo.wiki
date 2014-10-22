@@ -44,7 +44,8 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Flat]** - A simple theme based on [Light] - [**_Demo_**](http://hong.im/)
 - **[Freemind]** - Yet another Bootstrap based theme, aiming to take full advantage of Bootstrap - [**_Demo_**](http://hahack.tk/hexo-theme-freemind/)
-- **[Freewill]** - A theme based on [Freemind] and [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**](#)~~
+- **[Freewill]** - A theme based on [Freemind] and [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**]
+- **[flat](https://github.com/thonatos/hexo-theme-flat)** - A simple hexo theme based on purecss - [**_Demo_**](http://tech.thonatos.com/)
 
 ### G
 
