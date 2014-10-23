@@ -26,7 +26,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Casper]** - The [Ghost Capsper theme](https://github.com/TryGhost/Casper) ported to Hexo - [**_Demo_**](http://kywk.github.io/hexo-theme-casper/)
 - **[Chenall]** - Based on the [Light] theme and using the bootstrap framework - [**_Demo_**](http://hexo.chenall.net/)
-- **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on. - [**_Demo_**](http://gengbiao.me/)
+- **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on. - [**_Demo_**](http://gengbiao.me/coney)
 - **[Coolblue]** - [Styleshout Coolblue theme](http://www.styleshout.com/demo/?theme=coolblue) ported to Hexo - [**_Screenshot_**](https://cdn.mediacru.sh/OvDRymEEm3hc.png)
 - **[Cover]** - A chic theme with facebook-like cover photo. Based on [Writing] - [**_Demo_**](http://daisygao.com/)
 
