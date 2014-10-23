@@ -114,7 +114,7 @@ $ git clone <repository> themes/<theme-name>
 ### R
 
 - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
-- **[Raytaylorism]** - A flat style theme - [**_Demo_**](http://raytaylorlin.com/)
+- **[Raytaylorism]** - A clean, simple, responsive flat style theme. It supports auto posts categories(according to the folders you create), perfect responsive display on mobile. - [**_Demo_**](http://raytaylorlin.com/)
 - **[Redirect]** - A theme that generates 301 redirection pages for site migration - ~~[**_Demo_**](#)~~
 
 ### S
