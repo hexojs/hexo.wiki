@@ -250,6 +250,7 @@ You can edit this page to add your theme to the list.
 [Mame]: https://github.com/chadluo/hexo-theme-mame
 [Memoir]: https://github.com/yhben/hexo-theme-memoir
 [Metro Light]: https://github.com/halfer53/metro-light
+[mnmlpress]: https://github.com/joyceim/hexo-theme-mnmlpress
 [MoHexo]: https://github.com/moyuqi/hexo-theme-MoHexo
 [Modernist]: https://github.com/heroicyang/hexo-theme-modernist
 [moon-metro]: https://github.com/mugbya/moon-metro
