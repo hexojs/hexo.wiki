@@ -82,6 +82,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
 - **[Memoir]** - A simple theme - ~~[**_Demo_**](#)~~
 - **[Metro Light]** - A metro, flat and responsive theme based on [Light] - [**_Demo_**](http://halfer53.github.io/)
+- **[mnmlpress]** - A flat and responsive theme based on [the Octopress theme](https://github.com/tcnksm/mnmlpress) - [**_Demo_**](http://xxxxxly.in/hexo-theme-mnmlpress/)
 - **[MoHexo]** - A theme based on bootstrap - [**_Demo_**](http://zhenghongen.cn/hexo-theme-MoHexo/)
 - **[Modernist]** - A theme with [duoshuo](http://duoshuo.com/) comments. Based on the [GitHub Pages Modernist theme](https://github.com/orderedlist/modernist) - [**_Demo_**](http://heroicyang.com/)
 - **[moon-metro]** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on [Metro Light]. [Demo](http://blog.mugbya.cn/)
