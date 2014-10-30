@@ -72,7 +72,7 @@ $ git clone <repository> themes/<theme-name>
 ### L
 
 - **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
-- **[Landscape+]** - Modification of the default theme of Hexo 2.4+ for the mainland of china - [**_Demo_**](http://reqianduan.com/)
+- **[Landscape plus]** - Modification of Landscape theme for Chinese users - [**_Demo_**](http://reqianduan.com/)
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
 - **[Lingyu]** - A clean, simple and responsive theme for Hexo - [**_Demo_**](http://lingyu.wang/)
 
@@ -163,7 +163,7 @@ $ git clone <repository> themes/<theme-name>
 ### Landscape
 
 - **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
-  - **[Landscape+]** - Modification of the default theme of Hexo 2.4+ for the mainland of china - [**_Demo_**](http://reqianduan.com/)
+  - **[Landscape+]** - Modification of Landscape theme for Chinese users - [**_Demo_**](http://reqianduan.com/)
   - **[Nut]** - A theme based on [Landscape] and Bootstrap - [**_Demo_**](http://nutinn.com/)
   - **[okcjs]** - Site with an animated banner based in the [Landscape] layout, but modified. [Demo](http://okcjs.com/)
   - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
