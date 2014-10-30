@@ -242,7 +242,7 @@ You can edit this page to add your theme to the list.
 [IOS7]: https://github.com/tracy-e/hexo-theme-iOS7
 [Jacman]: https://github.com/wuchong/jacman
 [Kael]: https://github.com/yuche/hexo-theme-kael
-[Landscape+]: https://github.com/xiangming/landscape-plus
+[Landscape plus]: https://github.com/xiangming/landscape-plus
 [Landscape]: https://github.com/hexojs/hexo-theme-landscape
 [Light]: https://github.com/hexojs/hexo-theme-light
 [Lingyu]: https://github.com/LingyuCoder/lingyu-theme
