@@ -285,3 +285,4 @@ You can edit this page to add your theme to the list.
 [YesLandscape]: https://github.com/yekz/YesLandscape
 [Yilia]: https://github.com/litten/hexo-theme-yilia
 [YAHT]: https://github.com/zhyu/yaht
+[Oshi]: https://github.com/henryhuang/oishi
