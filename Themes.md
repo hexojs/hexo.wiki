@@ -99,7 +99,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[okcjs]** - Site with an animated banner based in the [Landscape] layout, but modified. [Demo](http://okcjs.com/)
 - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://zhanglun.github.io/)
-- **[Oishi]** - A white theme based on [Landscape plus]. - [**_Demo_**](http://www.cnhalo.com/)
+- **[Oishi]** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://www.cnhalo.com/)
 
 ### P
 
@@ -168,6 +168,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Nut]** - A theme based on [Landscape] and Bootstrap - [**_Demo_**](http://nutinn.com/)
   - **[okcjs]** - Site with an animated banner based in the [Landscape] layout, but modified. [Demo](http://okcjs.com/)
   - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
+  - **[Oishi]** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://www.cnhalo.com/)
 
 ### Light
 
@@ -188,7 +189,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Winterland]** - A minimalistic theme based on [Light] with living background - [**_Demo_**](http://www.winterland.me/)
   - **[Writing]** - A small and simple hexo theme based on [Light] - [**_Demo_**](http://yunlzheng.github.io/)
     - **[Cover]** - A chic theme with facebook-like cover photo. Based on [Writing] - [**_Demo_**](http://daisygao.com/)
-    - **[Oishi]** - A white theme based on [Landscape plus]. - [**_Demo_**](http://www.cnhalo.com/)
+    - **[Oishi]** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://www.cnhalo.com/)
 
 ### Pacman
 
