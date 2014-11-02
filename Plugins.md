@@ -80,7 +80,7 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-soundcloud](https://github.com/andrewboni/hexo-soundcloud) - Allows you to embed SoundCloud tracks easily
 - [hexo-qiniu-sync](https://github.com/gyk001/hexo-qiniu-sync) - This is a hexo tag plugin which help you to embed static file stored on qiniu.
 - [hexo-math](https://github.com/akfish/hexo-math) - Render math equations with [MathJax](http://www.mathjax.org/)
-- [hexo-tag-uml](https://github.com/akfish/hexo-tag-uml) - Render UML sequence diagram in your blog powered by [Jumly](http://jumly.tmtk.net/)
+- ~~[hexo-tag-uml](https://github.com/akfish/hexo-tag-uml) - Render UML sequence diagram in your blog powered by [Jumly](http://jumly.tmtk.net/)~~ Deprecated, replaced by [Hexo Diagram](https://github.com/akfish/hexo-diagram)
 - [hexo-tag-bootstrap] - A collections of [Bootstrap](http://getbootstrap.com) tag plugins.
 - [hexo-tag-googlemaps](https://www.npmjs.org/package/hexo-tag-googlemaps) - Used to add google maps to a page.
 - [hexo-tag-emojis](https://github.com/sergiolepore/hexo-tag-emojis) - Allows you to insert [emojis](http://www.emoji-cheat-sheet.com/) on your blog posts.
