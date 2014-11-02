@@ -125,6 +125,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Sidebar]** - Another theme based on [Light] with a simple sidebar - [**_Demo_**](http://www.wuinm.com/hexo-theme-sidebar/)
 - **[Strict]** - A clean, minimal and responsive theme - [**_Demo_**](http://unmric.github.io/hexo-theme-strict/)
 - **[Striped]** - html5/css3/responsive theme - [**_Screenshot_**](https://cdn.mediacru.sh/F-HjRlGIXXvl.png)
+- **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
 
 ### T
 
