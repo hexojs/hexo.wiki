@@ -204,6 +204,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
   - **[Tinny]** - A simple theme based on [Pacman] - [**_Demo_**](http://zhanglun.github.io/)
   - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
+  - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
 
 ### Others
 
@@ -279,6 +280,7 @@ You can edit this page to add your theme to the list.
 [Sidebar]: https://github.com/hardywu/hexo-theme-sidebar
 [Strict]: https://github.com/unmric/hexo-theme-strict
 [Striped]: https://github.com/battlemidget/hexo-theme-striped
+[stylixo]: https://github.com/Lesilva/hexo-theme-stylixo
 [Tinny]: https://github.com/zhanglun/hexo-theme/tree/master/Tinny
 [Tyrant]: https://github.com/acgtyrant/hexo-theme-tyrant
 [Winterland]:https://github.com/winterland1989/hexo-theme-winterland
