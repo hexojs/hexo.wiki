@@ -78,7 +78,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### M
 
-- **[Mabao]** - Less is more,Designer theme -on [the mabao-theme](https://github.com/moretwo/hexo-theme) [**_Demo_**](http://moretwo.github.io)
+- **[Mabao]** - Less is more,Designer theme -on [the mabao-theme](https://github.com/moretwo/hexo-theme) - [**_Demo_**](http://moretwo.github.io)
 - **[Mame]** - Another minimalistic theme - [**_Demo_**](http://yukir.net/nagare/)
 - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
 - **[Memoir]** - A simple theme - ~~[**_Demo_**](#)~~
@@ -252,6 +252,7 @@ You can edit this page to add your theme to the list.
 [Landscape]: https://github.com/hexojs/hexo-theme-landscape
 [Light]: https://github.com/hexojs/hexo-theme-light
 [Lingyu]: https://github.com/LingyuCoder/lingyu-theme
+[Mabao]:https://github.com/moretwo/hexo-theme
 [Mame Forked]: https://github.com/rwxes/hexo-theme-mame
 [Mame]: https://github.com/chadluo/hexo-theme-mame
 [Memoir]: https://github.com/yhben/hexo-theme-memoir
