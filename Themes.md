@@ -78,6 +78,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### M
 
+- **[Mabao]** - Less is more,Designer theme -on [the mabao-theme](https://github.com/moretwo/hexo-theme) [**_Demo_**](http://moretwo.github.io)
 - **[Mame]** - Another minimalistic theme - [**_Demo_**](http://yukir.net/nagare/)
 - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
 - **[Memoir]** - A simple theme - ~~[**_Demo_**](#)~~
