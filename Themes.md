@@ -206,6 +206,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Tinny]** - A simple theme based on [Pacman] - [**_Demo_**](http://zhanglun.github.io/)
   - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
   - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
+  - **[pacwoman]** - A theme based on [Pacman], support *sticky*, modify some css for *highlight code* and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
 
 ### Others
 
@@ -269,6 +270,7 @@ You can edit this page to add your theme to the list.
 [PacmanBlue]: https://github.com/youfei/pacmanBlue
 [Pacman]: https://github.com/A-limon/pacman
 [Pacmanhover]: https://github.com/uruir/pacmanhover
+[pacwoman]: https://github.com/lisnb/pacwoman
 [Paperbox]: https://github.com/sun11/hexo-theme-paperbox
 [Perry]: https://github.com/cinvro/hexo-theme-perry
 [Persona Color]: https://github.com/heruoxin/hexo-persona-color
