@@ -34,5 +34,5 @@ Are you using Hexo? Enter your site here!
 - [Afreen's profile](http://4freen.github.io) (on [Github](https://github.com/4freen/4freen.github.io))
 - [Coney's Blog](http://gengbiao.me) (on [Github](https://github.com/coneycode/coneycode.github.io))
 - [Roy Reveltas - Reve.lt](http://reve.lt)
-- [黄奕杰](http://www.cnhalo.com)
+- [黄奕杰的博客](http://www.cnhalo.com)
 - [Xiaodan's Everything](http://blog.staydan.com/) (on [Github](https://github.com/DanielZhu/danielzhu.github.io))
