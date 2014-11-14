@@ -41,6 +41,7 @@ Generator is used to generate static files.
 - [hexo-generator-atom-markdown-writer-meta] - Generate Json files used by Atom [Markdown-Writer](https://github.com/zhuochun/md-writer)
 - [hexo-generator-autoprefixer] - Autoprefix CSS files after hexo generate
 - [hexo-generator-api](https://github.com/tjwudi/hexo-generator-api) - Generate JSON API for your awesome hexo blog, which can be used in Mobile Apps etc.
+
 ## Renderer
 
 Renderer is used to process specific files.
