@@ -15,6 +15,7 @@ $ git clone <repository> themes/<theme-name>
 - **[AWE]** - An Awesome UI Kit based theme - [**_Demo_**](http://kywk.github.io/hexo-theme-awe/)
 - **[Apollo]** - A clean, minimal and responsive theme, based on [the Tumblr theme](http://sanographix.github.io/tumblr/apollo/) - [**_Demo_**](http://joyceim.github.io/hexo-theme-apollo/)
 - **[Athena]** - A clean, minimal and responsive theme - [**_Demo_**](http://steven5538.tw/)
+- **[Alberta]** - A simple, textured and responsive theme with your own photo - [**_Demo_**](http://jaychung.tw/)
 
 ### B
 
@@ -227,6 +228,7 @@ You can edit this page to add your theme to the list.
 [AWE]: https://github.com/kywk/hexo-theme-awe
 [Apollo]: https://github.com/joyceim/hexo-theme-apollo
 [Athena]: https://github.com/steven5538/hexo-theme-athena
+[Alberta]: https://github.com/ken8203/hexo-theme-alberta
 [Barebone]: https://github.com/widatama/hexo-jade-barebone
 [Biture]: https://github.com/kywk/hexo-theme-biture
 [BsLight]: https://github.com/DaiXiang/hexo-theme-BsLight
