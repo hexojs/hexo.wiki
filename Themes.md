@@ -10,8 +10,8 @@ $ git clone <repository> themes/<theme-name>
 
 ### A
 
-
 - **[Air]** - An ultra simple hexo theme you will fall in love with. - [**_Demo_**](http://topdna.org/)
+- **[Aiki]** - Simple theme based on [Semantic UI](http://semantic-ui.com/). - [**_Demo_**](http://foreachsam.github.io/blog-framework-semantic-ui/)
 - **[AWE]** - An Awesome UI Kit based theme - [**_Demo_**](http://kywk.github.io/hexo-theme-awe/)
 - **[Apollo]** - A clean, minimal and responsive theme, based on [the Tumblr theme](http://sanographix.github.io/tumblr/apollo/) - [**_Demo_**](http://joyceim.github.io/hexo-theme-apollo/)
 - **[Athena]** - A clean, minimal and responsive theme - [**_Demo_**](http://steven5538.tw/)
@@ -87,6 +87,7 @@ $ git clone <repository> themes/<theme-name>
 - **[mnmlpress]** - A flat and responsive theme based on [the Octopress theme](https://github.com/tcnksm/mnmlpress) - [**_Demo_**](http://xxxxxly.in/hexo-theme-mnmlpress/)
 - **[MoHexo]** - A theme based on bootstrap - [**_Demo_**](http://zhenghongen.cn/hexo-theme-MoHexo/)
 - **[Modernist]** - A theme with [duoshuo](http://duoshuo.com/) comments. Based on the [GitHub Pages Modernist theme](https://github.com/orderedlist/modernist) - [**_Demo_**](http://heroicyang.com/)
+- **[Monogatari]** - Simple sidebar theme. - [**_Demo_**](http://foreachsam.github.io/blog-lang-php/)
 - **[moon-metro]** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on [Metro Light]. [Demo](http://blog.mugbya.cn/)
 
 ### N
@@ -225,6 +226,7 @@ Check [theme development](http://hexo.io/docs/themes) for more info.
 You can edit this page to add your theme to the list.
 
 [Air]: https://github.com/hustcer/hexo-theme-air
+[Aiki]: https://github.com/foreachsam/hexo-theme-aiki
 [AWE]: https://github.com/kywk/hexo-theme-awe
 [Apollo]: https://github.com/joyceim/hexo-theme-apollo
 [Athena]: https://github.com/steven5538/hexo-theme-athena
@@ -263,6 +265,7 @@ You can edit this page to add your theme to the list.
 [mnmlpress]: https://github.com/joyceim/hexo-theme-mnmlpress
 [MoHexo]: https://github.com/moyuqi/hexo-theme-MoHexo
 [Modernist]: https://github.com/heroicyang/hexo-theme-modernist
+[Monogatari]: https://github.com/foreachsam/hexo-theme-monogatari
 [moon-metro]: https://github.com/mugbya/moon-metro
 [NadyMain]: https://github.com/nadymain/hexo-theme-nadymain
 [Noderce]: https://github.com/willerce/hexo-theme-noderce
