@@ -64,7 +64,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### J
 
-- **[Jacman]** - A simple and cool theme based on [Pacman]. Modified some colors, features and display - [**_Demo_**](http://wuchong.me/)
+- **[Jacman]** - A fresh looking and responsive theme for Hexo with more features based on [Pacman]  - [**_Demo_**](http://wuchong.me/jacman)
 
 ### K
 
@@ -199,7 +199,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Pacman]** - A flat and responsive theme - [**_Demo_**](http://yangjian.me/pacman/)
   - **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on.  - [**_Demo_**](http://gengbiao.me/)
   - **[Iceman]** - A simple theme with some built-in China mainland service, based on [Pacman] - [**_Demo_**](http://icerdesign.com/)
-  - **[Jacman]** - A simple and cool theme based on [Pacman]. Modified some colors, features and display - [**_Demo_**](http://wuchong.me/)
+  - **[Jacman]** - A fresh looking and responsive theme for Hexo with more features based on [Pacman]  - [**_Demo_**](http://wuchong.me/jacman)
   - **[PacmanBlue]** - A simple blue theme, based on [Pacman] - [**_Demo_**](http://youfei.github.io/)
   - **[Pacmanhover]** - A flat and responsive theme based on [Pacman] - [**_Demo_**](http://www.turuir.cn/)
     - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://zhanglun.github.io/)
