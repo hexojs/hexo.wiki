@@ -12,10 +12,11 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Air]** - An ultra simple hexo theme you will fall in love with. - [**_Demo_**](http://topdna.org/)
 - **[Aiki]** - Simple theme based on [Semantic UI](http://semantic-ui.com/). - [**_Demo_**](http://foreachsam.github.io/blog-framework-semantic-ui/)
-- **[AWE]** - An Awesome UI Kit based theme - [**_Demo_**](http://kywk.github.io/hexo-theme-awe/)
+- **[Alberta]** - A simple, textured and responsive theme with your own photo - [**_Demo_**](http://jaychung.tw/)
+- **[AnimaStars]** - Add amazing star rotation animation to the official Landscape theme along with some changes on font and colors. - [**_Demo_**](http://demo.xingwu.me/animastars/)
 - **[Apollo]** - A clean, minimal and responsive theme, based on [the Tumblr theme](http://sanographix.github.io/tumblr/apollo/) - [**_Demo_**](http://joyceim.github.io/hexo-theme-apollo/)
 - **[Athena]** - A clean, minimal and responsive theme - [**_Demo_**](http://steven5538.tw/)
-- **[Alberta]** - A simple, textured and responsive theme with your own photo - [**_Demo_**](http://jaychung.tw/)
+- **[AWE]** - An Awesome UI Kit based theme - [**_Demo_**](http://kywk.github.io/hexo-theme-awe/)
 
 ### B
 
@@ -169,6 +170,7 @@ $ git clone <repository> themes/<theme-name>
 ### Landscape
 
 - **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
+  - **[AnimaStars]** - Add amazing star rotation animation to the official Landscape theme along with some changes on font and colors. - [**_Demo_**](http://demo.xingwu.me/animastars/)
   - **[Codeland]** - A light green theme based on Landscape. Color, font, and code block optimized. - [**_Demo_**](http://xingwu.me/)
   - **[Landscape plus]** - Modification of Landscape theme for Chinese users - [**_Demo_**](http://jasonxiang.com/landscape-plus/)
   - **[Nut]** - A theme based on [Landscape] and Bootstrap - [**_Demo_**](http://nutinn.com/)
@@ -233,6 +235,7 @@ You can edit this page to add your theme to the list.
 [Apollo]: https://github.com/joyceim/hexo-theme-apollo
 [Athena]: https://github.com/steven5538/hexo-theme-athena
 [Alberta]: https://github.com/ken8203/hexo-theme-alberta
+[AnimaStars]: http://github.com/xing5/hexo-theme-animastars
 [Barebone]: https://github.com/widatama/hexo-jade-barebone
 [Biture]: https://github.com/kywk/hexo-theme-biture
 [BsLight]: https://github.com/DaiXiang/hexo-theme-BsLight
