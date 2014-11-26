@@ -35,7 +35,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### D
 
-- **[Daisy]** - A simple and noble theme based on [Noderce] - ~~[**_Demo_**](http://jiabin.tk)~~
+- **[Daisy]** - A simple and noble theme based on [Noderce] - [**_Demo_**](http://jiabin.tk)
 - **[DamnClean]** - A clean and minimalist theme based on [Light] - [**_Demo_**](http://shulhi.github.io/)
 - **[Dark Tech]** - A flat, minimal and responsive Hacker Culture inspired theme. Based on [Metro Light] - [**_Demo_**](http://hijiangtao.github.io/dark-tech/)
 
