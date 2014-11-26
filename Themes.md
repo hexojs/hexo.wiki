@@ -22,6 +22,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Barebone]** - Barebone theme for implemented with Jade and Less - [**_Demo_**](http://widatama.github.io/hexo-jade-barebone/)
 - **[Biture]** - A single column, widget-less, PURE.css based minimalist theme - [**_Demo_**](http://kywk.github.io/hexo-theme-biture/)
+- **[Book]** - A minimal theme for publishing a novel - [**_Demo_**](http://themes.russellhay.com/book/)
 - **[BsLight]** - A theme based on [Light] - [**_Demo_**](http://deffi.info)
 
 ### C
@@ -238,6 +239,7 @@ You can edit this page to add your theme to the list.
 [AnimaStars]: http://github.com/xing5/hexo-theme-animastars
 [Barebone]: https://github.com/widatama/hexo-jade-barebone
 [Biture]: https://github.com/kywk/hexo-theme-biture
+[Book]: https://github.com/RussTheAerialist/hexo-theme-book
 [BsLight]: https://github.com/DaiXiang/hexo-theme-BsLight
 [Casper]: https://github.com/kywk/hexo-theme-casper
 [Chenall]: https://github.com/chenall/hexo-theme-chenall
