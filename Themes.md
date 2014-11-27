@@ -39,6 +39,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Daisy]** - A simple and noble theme based on [Noderce] - [**_Demo_**](http://jiabin.tk)
 - **[DamnClean]** - A clean and minimalist theme based on [Light] - [**_Demo_**](http://shulhi.github.io/)
 - **[Dark Tech]** - A flat, minimal and responsive Hacker Culture inspired theme. Based on [Metro Light] - [**_Demo_**](http://hijiangtao.github.io/dark-tech/)
+- **[dream]** - A completefull function and pretty ui hexo theme base on pacman. - [**_Demo_**](https://dreajay.github.io/)
 
 ### E
 
@@ -118,6 +119,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Persona Dark]** - A beautiful dark theme based on [Light]. - [**_Demo_**](http://thiago.me/hexo-persona-dark/)
 - **[Phase]** - The most beautiful theme for Hexo - [**_Demo_**](http://hexo.io/hexo-theme-phase/)
 - **[Pithiness]** - A work in progress theme with a responsive fancybox - ~~[**_Demo_**](#)~~
+
 
 ### R
 
@@ -214,6 +216,7 @@ $ git clone <repository> themes/<theme-name>
   - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
   - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
   - **[pacwoman]** - A theme based on [Pacman], support *sticky*, modify some css for *highlight code* and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
+- **[dream]** - A completefull function and pretty ui hexo theme base on pacman. - [**_Demo_**](https://dreajay.github.io/)
 
 ### Others
 
