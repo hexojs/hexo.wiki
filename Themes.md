@@ -95,7 +95,7 @@ $ git clone <repository> themes/<theme-name>
 - **[moon-metro]** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on [Metro Light]. [Demo](http://blog.mugbya.cn/)
 
 ### N
-
+- **[Nadya]** - Simple theme based on [NadyMain](https://github.com/nadymain/hexo-theme-nadymain). - [**_Demo_**](http://samwhelp.github.io/blog/)
 - **[NadyMain](https://github.com/nadymain/hexo-theme-nadymain)** - Simple. [Demo](http://nadymain.github.io/hexo-theme-nadymain/)
 - **[NadyMainJade](https://github.com/nadymain/hexo-theme-nadymainjade)** - Simple with Jade. [Demo](http://nadymain.github.io/hexo-theme-nadymainjade/)
 - **[Noderce]** - Just another Hexo theme - [**_Demo_**](http://willerce.com/)
@@ -278,6 +278,7 @@ You can edit this page to add your theme to the list.
 [Modernist]: https://github.com/heroicyang/hexo-theme-modernist
 [Monogatari]: https://github.com/foreachsam/hexo-theme-monogatari
 [moon-metro]: https://github.com/mugbya/moon-metro
+[Nadya]: https://github.com/samwhelp/hexo-theme-nadya
 [NadyMain]: https://github.com/nadymain/hexo-theme-nadymain
 [Noderce]: https://github.com/willerce/hexo-theme-noderce
 [Nut]: https://github.com/seff/nut
