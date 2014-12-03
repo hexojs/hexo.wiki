@@ -180,7 +180,7 @@ $ git clone <repository> themes/<theme-name>
   - **[okcjs]** - Site with an animated banner based in the [Landscape] layout, but modified. [Demo](http://okcjs.com/)
   - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
   - **[Oishi]** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://www.cnhalo.com/)
-  - **[VonGosling]**（https://github.com/vongosling） - A theme based on [Landscape] - [**_Demo_**](http://vongosling.github.io/)
+  - **[Starry]** - A theme based on [Landscape] - [**_Demo_**](http://vongosling.github.io/)
 
 
 ### Light
@@ -313,3 +313,4 @@ You can edit this page to add your theme to the list.
 [Yilia]: https://github.com/litten/hexo-theme-yilia
 [YAHT]: https://github.com/zhyu/yaht
 [Oishi]: https://github.com/henryhuang/oishi
+[Starry]: https://github.com/vongosling
