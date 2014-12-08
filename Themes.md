@@ -78,6 +78,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
 - **[Landscape plus]** - Modification of Landscape theme for Chinese users - [**_Demo_**](http://jasonxiang.com/landscape-plus/)
+- **[Landscape-jr0cket]** - Modification of Landscape theme, using Ubuntu Fonts, minimal spacing and 3 different image styles via swig [**_Demo_**](http://jr0cket.co.uk/)
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
 - **[Lingyu]** - A clean, simple and responsive theme for Hexo - [**_Demo_**](http://lingyu.wang/)
 
@@ -268,6 +269,7 @@ You can edit this page to add your theme to the list.
 [Kael]: https://github.com/yuche/hexo-theme-kael
 [Landscape plus]: https://github.com/xiangming/landscape-plus
 [Landscape]: https://github.com/hexojs/hexo-theme-landscape
+[Landscape-jr0cket]: https://github.com/jr0cket/hexo-theme-landscape-jr0cket
 [Light]: https://github.com/hexojs/hexo-theme-light
 [Lingyu]: https://github.com/LingyuCoder/lingyu-theme
 [Mabao]:https://github.com/moretwo/hexo-theme
