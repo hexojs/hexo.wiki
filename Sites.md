@@ -37,3 +37,4 @@ Are you using Hexo? Enter your site here!
 - [黄奕杰的博客](http://www.cnhalo.com)
 - [Xiaodan's Everything](http://blog.staydan.com/) (on [Github](https://github.com/DanielZhu/danielzhu.github.io))
 - [PinGGod](http://pinggod.com) (on [Github](https://github.com/pinggod/pinggod))
+- [Medicor](http://www.medicor.se) (theme on [Github](https://github.com/medicor/lightpush))
