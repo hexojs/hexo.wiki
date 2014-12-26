@@ -202,6 +202,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Persona Dark]** - A beautiful dark theme based on [Light]. - [**_Demo_**](http://thiago.me/hexo-persona-dark/)
     - **[Persona Color]** - A responsive theme with 4 color schemes. Based on [Persona Dark]. - [**_Demo_**](https://www.1ittlecup.com/)
   - **[Sidebar]** - Another theme based on [Light] with a simple sidebar - [**_Demo_**](http://www.wuinm.com/hexo-theme-sidebar/)
+  - **[Transparent]** - A transparent theme based on [Light] - [**_Demo_**](http://binglispace.com)
   - **[Tyrant]** - A simple theme based on [Light] - [**_Demo_**](http://arch.acgtyrant.com/)
   - **[Winterland]** - A minimalistic theme based on [Light] with living background - [**_Demo_**](http://www.winterland.me/)
   - **[Writing]** - A small and simple hexo theme based on [Light] - [**_Demo_**](http://yunlzheng.github.io/)
