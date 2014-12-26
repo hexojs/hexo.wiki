@@ -141,6 +141,7 @@ $ git clone <repository> themes/<theme-name>
 ### T
 
 - **[Tinny]** - A simple theme based on [Pacman] - [**_Demo_**](http://zhanglun.github.io/)
+- **[Transparent]** - A transparent theme based on [Light] - [**_Demo_**](http://binglispace.com)
 - **[Tyrant]** - A simple theme based on [Light] - [**_Demo_**](http://arch.acgtyrant.com/)
 
 ### W
@@ -310,6 +311,7 @@ You can edit this page to add your theme to the list.
 [Striped]: https://github.com/battlemidget/hexo-theme-striped
 [stylixo]: https://github.com/Lesilva/hexo-theme-stylixo
 [Tinny]: https://github.com/zhanglun/hexo-theme/tree/master/Tinny
+[Transparent]: https://github.com/bingli8882/hexo-theme-transparent
 [Tyrant]: https://github.com/acgtyrant/hexo-theme-tyrant
 [Winterland]:https://github.com/winterland1989/hexo-theme-winterland
 [Wixo]: https://github.com/wzpan/hexo-theme-wixo
