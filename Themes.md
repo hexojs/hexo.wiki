@@ -208,6 +208,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Writing]** - A small and simple hexo theme based on [Light] - [**_Demo_**](http://yunlzheng.github.io/)
     - **[Cover]** - A chic theme with facebook-like cover photo. Based on [Writing] - [**_Demo_**](http://daisygao.com/)
     - **[Oishi]** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://www.cnhalo.com/)
+  - **[Lightum]** - Light improved. -[**_Demo_**](http://zipperary.com/)
 
 ### Pacman
 
