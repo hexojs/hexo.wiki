@@ -226,6 +226,8 @@ $ git clone <repository> themes/<theme-name>
   - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
   - **[pacwoman]** - A theme based on [Pacman], support *sticky*, modify some css for *highlight code* and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
   - **[dream](http://github.com/dreajay/hexo-theme-dream)** - A completefull function and pretty ui hexo theme base on pacman. - [**_Demo_**](https://dreajay.github.io/)
+- **[Pacman voidy](https://github.com/Voidly/pacman)** - A theme with dynamic tagcloud and dynamic snow  - [Demo](http://voidy.gitcafe.com/)
+
 
 ### Others
 
