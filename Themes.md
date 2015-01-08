@@ -122,6 +122,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Persona Dark]** - A beautiful dark theme based on [Light]. - [**_Demo_**](http://thiago.me/hexo-persona-dark/)
 - **[Phase]** - The most beautiful theme for Hexo - [**_Demo_**](http://hexo.io/hexo-theme-phase/)
 - **[Pithiness]** - A work in progress theme with a responsive fancybox - ~~[**_Demo_**](#)~~
+- **[Pacman voidy](https://github.com/Voidly/pacman)** - A theme with dynamic tagcloud and dynamic snow  - [Demo](http://voidy.gitcafe.com/)
 
 
 ### R
