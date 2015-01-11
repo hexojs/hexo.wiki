@@ -57,6 +57,7 @@ Renderer is used to process specific files.
 - [hexo-renderer-ruby-sass] - Sass (Ruby Sass with Compass support)
 - [hexo-renderer-marked] - Markdown
 - [hexo-renderer-markdownjs] - Markdown
+- [hexo-renderer-markdown-it] - Markdown (with CommonMark support)
 - [hexo-renderer-pandoc] - Markdown / Textile / reST / ...
 - [hexo-renderer-myth](https://github.com/deepak1556/hexo-renderer-myth) - Myth support
 - [hexo-renderer-dot] - doT
@@ -173,3 +174,4 @@ You can edit this page to add your plugin to the list.
 [hexo-tag-githubimage]: https://github.com/wizicer/hexo-tag-githubimage
 [hexo-generator-autoprefixer]: https://github.com/LingyuCoder/hexo-generator-autoprefixer
 [hexo-git-backup]: https://github.com/coneycode/hexo-git-backup
+[hexo-renderer-markdown-it]: https://github.com/celsomiranda/hexo-renderer-markdown-it
