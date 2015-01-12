@@ -50,6 +50,7 @@ Renderer is used to process specific files.
 - [hexo-renderer-coffeescript] - CoffeeScript
 - ~~hexo-renderer-discount - Discount~~ Deprecated since Node.js 0.10+
 - [hexo-renderer-stylus] - Stylus
+- [hexo-renderer-yasr] - Stylus (with Nib, Axis, Jeet, Rupture & Autoprefixer)
 - [hexo-renderer-haml] - Haml
 - [hexo-renderer-jade] - Jade
 - [hexo-renderer-less] - Less
@@ -175,3 +176,4 @@ You can edit this page to add your plugin to the list.
 [hexo-generator-autoprefixer]: https://github.com/LingyuCoder/hexo-generator-autoprefixer
 [hexo-git-backup]: https://github.com/coneycode/hexo-git-backup
 [hexo-renderer-markdown-it]: https://github.com/celsomiranda/hexo-renderer-markdown-it
+[hexo-renderer-yasr]: https://github.com/celsomiranda/hexo-renderer-yasr
