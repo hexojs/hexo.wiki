@@ -91,6 +91,7 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-tag-vimhighlight](https://github.com/ppwwyyxx/hexo-tag-vimhighlight) - Use vim to highlight code in your markdown source.
 - [hexo-tag-codepen] - Embed code from [CodePen](http://codepen.io/)
 - [hexo-tag-eval] - Execute helper in your post.
+- [hexo-tag-video] - The tag plugin of Hexo to insert a video
 
 ### Multimedia
 
