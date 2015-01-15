@@ -6,7 +6,7 @@ Hexo 3.0 has been refactored and some APIs were changed. Here's what's changed i
 $ npm install hexo@beta -g
 ```
 
-## Simplified Core Module
+## Slimmer Core Module
 
 Some built-in plugins are separated from the core module in Hexo 3.0. It's more flexible and plugins can be updated without changing the core module.
 
