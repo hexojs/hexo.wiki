@@ -91,7 +91,6 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-tag-vimhighlight](https://github.com/ppwwyyxx/hexo-tag-vimhighlight) - Use vim to highlight code in your markdown source.
 - [hexo-tag-codepen] - Embed code from [CodePen](http://codepen.io/)
 - [hexo-tag-eval] - Execute helper in your post.
-- [hexo-tag-video] - The tag plugin of Hexo to insert a video
 
 ### Multimedia
 
@@ -101,6 +100,7 @@ Tag helps you insert specified content in your post quickly.
 - [hexo-local-images](https://github.com/wsk3201/hexo-local-image) - Allows you to embed images stored on github
 - [hexo-tag-flickr] - Embed Flickr photo on your blog posts.
 - [hexo-tag-gdriveimage](https://github.com/sergiolepore/hexo-tag-gdriveimage) - Allows you to embed an image stored on your Google Drive account.
+- [hexo-tag-video](https://github.com/geekplux/hexo-tag-video) - The tag plugin of Hexo to insert a video
 
 ## Helper
 
