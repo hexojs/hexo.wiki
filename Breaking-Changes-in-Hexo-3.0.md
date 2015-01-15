@@ -1,4 +1,4 @@
-Hexo 3.0 has been refactored and some APIs were changed. Here's what's changed in Hexo 3.0. Some changes may not be listed here. You can see the [changelog](https://github.com/hexojs/hexo/releases) for detailed information. You may also be interested in [Migrating from 2.x to 3.0].
+Hexo 3.0 has been refactored and some APIs were changed. Here's what's changed in Hexo 3.0. Some changes may not be listed here. You can see the [changelog](https://github.com/hexojs/hexo/releases) for detailed information. You may also be interested in [Migrating from 2.x to 3.0](Migrating-from-2.x-to-3.0).
 
 ## Simplified Core Module
 
@@ -47,6 +47,8 @@ You have to return an object or an array in the generator. The object contains:
 - `data`: Data
 
 Hexo will handle routes for you. **Do not modify `hexo.route` directly.**
+
+You can use [hexo-pagination] to help you build a generator with pagination.
 
 ## Render Pipeline Changed
 
