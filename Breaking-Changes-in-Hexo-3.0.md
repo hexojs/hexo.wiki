@@ -1,3 +1,5 @@
+Hexo 3.0 has been refactored and some APIs were changed. Here's what's changed in Hexo 3.0. Some changes may not be listed here. You can see the [changelog](https://github.com/hexojs/hexo/releases) for detailed information. For those who want to migrate from 2.x to 3.0, you may be interested in [Migrating from 2.x to 3.0].
+
 ## Simplified Core Module
 
 Some built-in plugins are separated from the core module in Hexo 3.0. It's more flexible and plugins can be updated without changing the core module.
