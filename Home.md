@@ -8,5 +8,6 @@ Hexo is a fast, simple & powerful blog framework. Don't forget to read the [docu
 Hexo 3.0:
 
 - [Breaking Changes in Hexo 3.0](wiki/Breaking-Changes-in-Hexo-3.0)
+- [Migrating from 2.x to 3.0](wiki/Migrating-from-2.x-to-3.0)
 
 [1]: http://hexo.io/docs/
