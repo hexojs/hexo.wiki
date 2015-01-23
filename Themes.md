@@ -60,7 +60,7 @@ $ git clone <repository> themes/<theme-name>
 ### H
 
 - **[Hexadillax]** - The [Ghost GhoSadillaX theme](https://github.com/XadillaX/ghosadillax) ported to Hexo - [**_Demo_**](http://xcoder.in/)
-- **[Huno]** - A responsible theme, based on the [Ghost Uno theme](https://github.com/daleanthony/Uno) - [**_Demo_**](http://letiantian.me/)
+- **[Huno]** - A responsible theme, based on the [Ghost Uno theme](https://github.com/daleanthony/Uno) - <del>[**_Demo_**](http://letiantian.me/)</del>
 
 ### I
 
