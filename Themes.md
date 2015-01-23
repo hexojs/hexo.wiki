@@ -108,7 +108,7 @@ $ git clone <repository> themes/<theme-name>
 ### O
 
 - **[okcjs]** - Site with an animated banner based in the [Landscape] layout, but modified. [Demo](http://okcjs.com/)
-- **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://zhanglun.github.io/)
+- **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://buptlijun.com/)
 - **[Oishi]** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://www.cnhalo.com/)
 
 ### P
@@ -219,7 +219,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Jacman]** - A fresh looking and responsive theme for Hexo with more features based on [Pacman]  - [**_Demo_**](http://wuchong.me/jacman)
   - **[PacmanBlue]** - A simple blue theme, based on [Pacman] - [**_Demo_**](http://youfei.github.io/)
   - **[Pacmanhover]** - A flat and responsive theme based on [Pacman] - [**_Demo_**](http://www.turuir.cn/)
-    - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://zhanglun.github.io/)
+    - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://buptlijun.com/)
   - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
   - **[Tinny]** - A simple theme based on [Pacman] - [**_Demo_**](http://zhanglun.github.io/)
   - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
