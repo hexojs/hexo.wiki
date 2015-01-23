@@ -29,3 +29,10 @@ npm install hexo-deployer-heroku --save
 npm install hexo-deployer-rsync --save
 npm install hexo-deployer-openshift --save
 ```
+
+### Update plugins
+
+```
+npm install hexo-renderer-marked@0.2 --save
+npm install hexo-renderer-stylus@0.2 --save
+```
