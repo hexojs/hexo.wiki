@@ -145,7 +145,7 @@ In Hexo 3.0, only plugins listed in `package.json` will be loaded, and plugins/s
 
 All APIs are promisifed in Hexo 3.0. We use [bluebird] instead of [async] for flow control for several reasons:
 
-- Better performance ([Benchmark](http://spion.github.io/posts/analysis-generators-and-other-async-patterns-node.html))
+- Better performance ([Benchmark](https://github.com/petkaantonov/bluebird/tree/master/benchmark))
 - Elegant API
 - Better error handling
 
