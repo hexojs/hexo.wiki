@@ -252,6 +252,7 @@ You can edit this page to add your theme to the list.
 [Apollo]: https://github.com/joyceim/hexo-theme-apollo
 [Athena]: https://github.com/steven5538/hexo-theme-athena
 [Alberta]: https://github.com/ken8203/hexo-theme-alberta
+[Alex]: https://github.com/ppoffice/hexo-theme-alex
 [AnimaStars]: http://github.com/xing5/hexo-theme-animastars
 [Barebone]: https://github.com/widatama/hexo-jade-barebone
 [Biture]: https://github.com/kywk/hexo-theme-biture
