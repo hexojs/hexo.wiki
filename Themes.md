@@ -143,7 +143,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### T
 
-- **[Tinny]** - A simple theme based on [Pacman] - [**_Demo_**](http://zhanglun.github.io/)
+- **[Tinny]** - A simple theme based on [Pacman] - [**_screenshot_**](http://ncuey.sinaapp.com/Tinny/index.png)
 - **[Transparent]** - A transparent theme based on [Light] - [**_Demo_**](http://binglispace.com)
 - **[Tyrant]** - A simple theme based on [Light] - [**_Demo_**](http://arch.acgtyrant.com/)
 
@@ -223,7 +223,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Pacmanhover]** - A flat and responsive theme based on [Pacman] - [**_Demo_**](http://www.turuir.cn/)
     - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://buptlijun.com/)
   - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
-  - **[Tinny]** - A simple theme based on [Pacman] - [**_Demo_**](http://zhanglun.github.io/)
+  - **[Tinny]** - A simple theme based on [Pacman] - [**_screenshot_**](http://ncuey.sinaapp.com/Tinny/index.png)
   - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
   - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
   - **[pacwoman]** - A theme based on [Pacman], support *sticky*, modify some css for *highlight code* and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
