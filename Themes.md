@@ -137,9 +137,11 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Sagi]** - Another theme for Hexo - ~~[**_Demo_**](#)~~
 - **[Sidebar]** - Another theme based on [Light] with a simple sidebar - [**_Demo_**](http://www.wuinm.com/hexo-theme-sidebar/)
+- **[Snow]** - A white theme for Hexo based on Landscape. [**_Demo_**](http://ippotsuko.com/)
 - **[Strict]** - A clean, minimal and responsive theme - [**_Demo_**](http://17.github.io/hexo-theme-strict/)
 - **[Striped]** - html5/css3/responsive theme - [**_Screenshot_**](https://cdn.mediacru.sh/F-HjRlGIXXvl.png)
 - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
+
 
 ### T
 
@@ -187,6 +189,7 @@ $ git clone <repository> themes/<theme-name>
   - **[okcjs]** - Site with an animated banner based in the [Landscape] layout, but modified. [Demo](http://okcjs.com/)
   - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
   - **[Oishi]** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://www.cnhalo.com/)
+  - **[Snow]** - A white theme for Hexo based on Landscape. [**_Demo_**](http://ippotsuko.com/)
   - **[Starry]** - A theme based on Landscape - [**_Demo_**](http://vongosling.github.io/)
 
 
@@ -315,6 +318,7 @@ You can edit this page to add your theme to the list.
 [Redirect]: https://github.com/akfish/hexo-theme-redirect
 [Sagi]: https://github.com/xinlinqi/hexo-theme-sagi
 [Sidebar]: https://github.com/hardywu/hexo-theme-sidebar
+[Snow]: https://github.com/kawaiiushio/hexo-theme-snow
 [Strict]: https://github.com/unmric/hexo-theme-strict
 [Striped]: https://github.com/battlemidget/hexo-theme-striped
 [stylixo]: https://github.com/Lesilva/hexo-theme-stylixo
