@@ -61,6 +61,7 @@ $ git clone <repository> themes/<theme-name>
 ### H
 
 - **[Hexadillax]** - The [Ghost GhoSadillaX theme](https://github.com/XadillaX/ghosadillax) ported to Hexo - [**_Demo_**](http://xcoder.in/)
+- **[Hueman]** - A redesign of [Alx](https://github.com/AlxMedia/)'s wordpress theme [Hueman](https://github.com/AlxMedia/hueman), ported to Hexo. - [**_Demo_**](http://ppoffice.github.io/hexo-theme-hueman/)
 - **[Huno]** - A responsible theme, based on the [Ghost Uno theme](https://github.com/daleanthony/Uno) - <del>[**_Demo_**](http://letiantian.me/)</del>
 
 ### I
@@ -276,6 +277,7 @@ You can edit this page to add your theme to the list.
 [Freewill]: https://github.com/yieme/hexo-theme-freewill
 [Greyshade]: https://github.com/nuklly/hexo-theme-greyshade
 [HexadillaX]: https://github.com/XadillaX/hexadillax
+[Hueman]: https://github.com/ppoffice/hexo-theme-hueman
 [Huno]: https://github.com/someus/huno
 [Iceman]: https://github.com/wizicer/iceman
 [IOS7]: https://github.com/tracy-e/hexo-theme-iOS7
