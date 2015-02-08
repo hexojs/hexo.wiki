@@ -168,6 +168,16 @@ $ git clone <repository> themes/<theme-name>
 - **[Phase]** - The most beautiful theme for Hexo - [**_Demo_**](http://hexo.io/hexo-theme-phase/)
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
 
+## Bootstrap Themes
+
+- **[Chenall]** - Based on the [Light] theme and using the bootstrap framework - [**_Demo_**](http://hexo.chenall.net/)
+- **[Ewal]** - A 2 column theme based on bootstrap and Less, optimized for reading and offline blogging - [**_Demo_**](http://www.philippkeller.com/)
+- **[Freemind]** - Yet another Bootstrap based theme, aiming to take full advantage of Bootstrap - [**_Demo_**](http://hahack.tk/hexo-theme-freemind/)
+- **[Freewill]** - A theme based on [Freemind] and [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**](#)~~
+- **[MoHexo]** - A theme based on bootstrap - [**_Demo_**](http://zhenghongen.cn/hexo-theme-MoHexo/)
+- **[Nut]** - A theme based on [Landscape] and Bootstrap - [**_Demo_**](http://nutinn.com/)
+- **[Wixo]** - Turn your Hexo into a Wiki! - [**_Demo_**](http://hahack.tk/hexo-theme-wixo/)
+
 ## Themes Based on...
 
 ### Landscape
