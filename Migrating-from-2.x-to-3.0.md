@@ -1,5 +1,17 @@
 This doc helps you migrating from 2.x to 3.0. You may be interested in [Breaking Changes in Hexo 3.0](https://github.com/hexojs/hexo/wiki/Breaking-Changes-in-Hexo-3.0).
 
+### Modify package.json
+
+Add `hexo` data to `package.json`.
+
+``` js
+{
+  "hexo": {
+    "version": ""
+  }
+}
+```
+
 ### Clean cache
 
 ```
