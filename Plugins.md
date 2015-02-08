@@ -114,6 +114,7 @@ Helper is used in theme to help you insert specified content quickly.
 Deployer plugin helps you deploy your site on web without complicated commands.
 
 - [hexo-deployer-jsftp](https://github.com/frikeldon/hexo-deployer-jsftp) - Deploy your blog to remote FTP server.
+- [hexo-deployer-appengine](https://github.com/doug/hexo-deployer-appengine) - Deploy your blog to remote Google AppEngine server, optionally setting a password on the site.
 
 ## Console
 
