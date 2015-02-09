@@ -39,3 +39,4 @@ Are you using Hexo? Enter your site here!
 - [Xiaodan's Everything](http://blog.staydan.com/) (on [Github](https://github.com/DanielZhu/danielzhu.github.io))
 - [PinGGod](http://pinggod.com) (on [Github](https://github.com/pinggod/pinggod))
 - [Medicor](http://www.medicor.se) (theme on [Github](https://github.com/medicor/lightpush))
+- [The Bloom of Youth | 锦瑟华年](http://kuangqi.me)([Source](https://github.com/kqkq/blog))
