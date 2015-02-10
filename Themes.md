@@ -45,7 +45,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### E
 
-- **[Ewal]** - A 2 column theme based on bootstrap and Less, optimized for reading and offline blogging - [**_Demo_**](http://www.philippkeller.com/)
+- **[Ewal]** - A 2 column theme based on bootstrap and Less, optimized for reading and offline blogging - [**_Demo_**](http://www.philippkeller.com/?referrer=hexo)
 
 ### F
 
