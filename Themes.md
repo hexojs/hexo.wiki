@@ -192,6 +192,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Oishi]** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://www.cnhalo.com/)
   - **[Snow]** - A white theme for Hexo based on Landscape. [**_Demo_**](http://ippotsuko.com/)
   - **[Starry]** - A theme based on Landscape - [**_Demo_**](http://vongosling.github.io/)
+  - **[Pure]** - A responsive pure theme for Hexo based on Landscape. [**_Demo_**](http://purecss.io/layouts/blog/)
 
 
 ### Light
@@ -336,3 +337,4 @@ You can edit this page to add your theme to the list.
 [Oishi]: https://github.com/henryhuang/oishi
 [Starry]: https://github.com/vongosling
 [Lightum]: https://github.com/zippera/lightum
+[Pure]: https://github.com/saintwinkle/hexo-theme-pure
