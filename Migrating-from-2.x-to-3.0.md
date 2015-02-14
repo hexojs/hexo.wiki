@@ -18,6 +18,12 @@ Add `hexo` data to `package.json`.
 hexo clean
 ```
 
+### Install Hexo
+
+```
+npm install hexo@beta --save
+```
+
 ### Install generators
 
 ```
