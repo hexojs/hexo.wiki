@@ -1,14 +1,16 @@
-Hexo 3.0 has been refactored and some APIs were changed. Here's what's changed in Hexo 3.0. Some changes may not be listed here. You can see the [changelog](https://github.com/hexojs/hexo/releases) for detailed information. You may also be interested in [Migrating from 2.x to 3.0](Migrating-from-2.x-to-3.0).
+Hexo 3 has been refactored and some APIs were changed. Here's what's changed in Hexo 3. Some changes may not be listed here. You can see the [changelog](https://github.com/hexojs/hexo/releases) for detailed information. You may also be interested in [Migrating from 2.x to 3.0](Migrating-from-2.x-to-3.0).
 
-### Install Beta
+## New CLI
+
+Command line interface is separated from the main module. It makes the CLI load faster. And you can use different versions of Hexo in each folders without updating the global hexo-cli frequently.
 
 ``` bash
-$ npm install hexo@beta -g
+$ npm install hexo-cli -g
 ```
 
 ## Slimmer Core Module
 
-Some built-in plugins are separated from the core module in Hexo 3.0. It's more flexible and plugins can be updated without changing the core module.
+Some built-in plugins are separated from the core module in Hexo 3. It's more flexible and plugins can be updated without changing the core module.
 
 You have to install the following plugins manually:
 
@@ -32,7 +34,7 @@ Besides, utilities are separated into a standalone module. `hexo.util` is not re
 
 ## New Generator API
 
-Generator API in Hexo 3.0 was changed completely. Here's an example of the usage of new API:
+Generator API in Hexo 3 was changed completely. Here's an example of the usage of new API:
 
 ``` js
 hexo.extend.generator.register('archive', function(locals){
@@ -58,9 +60,9 @@ You can use [hexo-pagination] to help you build a generator with pagination.
 
 ## Render Pipeline Changed
 
-The pipeline of `hexo.post.render` was changed in Hexo 3.0. Tag plugins  in posts are not processed until all source files are loaded, which means it's possible to get all post data in tag plugins now!
+The pipeline of `hexo.post.render` was changed in Hexo 3. Tag plugins  in posts are not processed until all source files are loaded, which means it's possible to get all post data in tag plugins now!
 
-Thanks to this new feature, internal links is implemented in Hexo 3.0. You can use the following tag plugins in your post now!
+Thanks to this new feature, internal links is implemented in Hexo 3. You can use the following tag plugins in your post now!
 
 ``` js
 {% post_path hello-world %}
@@ -82,7 +84,7 @@ Thanks to this new feature, internal links is implemented in Hexo 3.0. You can u
 
 ## Smart Abbreviations
 
-Hexo 3.0 uses [abbrev] to generate abbreviations for console plugins automatically. You don't have to define `alias` anymore. 
+Hexo 3 uses [abbrev] to generate abbreviations for console plugins automatically. You don't have to define `alias` anymore. 
 
 ``` bash
 # These commands are all equal to `hexo server`
@@ -92,6 +94,28 @@ $ hexo ser
 $ hexo serv
 $ hexo serve
 $ hexo server
+```
+
+## Async Tag Plugins
+
+Since Hexo 3, we use [Nunjucks] instead of [Swig] for post rendering. They share simliar syntax but [Nunjucks] provides async rendering. You can write async tag by set `async` option to `true` when registering. For example:
+
+``` js
+var sizeOf = require('image-size');
+
+// Get size of an image
+hexo.extend.tag.register('image_size', function(args){
+  var path = args[0];
+  
+  // You can use either Promise or callback
+  // Here we use Promise for example
+  return new Promise(function(resolve, reject){
+    sizeOf(path, function(err, dimensions){
+      if (err) return reject(err);
+      resolve(dimensions.width + 'x' + dimensions.height);
+    });
+  });
+}, {async: true});
 ```
 
 ## Timezone Support
@@ -114,7 +138,7 @@ $ hexo config server.port 5000
 
 ## Plugin Loading Mechanism
 
-In Hexo 3.0, only plugins listed in `package.json` will be loaded, and plugins/scripts will be executed in sandbox so `hexo` namespace will be no longer exposed to global.
+In Hexo 3, only plugins listed in `package.json` will be loaded, and plugins/scripts will be executed in sandbox so `hexo` namespace will be no longer exposed to global.
 
 ## API Changes
 
@@ -143,7 +167,7 @@ In Hexo 3.0, only plugins listed in `package.json` will be loaded, and plugins/s
 
 ### Promise
 
-All APIs are promisifed in Hexo 3.0. We use [bluebird] instead of [async] for flow control for several reasons:
+All APIs are promisifed in Hexo 3. We use [bluebird] instead of [async] for flow control for several reasons:
 
 - Better performance ([Benchmark](https://github.com/petkaantonov/bluebird/tree/master/benchmark))
 - Elegant API
@@ -151,7 +175,7 @@ All APIs are promisifed in Hexo 3.0. We use [bluebird] instead of [async] for fl
 
 ### High Coverage
 
-Coverage test is introduced in Hexo 3.0 which helps me to inspect which line of codes are not tested yet, and makes Hexo more reilable. Also, tests are not only run on [Travis] but also [AppVeyor] in order to increase the compatibility on Windows.
+Coverage test is introduced in Hexo 3 which helps me to inspect which line of codes are not tested yet, and makes Hexo more reilable. Also, tests are not only run on [Travis] but also [AppVeyor] in order to increase the compatibility on Windows.
 
 You can see the test reports here:
 
@@ -168,13 +192,15 @@ You can see the test reports here:
 [hexo-deployer-heroku]: https://github.com/hexojs/hexo-deployer-heroku
 [hexo-deployer-rsync]: https://github.com/hexojs/hexo-deployer-rsync
 [hexo-deployer-openshift]: https://github.com/hexojs/hexo-deployer-openshift
-[hexo-util]: https://github.com/hexojs/util
-[hexo-fs]: https://github.com/hexojs/fs
-[hexo-i18n]: https://github.com/hexojs/i18n
-[hexo-front-matter]: https://github.com/hexojs/front-matter
+[hexo-util]: https://github.com/hexojs/hexo-util
+[hexo-fs]: https://github.com/hexojs/hexo-fs
+[hexo-i18n]: https://github.com/hexojs/hexo-i18n
+[hexo-front-matter]: https://github.com/hexojs/hexo-front-matter
 [hexo-pagination]: https://github.com/hexojs/hexo-pagination
 [abbrev]: https://github.com/isaacs/abbrev-js
 [async]: https://github.com/caolan/async
 [bluebird]: https://github.com/petkaantonov/bluebird
 [Travis]: https://travis-ci.org/
 [AppVeyor]: http://www.appveyor.com/
+[Nunjucks]: http://mozilla.github.io/nunjucks/
+[Swig]: http://paularmstrong.github.io/swig/
