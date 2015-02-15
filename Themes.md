@@ -147,6 +147,7 @@ $ git clone <repository> themes/<theme-name>
 ### T
 
 - **[Tinny]** - A simple theme based on [Pacman] - [**_screenshot_**](http://ncuey.sinaapp.com/Tinny/index.png)
+- **[Tinnypp]** - A clean, simple theme based on [Tinny] - [**_Demo_**](http://levonlin.info/)
 - **[Transparent]** - A transparent theme based on [Light] - [**_Demo_**](http://binglispace.com)
 - **[Tyrant]** - A simple theme based on [Light] - [**_Demo_**](http://arch.acgtyrant.com/)
 
@@ -229,6 +230,7 @@ $ git clone <repository> themes/<theme-name>
     - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://buptlijun.com/)
   - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
   - **[Tinny]** - A simple theme based on [Pacman] - [**_screenshot_**](http://ncuey.sinaapp.com/Tinny/index.png)
+    - **[Tinnypp]** - A clean, simple theme based on [Tinny] - [**_Demo_**](http://levonlin.info/)
   - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
   - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
   - **[pacwoman]** - A theme based on [Pacman], support *sticky*, modify some css for *highlight code* and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
@@ -326,6 +328,7 @@ You can edit this page to add your theme to the list.
 [Striped]: https://github.com/battlemidget/hexo-theme-striped
 [stylixo]: https://github.com/Lesilva/hexo-theme-stylixo
 [Tinny]: https://github.com/zhanglun/hexo-theme/tree/master/Tinny
+[Tinnypp]: https://github.com/levonlin/Tinnypp
 [Transparent]: https://github.com/bingli8882/hexo-theme-transparent
 [Tyrant]: https://github.com/acgtyrant/hexo-theme-tyrant
 [Winterland]:https://github.com/winterland1989/hexo-theme-winterland
