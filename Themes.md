@@ -152,6 +152,10 @@ $ git clone <repository> themes/<theme-name>
 - **[Transparent]** - A transparent theme based on [Light] - [**_Demo_**](http://binglispace.com)
 - **[Tyrant]** - A simple theme based on [Light] - [**_Demo_**](http://arch.acgtyrant.com/)
 
+### V
+
+- **[Vno]** - The Ghost Vno theme ported to Hexo  - [**_Demo_**](http://mlongbo.com/)
+
 ### W
 
 - **[Winterland]** - A minimalistic theme based on [Light] with living background - [**_Demo_**](http://www.winterland.me/)
@@ -343,3 +347,4 @@ You can edit this page to add your theme to the list.
 [Starry]: https://github.com/vongosling
 [Lightum]: https://github.com/zippera/lightum
 [Pure]: https://github.com/saintwinkle/hexo-theme-pure
+[Vno]: https://github.com/lenbo-ma/hexo-theme-vno
