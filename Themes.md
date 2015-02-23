@@ -43,10 +43,6 @@ $ git clone <repository> themes/<theme-name>
 - **[Dark Tech]** - A flat, minimal and responsive Hacker Culture inspired theme. Based on [Metro Light] - [**_Demo_**](http://hijiangtao.github.io/dark-tech/)
 - **[dream](http://github.com/dreajay/hexo-theme-dream)** - A completefull function and pretty ui hexo theme base on pacman. - [**_Demo_**](https://dreajay.github.io/)
 
-### E
-
-- **[Ewal]** - A 2 column theme based on bootstrap and Less, optimized for reading and offline blogging - [**_Demo_**](http://www.philippkeller.com/?referrer=hexo)
-
 ### F
 
 - **[Flat]** - A simple theme based on [Light] - [**_Demo_**](http://hong.im/)
