@@ -35,6 +35,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on. - [**_Demo_**](http://gengbiao.me/coney)
 - **[Coolblue]** - [Styleshout Coolblue theme](http://www.styleshout.com/demo/?theme=coolblue) ported to Hexo - [**_Screenshot_**](https://cdn.mediacru.sh/OvDRymEEm3hc.png)
 - **[Cover]** - A chic theme with facebook-like cover photo. Based on [Writing] - [**_Demo_**](http://daisygao.com/)
+- **[crisp]** - The [Ghost crisp theme](https://github.com/kathyqian/crisp-ghost-theme) ported to Hexo - [**_Demo_**](http://guolin.github.io/)
 
 ### D
 
