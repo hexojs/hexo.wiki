@@ -28,7 +28,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### C
 
-- **[Catman]** - Catman is a responsive theme for Hexo based on [Pacman](https://github.com/A-limon/pacman). - [**_Demo_**](http://blog.leafh.pw/catman/)
+- **[Catman]**(https://github.com/leaf-hsiao/catman) - Catman is a responsive theme for Hexo based on [Pacman](https://github.com/A-limon/pacman). - [**_Demo_**](http://blog.leafh.pw/catman/)
 - **[Casper]** - The [Ghost Capsper theme](https://github.com/TryGhost/Casper) ported to Hexo - [**_Demo_**](http://kywk.github.io/hexo-theme-casper/)
 - **[Chenall]** - Based on the [Light] theme and using the bootstrap framework - [**_Demo_**](http://hexo.chenall.net/)
 - **[Chale](https://github.com/chalecao/chalecao)** - My [IT blog theme ](https://github.com/chalecao/chalecao) based on Chenall theme - [**_Demo_**](http://haomou.net/)
