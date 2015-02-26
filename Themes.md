@@ -28,7 +28,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### C
 
-- **[Catman]** - Catman is a responsive theme for Hexo based on [Pacman](https://github.com/A-limon/pacman). - [**_Demo_**](http://blog.leafh.pw/)
+- **[Catman](https://github.com/leaf-hsiao/catman)** - Catman is a responsive theme for Hexo based on [Pacman](https://github.com/A-limon/pacman). - [**_Demo_**](http://blog.leafh.pw/)
 - **[Casper]** - The [Ghost Capsper theme](https://github.com/TryGhost/Casper) ported to Hexo - [**_Demo_**](http://kywk.github.io/hexo-theme-casper/)
 - **[Chenall]** - Based on the [Light] theme and using the bootstrap framework - [**_Demo_**](http://hexo.chenall.net/)
 - **[Chale](https://github.com/chalecao/chalecao)** - My [IT blog theme ](https://github.com/chalecao/chalecao) based on Chenall theme - [**_Demo_**](http://haomou.net/)
@@ -238,7 +238,7 @@ $ git clone <repository> themes/<theme-name>
   - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
   - **[pacwoman]** - A theme based on [Pacman], support *sticky*, modify some css for *highlight code* and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
   - **[dream](http://github.com/dreajay/hexo-theme-dream)** - A completefull function and pretty ui hexo theme base on pacman. - [**_Demo_**](https://dreajay.github.io/)
-  - **[Catman]** - Catman is a responsive theme for Hexo based on [Pacman](https://github.com/A-limon/pacman). - [**_Demo_**](http://blog.leafh.pw/)
+  - **[Catman]https://github.com/leaf-hsiao/catman** - Catman is a responsive theme for Hexo based on [Pacman](https://github.com/A-limon/pacman). - [**_Demo_**](http://blog.leafh.pw/)
 - **[Pacman voidy](https://github.com/Voidly/pacman)** - A theme with dynamic tagcloud and dynamic snow  - [**Demo**](http://voidy.net)
 
 
