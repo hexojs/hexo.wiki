@@ -1,3 +1,7 @@
+## Deprecated
+
+Submit your themes [here](http://hexo.io/themes/).
+
 ## Install
 
 Execute the following command, and modify `theme` in `_config.yml` to `theme-name`
