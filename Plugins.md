@@ -1,3 +1,7 @@
+## Deprecated
+
+Submit your plugins [here](http://hexo.io/plugins/).
+
 ## Usage
 
 ### Install
