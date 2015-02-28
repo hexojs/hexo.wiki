@@ -1,0 +1,7 @@
+- [[Sites]]
+- [[What's new in 2.0?]]
+- [[Breaking Changes in Hexo 3.0]]
+- [[Migrating from 1.x to 2.x]]
+- [[Migrating from 2.5 to 2.6]]
+- [[Migrating from 2.7 to 2.8]]
+- [[Migrating from 2.x to 3.0]]
