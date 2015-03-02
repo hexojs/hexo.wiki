@@ -225,6 +225,7 @@ $ git clone <repository> themes/<theme-name>
     - **[Cover]** - A chic theme with facebook-like cover photo. Based on [Writing] - [**_Demo_**](http://daisygao.com/)
     - **[Oishi]** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://www.cnhalo.com/)
   - **[Lightum]** - Light improved. -[**_Demo_**](http://zipperary.com/)
+  - **[Lightpush]** - Minimalized Light theme with push menu. -[**_Demo_**](http://medicor.se/)
 
 ### Pacman
 
