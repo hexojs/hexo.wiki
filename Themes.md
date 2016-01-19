@@ -92,6 +92,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Mabao]** - Less is more,Designer theme -on [the mabao-theme](https://github.com/moretwo/hexo-theme) - [**_Demo_**](http://moretwo.github.io)
 - **[Mame]** - Another minimalistic theme - [**_Demo_**](http://yukir.net/nagare/)
 - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
+- **[Maupassant](https://github.com/tufu9441/maupassant-hexo)** - A simple Hexo template with great performance on different devices - [**_Demo_**](https://www.haomwei.com) 
 - **[Memoir]** - A simple theme - ~~[**_Demo_**](#)~~
 - **[Metro Light]** - A metro, flat and responsive theme based on [Light] - [**_Demo_**](http://halfer53.github.io/)
 - **[mnmlpress]** - A flat and responsive theme based on [the Octopress theme](https://github.com/tcnksm/mnmlpress) - [**_Demo_**](http://xxxxxly.in/hexo-theme-mnmlpress/)
