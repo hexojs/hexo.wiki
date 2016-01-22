@@ -42,3 +42,4 @@ Are you using Hexo? Enter your site here!
 - [The Bloom of Youth | 锦瑟华年](http://kuangqi.me) ([Source](https://github.com/kqkq/blog))
 - [切问录](http://maplewizard.github.io)
 - [屠夫9441的博客](https://www.haomwei.com)
+- [Chenfan Blog](http://jcf94.com/)
