@@ -121,7 +121,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Pacman]** - A flat and responsive theme - [**_Demo_**](http://yangjian.me/pacman/)
 - **[PacmanBlue]** - A simple blue theme, based on [Pacman] - [**_Demo_**](http://youfei.github.io/)
 - **[Pacmanhover]** - A flat and responsive theme based on [Pacman] - [**_Demo_**](http://www.turuir.cn/)
-- **[Paperbox]** - A simple paper-like theme, based on [Light] - [**_Screenshot_**](https://cdn.mediacru.sh/kSXJAo_zMr_D.png)
+- **[Paperbox]** - A responsive paper-like theme, based on [Landscape plus] - [**_Demo_**](http://sun11.me)
 - **[Perry]** - A clean and minimalistic theme with one column and no sidebar - [**_Screenshot_**](https://cdn.mediacru.sh/g47b9johf0kO.png)
 - **[Persona Color]** - A responsive theme with 4 color schemes. Based on [Persona Dark]. - [**_Demo_**](https://www.1ittlecup.com/)
 - **[Persona Dark]** - A beautiful dark theme based on [Light]. - [**_Demo_**](http://thiago.me/hexo-persona-dark/)
@@ -201,6 +201,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Snow]** - A white theme for Hexo based on Landscape. [**_Demo_**](http://ippotsuko.com/)
   - **[Starry]** - A theme based on Landscape - [**_Demo_**](http://vongosling.github.io/)
   - **[Pure]** - A responsive pure theme for Hexo based on Landscape. [**_Demo_**](http://purecss.io/layouts/blog/)
+  - **[Paperbox]** - A responsive paper-like theme, based on [Landscape plus] - [**_Demo_**](http://sun11.me)
 
 
 ### Light
@@ -214,7 +215,6 @@ $ git clone <repository> themes/<theme-name>
   - **[Metro Light]** - A metro, flat and responsive theme based on [Light] - [**_Demo_**](http://halfer53.github.io/)
     - **[Dark Tech]** - A flat, minimal and responsive Hacker Culture inspired theme. Based on [Metro Light] - [**_Demo_**](http://hijiangtao.github.io/dark-tech/)
     - **[moon-metro](https://github.com/mugbya/moon-metro)** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on [Metro Light]. [Demo](http://blog.mugbya.cn/)
-  - **[Paperbox]** - A simple paper-like theme, based on [Light] - [**_Screenshot_**](https://cdn.mediacru.sh/kSXJAo_zMr_D.png)
   - **[Persona Dark]** - A beautiful dark theme based on [Light]. - [**_Demo_**](http://thiago.me/hexo-persona-dark/)
     - **[Persona Color]** - A responsive theme with 4 color schemes. Based on [Persona Dark]. - [**_Demo_**](https://www.1ittlecup.com/)
   - **[Sidebar]** - Another theme based on [Light] with a simple sidebar - [**_Demo_**](http://www.wuinm.com/hexo-theme-sidebar/)
