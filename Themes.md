@@ -51,6 +51,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### F
 
+- **[fexo](git@github.com:forsigner/fexo.git)** - A minimalist design theme for hexo. - [**_Demo_**](http://forsigner.com//)
 - **[Flat]** - A simple theme based on [Light] - [**_Demo_**](http://hong.im/)
 - **[Freemind]** - Yet another Bootstrap based theme, aiming to take full advantage of Bootstrap - [**_Demo_**](http://hahack.tk/hexo-theme-freemind/)
 - **[Freewill]** - A theme based on [Freemind] and [Bootswatch](http://bootswatch.com/) - ~~[**_Demo_**]
