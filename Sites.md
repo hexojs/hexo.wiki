@@ -43,4 +43,4 @@ Are you using Hexo? Enter your site here!
 - [切问录](http://maplewizard.github.io)
 - [屠夫9441的博客](https://www.haomwei.com)
 - [Chenfan Blog](http://jcf94.com/)
-- [The Novice](http://tomket.me)
+- [tomket's Blog](http://tomket.me)
