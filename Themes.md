@@ -79,7 +79,7 @@ $ git clone <repository> themes/<theme-name>
 ### K
 
 - **[Kael]** - A clean designed theme with inline comments and a fancy menu - [**_Demo_**](http://che.gitcafe.com/)
-- **[Kiddochan]** - A cute, simple and responsive theme for Hexo based on Jacman. - [**_Demo_**](http://blog.hsihohuang.info)
+- **[Kiddochan]** - A cute, simple and responsive theme for Hexo based on [Jacman]. - [**_Demo_**](http://blog.hsihohuang.info)
 
 ### L
 
@@ -235,7 +235,7 @@ $ git clone <repository> themes/<theme-name>
   - **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on.  - [**_Demo_**](http://gengbiao.me/)
   - **[Iceman]** - A simple theme with some built-in China mainland service, based on [Pacman] - [**_Demo_**](http://icerdesign.com/)
   - **[Jacman]** - A fresh looking and responsive theme for Hexo with more features based on [Pacman]  - [**_Demo_**](http://wuchong.me/jacman)
-    - **[Kiddochan]** - A cute, simple and responsive theme for Hexo based on Jacman. - [**_Demo_**](http://blog.hsihohuang.info)
+    - **[Kiddochan]** - A cute, simple and responsive theme for Hexo based on [Jacman]. - [**_Demo_**](http://blog.hsihohuang.info)
   - **[PacmanBlue]** - A simple blue theme, based on [Pacman] - [**_Demo_**](http://youfei.github.io/)
   - **[Pacmanhover]** - A flat and responsive theme based on [Pacman] - [**_Demo_**](http://www.turuir.cn/)
     - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://buptlijun.com/)
