@@ -47,3 +47,4 @@ Are you using Hexo? Enter your site here!
 - [HsiHo Huang](http://blog.hsihohuang.info)
 - [The St0vetop Blog](https://st0ven.github.io)
 - [YouMeek](http://code.youmeek.com)
+- [宗仁的博客](http://zongren.me)
