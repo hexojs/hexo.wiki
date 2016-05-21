@@ -154,6 +154,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Tinny]** - A simple theme based on [Pacman] - [**_screenshot_**](http://ncuey.sinaapp.com/Tinny/index.png)
 - **[Tinnypp]** - A clean, simple theme based on [Tinny] - [**_Demo_**](http://levonlin.info/)
 - **[Transparent]** - A transparent theme based on [Light] - [**_Demo_**](http://binglispace.com)
+- **[Typescript]** - A minimal theme for Hexo. - [**_Demo_**](https://github.com/artchen/hexo-theme-typescript)
 - **[Tyrant]** - A simple theme based on [Light] - [**_Demo_**](http://arch.acgtyrant.com/)
 
 ### V
