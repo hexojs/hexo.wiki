@@ -1,5 +1,6 @@
 Are you using Hexo? Enter your site here!
 
+- [Pixxel Games Studios](http://pixxelgames.github.io/)
 - [Hexo](http://hexo.io/) ([Source](https://github.com/hexojs/site))
 - [Zespia](http://zespia.tw/) ([Source](https://github.com/tommy351/blog))
 - [Litten](http://litten.github.io)
