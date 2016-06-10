@@ -50,3 +50,4 @@ Are you using Hexo? Enter your site here!
 - [YouMeek](http://code.youmeek.com)
 - [宗仁的博客](http://zongren.me)
 - [Starsky's Blog](http://sun11.me)
+- [LingWei64'Blog](http://lingwei64.com/)
