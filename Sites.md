@@ -51,4 +51,4 @@ Are you using Hexo? Enter your site here!
 - [宗仁的博客](http://zongren.me)
 - [Starsky's Blog](http://sun11.me)
 - [LingWei64' Blog | 小城青年](http://lingwei64.com/)
-- [Peipei Guo's Personal Website](http://peipeiguo.com/)([Source](https://github.com/peipeiguo/peipeiguo.github.io/))
+- [Peipei Guo's Personal Website](http://peipeiguo.com/) ([Source](https://github.com/peipeiguo/peipeiguo.github.io/))
