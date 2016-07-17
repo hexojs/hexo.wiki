@@ -52,4 +52,4 @@ Are you using Hexo? Enter your site here!
 - [Starsky's Blog](http://sun11.me)
 - [LingWei64' Blog | 小城青年](http://lingwei64.com/)
 - [Peipei Guo's Personal Website](http://peipeiguo.com/) ([Source](https://github.com/peipeiguo/peipeiguo.github.io/))
-- [Pazams Blog](http://www.pazams.com/)
+- [Pazams Blog](http://www.pazams.com/) (on [Github](https://github.com/pazams/pazams.github.io))
