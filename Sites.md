@@ -1,6 +1,8 @@
 Are you using Hexo? Enter your site here!
 
+- [Vue.js](http://vuejs.org) ([Source](https://github.com/vuejs/vuejs.org))
 - [Meteor](https://docs.meteor.com/) ([Source](https://github.com/meteor/docs))
+
 - [Pixxel Games Studios](http://pixxelgames.github.io/)
 - [Hexo](http://hexo.io/) ([Source](https://github.com/hexojs/site))
 - [Zespia](http://zespia.tw/) ([Source](https://github.com/tommy351/blog))
