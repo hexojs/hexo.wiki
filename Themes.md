@@ -116,7 +116,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[okcjs]** - Site with an animated banner based in the [Landscape] layout, but modified. [Demo](http://okcjs.com/)
 - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://buptlijun.com/)
-- **[Oishi](https://github.com/henryhuang/oishi)** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://blog.huangyijie.com/)
+- **[Oishi](https://github.com/henryhuang/oishi)** - A white theme based on [Landscape plus] and [Writing]. - [**_Demo_**](http://henryhuang.github.io/oishi/)
 
 ### P
 
