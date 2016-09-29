@@ -57,3 +57,4 @@ Are you using Hexo? Enter your site here!
 - [Peipei Guo's Personal Website](http://peipeiguo.com/) ([Source](https://github.com/peipeiguo/peipeiguo.github.io/))
 - [Pazams Blog](http://www.pazams.com/) (on [Github](https://github.com/pazams/pazams.github.io))
 - [蔡锶铎博客](https://caisiduo.xyz)
+- [Abner Chou's Blog](http://abnerchou.me)
