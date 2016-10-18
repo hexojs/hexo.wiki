@@ -58,3 +58,4 @@ Are you using Hexo? Enter your site here!
 - [Pazams Blog](http://www.pazams.com/) (on [Github](https://github.com/pazams/pazams.github.io))
 - [蔡锶铎博客](https://caisiduo.xyz)
 - [Abner Chou's Blog](http://abnerchou.me)
+- [itminus](http://www.itminus.com)
