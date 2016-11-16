@@ -51,7 +51,6 @@ Are you using Hexo? Enter your site here!
 - [HsiHo Huang](http://blog.hsihohuang.info)
 - [The St0vetop Blog](https://st0ven.github.io)
 - [YouMeek](http://code.youmeek.com)
-- [Canux Blog](http://canuxcheng.com)
 - [宗仁的博客](https://zongren.me)
 - [Starsky's Blog](http://sun11.me)
 - [LingWei64' Blog | 小城青年](http://lingwei64.com/)
@@ -60,3 +59,4 @@ Are you using Hexo? Enter your site here!
 - [蔡锶铎博客](https://caisiduo.xyz)
 - [Abner Chou's Blog](http://abnerchou.me)
 - [itminus](http://www.itminus.com)
+- [Canux Blog](http://canuxcheng.com)
