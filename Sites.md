@@ -59,4 +59,4 @@ Are you using Hexo? Enter your site here!
 - [蔡锶铎博客](https://caisiduo.xyz)
 - [Abner Chou's Blog](http://abnerchou.me)
 - [itminus](http://www.itminus.com)
-- [Canux Blog](http://canuxcheng.com)
+- [Canux Blog](http://canuxcheng.com)([Source](https://github.com/crazy-canux/Blog))
