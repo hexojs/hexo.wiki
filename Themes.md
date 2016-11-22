@@ -18,6 +18,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Aiki]** - Simple theme based on [Semantic UI](http://semantic-ui.com/). - [**_Demo_**](http://foreachsam.github.io/blog-framework-semantic-ui/)
 - **[Alberta]** - A simple, textured and responsive theme with your own photo - [**_Demo_**](http://jaychung.tw/)
 - **[Alex]** - A very simple, elegant and responsive for Hexo. - [**_Demo_**](http://ppoffice.github.io/hexo-theme-alex/)
+- **[Aloha]** - A pure, simple, and responsive theme, it use [Semantic-UI](http://semantic-ui.com/), and integrated [Algolia](https://www.algolia.com/) search engine. - [**_Demo_**](http://huangyijie.com/)
 - **[AnimaStars]** - Add amazing star rotation animation to the official Landscape theme along with some changes on font and colors. - [**_Demo_**](http://demo.xingwu.me/animastars/)
 - **[Apollo]** - A clean, minimal and responsive theme, based on [the Tumblr theme](http://sanographix.github.io/tumblr/apollo/) - [**_Demo_**](http://joyceim.github.io/hexo-theme-apollo/)
 - **[Athena]** - A clean, minimal and responsive theme - [**_Demo_**](http://steven5538.tw/)
@@ -274,6 +275,7 @@ You can edit this page to add your theme to the list.
 [Athena]: https://github.com/steven5538/hexo-theme-athena
 [Alberta]: https://github.com/ken8203/hexo-theme-alberta
 [Alex]: https://github.com/ppoffice/hexo-theme-alex
+[Aloha]: https://github.com/henryhuang/hexo-theme-aloha
 [AnimaStars]: http://github.com/xing5/hexo-theme-animastars
 [Barebone]: https://github.com/widatama/hexo-jade-barebone
 [Biture]: https://github.com/kywk/hexo-theme-biture
