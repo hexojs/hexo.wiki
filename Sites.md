@@ -60,3 +60,4 @@ Are you using Hexo? Enter your site here!
 - [Abner Chou's Blog](http://abnerchou.me)
 - [itminus](http://www.itminus.com)
 - [Canux Blog](http://canuxcheng.com)([Source](https://github.com/crazy-canux/Blog))
+- [DKD's blog](http://blog.dickdum.com)
