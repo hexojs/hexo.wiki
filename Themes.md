@@ -103,7 +103,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Modernist]** - A theme with [duoshuo](http://duoshuo.com/) comments. Based on the [GitHub Pages Modernist theme](https://github.com/orderedlist/modernist) - [**_Demo_**](http://heroicyang.com/)
 - **[Monogatari]** - Simple sidebar theme. - [**_Demo_**](http://foreachsam.github.io/blog-lang-php/)
 - **[moon-metro]** - Moon-Metro is a flat, minimal and responsive theme for Hexo, it is developed based on [Metro Light]. [Demo](http://blog.mugbya.cn/)
-- **[Mala]** - I'm Magic Lamp, Dark theme, one key switch to White theme. [Demo](http://blog.idhyt.com/)
+- **[Mala](https://github.com/idhyt/hexo-theme-next/tree/magiclamp)** - I'm Magic Lamp, Dark theme, one key switch to White theme. [Demo](http://blog.idhyt.com/)
 
 ### N
 - **[Nadya]** - Simple theme based on [NadyMain](https://github.com/nadymain/hexo-theme-nadymain). - [**_Demo_**](http://samwhelp.github.io/blog/)
