@@ -155,7 +155,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[TKL]** - A responsive design theme for Hexo. 一个设计优雅的响应式主题 - [**_Demo_**](http://go.kieran.top/)
 - **[Tinny]** - A simple theme based on [Pacman] - [**_screenshot_**](http://ncuey.sinaapp.com/Tinny/index.png)
-- **[Tinnypp]** - A clean, simple theme based on [Tinny] - [**_Demo_**](http://levonlin.info/)
+- **[Tinnypp]** - A clean, simple theme based on [Tinny] - [**_Demo_**](http://levonlin.github.io/Tinnypp/)
 - **[Transparent]** - A transparent theme based on [Light] - [**_Demo_**](http://binglispace.com)
 - **[Typescript]** - A minimal theme for Hexo. - [**_Demo_**](http://otakism.org)
 - **[Tyrant]** - A simple theme based on [Light] - [**_Demo_**](http://arch.acgtyrant.com/)
@@ -245,7 +245,7 @@ $ git clone <repository> themes/<theme-name>
     - **[Orange]** - A cool theme based on [Pacmanhover]. Modified the color style and added some special features - [**_Demo_**](http://buptlijun.com/)
   - **[Ragingcat]** - A clean, simple and colorful theme based on [Pacman] - [**_Demo_**](http://ragingcat.info/)
   - **[Tinny]** - A simple theme based on [Pacman] - [**_screenshot_**](http://ncuey.sinaapp.com/Tinny/index.png)
-    - **[Tinnypp]** - A clean, simple theme based on [Tinny] - [**_Demo_**](http://levonlin.info/)
+    - **[Tinnypp]** - A clean, simple theme based on [Tinny] - [**_Demo_**](http://levonlin.github.io/Tinnypp/)
   - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
   - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
   - **[pacwoman]** - A theme based on [Pacman], support *sticky*, modify some css for *highlight code* and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
