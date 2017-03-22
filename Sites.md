@@ -61,3 +61,4 @@ Are you using Hexo? Enter your site here!
 - [itminus](http://www.itminus.com)
 - [Canux Blog](http://canuxcheng.com)([Source](https://github.com/crazy-canux/Blog))
 - [DKD's Blog](http://blog.dickdum.com)
+- [Mediatool](https://mediatool.com)
