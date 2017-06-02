@@ -64,3 +64,4 @@ Are you using Hexo? Enter your site here!
 - [Mediatool](https://mediatool.com)
 - [山不转水转](http://geeksblog.cc/)
 - [M-x Chris-An-Emacser](https://chriszheng.science/)
+- [Antonio Guillen's Blog (Spanish IT blog)](https://blog.guillen.io)
