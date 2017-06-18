@@ -66,4 +66,4 @@ Are you using Hexo? Enter your site here!
 - [M-x Chris-An-Emacser](https://chriszheng.science/)
 - [Antonio Guillen's Blog (Spanish IT blog)](https://blog.guillen.io)
 - [Dev Blog about XiVO Solutions](http://xivo-solutions-blog.gitlab.io/)
-- [mythsman](https://blog.mythsman.com/)(on (Github)[https://github.com/mythsman/mythsman.github.io])
+- [mythsman](https://blog.mythsman.com/)(on [Github](https://github.com/mythsman/mythsman.github.io))
