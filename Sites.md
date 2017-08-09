@@ -69,3 +69,4 @@ Are you using Hexo? Enter your site here!
 - [mythsman](https://blog.mythsman.com/)(on [Github](https://github.com/mythsman/mythsman.github.io))
 - [AlexPnt's Personal Website](https://alexpnt.github.io)
 - [Thüringer Gipfel - Wanderungen und Radtouren in Thüringen](https://www.thueringer-gipfel.de)
+- [Chathu's Visionaries](http://chathu.me/)
