@@ -70,3 +70,4 @@ Are you using Hexo? Enter your site here!
 - [AlexPnt's Personal Website](https://alexpnt.github.io)
 - [Thüringer Gipfel - Wanderungen und Radtouren in Thüringen](https://www.thueringer-gipfel.de)
 - [Chathu's Visionaries](http://chathu.me/)
+- [tildeslash Dev Blog](http://tildeslash.io) ([source](https://github.com/JoshuaRLi/tildeslash)) 
