@@ -71,4 +71,5 @@ Are you using Hexo? Enter your site here!
 - [Thüringer Gipfel - Wanderungen und Radtouren in Thüringen](https://www.thueringer-gipfel.de)
 - [Chathu's Visionaries](http://chathu.me/)
 - [tildeslash Dev Blog](https://tildeslash.io) ([source](https://github.com/JoshuaRLi/tildeslash)) 
-- [neoFelhz's Blog](https://blog.nfz.moe) ([Source](https://github.com/neoFelhz/MyBlog)) 
+- [neoFelhz's Blog](https://blog.nfz.moe) ([Source](https://github.com/neoFelhz/MyBlog))
+- [TerribleDev](https://blog.terribledev.io/) ([Source](https://github.com/TerribleDev/blog.terribledev.io))
