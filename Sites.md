@@ -74,3 +74,4 @@ Are you using Hexo? Enter your site here!
 - [neoFelhz's Blog](https://blog.nfz.moe) ([Source](https://github.com/neoFelhz/MyBlog))
 - [TerribleDev](https://blog.terribledev.io/) ([Source](https://github.com/TerribleDev/blog.terribledev.io))
 - [SSARCandy's Blog](https://ssarcandy.tw/) ([Source](https://github.com/SSARCandy/ssarcandy.github.io))
+- [Darek Kay's Blog](https://darekkay.com)
