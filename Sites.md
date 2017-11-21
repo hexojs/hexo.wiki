@@ -75,3 +75,4 @@ Are you using Hexo? Enter your site here!
 - [TerribleDev](https://blog.terribledev.io/) ([Source](https://github.com/TerribleDev/blog.terribledev.io))
 - [SSARCandy's Blog](https://ssarcandy.tw/) ([Source](https://github.com/SSARCandy/ssarcandy.github.io))
 - [Darek Kay's Blog](https://darekkay.com)
+- [Thomas Piart's Blog](https://tpî.eu) ([Source])(https://github.com/tomap/tpi2.eu)
