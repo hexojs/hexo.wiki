@@ -86,6 +86,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
 - **[Landscape plus]** - Modification of Landscape theme for Chinese users - [**_Demo_**](http://jasonxiang.com/landscape-plus/)
+- **[Landscape-x]** - A fresh looking and responsive theme for Hexo, Modification of Landscape plus theme  - [**_Demo_**](http://blog.rapcoder.com/)
 - **[Landscape-jr0cket]** - Modification of Landscape theme, using Ubuntu Fonts, minimal spacing and 3 different image styles via swig [**_Demo_**](http://jr0cket.co.uk/)
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
 - **[Lingyu]** - A clean, simple and responsive theme for Hexo - [**_Demo_**](http://lingyu.wang/)
