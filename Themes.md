@@ -307,6 +307,7 @@ You can edit this page to add your theme to the list.
 [Kiddochan]: https://github.com/hsihohuang/kiddochan
 [Landscape plus]: https://github.com/xiangming/landscape-plus
 [Landscape]: https://github.com/hexojs/hexo-theme-landscape
+[Landscape-x]: https://github.com/HipHopCoderS/Landscape-x
 [Landscape-jr0cket]: https://github.com/jr0cket/hexo-theme-landscape-jr0cket
 [Leto]: https://github.com/pinggod/leto
 [Light]: https://github.com/hexojs/hexo-theme-light
