@@ -45,6 +45,8 @@ Generator is used to generate static files.
 - [hexo-generator-atom-markdown-writer-meta] - Generate Json files used by Atom [Markdown-Writer](https://github.com/zhuochun/md-writer)
 - [hexo-generator-autoprefixer] - Autoprefix CSS files after hexo generate
 - [hexo-generator-api](https://github.com/tjwudi/hexo-generator-api) - Generate JSON API for your awesome hexo blog, which can be used in Mobile Apps etc.
+- [hexo-asset-pipeline](https://github.com/hexojs/hexo-asset-pipeline) - A hexo plugin to minify/optimize HTML, CSS, JS and images.
+- [](https://github.com/mamboer/hexo-filter-cleanup) All in one Minifier & Optimization plugin for Hexo (HTML, JS, CSS, Favicon, Images and asset concatenation)
 
 ## Renderer
 
