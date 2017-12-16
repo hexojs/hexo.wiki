@@ -77,3 +77,4 @@ Are you using Hexo? Enter your site here!
 - [Darek Kay's Blog](https://darekkay.com)
 - [Thomas Piart's Blog](https://tpî.eu) ([Source](https://github.com/tomap/tpi2.eu))
 - [RapCoder](http://blog.rapcoder.com/)
+- [Oleksandr Tryshchenko Personal Website](http://tryshchenko.com/)
