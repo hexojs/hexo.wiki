@@ -1,4 +1,5 @@
 Are you using Hexo? Enter your site here!
+- [WangYue's Blog](https://wyue.name/)
 - [Newb's Pen](https://mkkhedawat.com/) ([Source](https://github.com/mkkhedawat/clexy))
 - [Vue.js](http://vuejs.org) ([Source](https://github.com/vuejs/vuejs.org))
 - [Meteor](https://docs.meteor.com/) ([Source](https://github.com/meteor/docs))
