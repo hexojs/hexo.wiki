@@ -81,3 +81,4 @@ Are you using Hexo? Enter your site here!
 - [Oleksandr Tryshchenko Personal Website](http://tryshchenko.com/)
 - [zhuzhuyule](https://zhuzhuyule.com)
 - [ciey](http://ciey.top)
+- [Textcompare](https://www.textcompare.org)
