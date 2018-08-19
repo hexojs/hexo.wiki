@@ -174,7 +174,7 @@ $ git clone <repository> themes/<theme-name>
 ### Y
 
 - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
-- **[Yearn]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](https://hufangyun.com/)
+- **[Yearn]** - Simple style responsive 简洁优雅的响应式主题 - [**_Demo_**](https://hufangyun.com/)
 - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
 - **[Yilia]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](http://litten.github.io/)
 
@@ -357,6 +357,7 @@ You can edit this page to add your theme to the list.
 [Winterland]:https://github.com/winterland1989/hexo-theme-winterland
 [Wixo]: https://github.com/wzpan/hexo-theme-wixo
 [Writing]: https://github.com/yunlzheng/hexo-themes-writing
+[Yearn]: https://github.com/Youthink/hexo-themes-yearn
 [YesLandscape]: https://github.com/yekz/YesLandscape
 [Yilia]: https://github.com/litten/hexo-theme-yilia
 [YAHT]: https://github.com/zhyu/yaht
