@@ -174,6 +174,7 @@ $ git clone <repository> themes/<theme-name>
 ### Y
 
 - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
+- **[Yearn]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](https://hufangyun.com/)
 - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
 - **[Yilia]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](http://litten.github.io/)
 
