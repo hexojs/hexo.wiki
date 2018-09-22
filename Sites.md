@@ -83,3 +83,5 @@ Are you using Hexo? Enter your site here!
 - [zhuzhuyule](https://zhuzhuyule.com)
 - [ciey](http://ciey.top)
 - [Textcompare](https://www.textcompare.org)
+- [Sukka's Blog](https://blog.skk.moe)
+- [Suka Theme Docs](https://theme-suka.github.io/docs/) ([Source](https://github.com/theme-suka/docs))
