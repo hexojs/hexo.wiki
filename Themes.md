@@ -61,6 +61,7 @@ $ git clone <repository> themes/<theme-name>
 ### G
 
 - **[Greyshade]** - The [Octopress Greyshade theme](http://shashankmehta.in/archive/2012/greyshade.html) ported to Hexo - ~~[**_Demo_**](#)~~
+- **[Gradient](https://github.com/RandomAdversary/Gradient)** - Gradient is clean and modern hexo theme. [Demo](https://randomadversary.com/Gradient/)
 
 ### H
 
