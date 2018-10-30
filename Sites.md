@@ -84,4 +84,4 @@ Are you using Hexo? Enter your site here!
 - [ciey](http://ciey.top)
 - [Textcompare](https://www.textcompare.org)
 - [Sukka's Blog](https://blog.skk.moe)
-- [Suka Theme Docs](https://theme-suka.github.io/docs/) ([Source](https://github.com/theme-suka/docs))
+- [Suka Theme Docs](https://theme-suka.skk.moe/docs/) ([Source](https://github.com/theme-suka/docs))
