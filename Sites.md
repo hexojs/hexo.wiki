@@ -85,3 +85,4 @@ Are you using Hexo? Enter your site here!
 - [Textcompare](https://www.textcompare.org)
 - [Sukka's Blog](https://blog.skk.moe)
 - [Suka Theme Docs](https://theme-suka.skk.moe/docs/) ([Source](https://github.com/theme-suka/docs))
+- [Krsgrd.dk](https://krsgrd.dk)
