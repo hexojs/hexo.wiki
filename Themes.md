@@ -151,6 +151,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Strict]** - A clean, minimal and responsive theme - [**_Demo_**](http://17.github.io/hexo-theme-strict/)
 - **[Striped]** - html5/css3/responsive theme - [**_Screenshot_**](https://cdn.mediacru.sh/F-HjRlGIXXvl.png)
 - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
+- **[SuperSimple+]** - A Simplest Hexo Theme [**_Demo_**](https://www.op-src.com/)
 
 
 ### T
@@ -251,6 +252,8 @@ $ git clone <repository> themes/<theme-name>
     - **[Tinnypp]** - A clean, simple theme based on [Tinny] - [**_Demo_**](http://levonlin.github.io/Tinnypp/)
   - **[YAHT]** - Yet Another Hexo Theme based on [Pacman] - [**_Demo_**](http://zhyu.me/)
   - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
+  - **[SuperSimple+]** - A Simplest Hexo Theme [**_Demo_**](https://www.op-src.com/)
+
   - **[pacwoman]** - A theme based on [Pacman], support *sticky*, modify some css for *highlight code* and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
   - **[dream](http://github.com/dreajay/hexo-theme-dream)** - A completefull function and pretty ui hexo theme base on pacman. - [**_Demo_**](https://dreajay.github.io/)
   - **[Catman]https://github.com/leaf-hsiao/catman** - Catman is a responsive theme for Hexo based on [Pacman](https://github.com/A-limon/pacman). - [**_Demo_**](http://blog.leafh.pw/catman/)
@@ -349,6 +352,7 @@ You can edit this page to add your theme to the list.
 [Strict]: https://github.com/unmric/hexo-theme-strict
 [Striped]: https://github.com/battlemidget/hexo-theme-striped
 [stylixo]: https://github.com/Lesilva/hexo-theme-stylixo
+[SuperSimple+]: https://github.com/luasenvy/hexo-theme-super-simple-plus.git
 [TKL]: https://github.com/SuperKieran/TKL
 [Tinny]: https://github.com/zhanglun/hexo-theme/tree/master/Tinny
 [Tinnypp]: https://github.com/levonlin/Tinnypp
