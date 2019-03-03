@@ -1,4 +1,5 @@
 Are you using Hexo? Enter your site here!
+- [XinLake's Blog](https://xinlake.github.io)
 - [Rammus Blog](https://rammusxu.github.io/)
 - [WangYue's Blog](https://wyue.name/)
 - [Newb's Pen](https://mkkhedawat.com/) ([Source](https://github.com/mkkhedawat/clexy))
