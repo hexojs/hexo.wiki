@@ -179,6 +179,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Yearn]** - Simple style responsive 简洁优雅的响应式主题 - [**_Demo_**](https://hufangyun.com/)
 - **[YesLandscape]** - A simple and cool theme based on [Landscape]. Modified some colors and display features - [**_Demo_**](http://www.yekezhong.com/)
 - **[Yilia]** - Responsive and simple style 优雅简洁响应式主题 - [**_Demo_**](http://litten.github.io/)
+- **[Yilia-plus]** - A simple and elegant theme for hexo 优雅简洁响应式主题 - [**_Demo_**](https://joeybling.github.io/)
 
 ## Official Themes
 
@@ -365,6 +366,7 @@ You can edit this page to add your theme to the list.
 [Yearn]: https://github.com/Youthink/hexo-themes-yearn
 [YesLandscape]: https://github.com/yekz/YesLandscape
 [Yilia]: https://github.com/litten/hexo-theme-yilia
+[Yilia-plus]: https://github.com/JoeyBling/hexo-theme-yilia-plus
 [YAHT]: https://github.com/zhyu/yaht
 [Oishi]: https://github.com/henryhuang/oishi
 [Starry]: https://github.com/vongosling
