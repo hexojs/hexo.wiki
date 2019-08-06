@@ -14,7 +14,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### A
 
-- **[Air]** - An ultra simple hexo theme you will fall in love with. - [**_Demo_**](http://topdna.org/)
+
 - **[Aiki]** - Simple theme based on [Semantic UI](http://semantic-ui.com/). - [**_Demo_**](http://foreachsam.github.io/blog-framework-semantic-ui/)
 - **[Alberta]** - A simple, textured and responsive theme with your own photo - [**_Demo_**](http://jaychung.tw/)
 - **[Alex]** - A very simple, elegant and responsive for Hexo. - [**_Demo_**](http://ppoffice.github.io/hexo-theme-alex/)
