@@ -1,5 +1,5 @@
 Are you using Hexo? Enter your site here!
-- [XinLake's Blog (2017.07-2019.09)](https://xinlake.github.io/)
+- [XinLake's Blog | 原创，精准，有依据](https://xinlake.github.io/) (2017.07-2019.09, [Source](https://github.com/xinlake/hexo-theme-landscape-modified))
 - [Rammus Blog](https://rammusxu.github.io/)
 - [WangYue's Blog](https://wyue.name/)
 - [Newb's Pen](https://mkkhedawat.com/) ([Source](https://github.com/mkkhedawat/clexy))
