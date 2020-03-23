@@ -90,4 +90,5 @@ Are you using Hexo? Enter your site here!
 - [Krsgrd.dk](https://krsgrd.dk)
 - [jianjustin](https://jianjustin.github.io)
 - [YoshinoriN's Memento](https://yoshinorin.net/)
+- [Yuri Samoilov's Blog](https://yuri.samoilov.online/)
 - https://tpî.eu
