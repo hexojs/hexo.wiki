@@ -23,6 +23,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Apollo]** - A clean, minimal and responsive theme, based on [the Tumblr theme](http://sanographix.github.io/tumblr/apollo/) - [**_Demo_**](http://joyceim.github.io/hexo-theme-apollo/)
 - **[Athena]** - A clean, minimal and responsive theme - [**_Demo_**](http://steven5538.tw/)
 - **[AWE]** - An Awesome UI Kit based theme - [**_Demo_**](http://kywk.github.io/hexo-theme-awe/)
+- **[Ayer]** - A Clean and Beautiful Theme for Hexo. - [**_Demo_**](https://shen-yu.gitee.io/)
 
 ### B
 
