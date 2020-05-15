@@ -5,7 +5,6 @@ Are you using Hexo? Enter your site here!
 - [Newb's Pen](https://mkkhedawat.com/) ([Source](https://github.com/mkkhedawat/clexy))
 - [Vue.js](http://vuejs.org) ([Source](https://github.com/vuejs/vuejs.org))
 - [Meteor](https://docs.meteor.com/) ([Source](https://github.com/meteor/docs))
-
 - [Aerostatica.RU - Aerostat Podcast Site](https://aerostatica.ru)
 - [Pixxel Games Studios](http://pixxelgames.github.io/)
 - [Hexo](http://hexo.io/) ([Source](https://github.com/hexojs/site))
@@ -92,3 +91,4 @@ Are you using Hexo? Enter your site here!
 - [YoshinoriN's Memento](https://yoshinorin.net/)
 - [Yuri Samoilov's Blog](https://yuri.samoilov.online/)
 - https://tpî.eu
+- [pixelog](https://pixelog.net/)
