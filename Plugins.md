@@ -157,7 +157,6 @@ You can edit this page to add your plugin to the list.
 [hexo-relative-path]: https://github.com/kywk/hexo-relative-path
 [hexo-tag-eval]: https://github.com/kywk/hexo-tag-eval
 [hexo-tag-bootstrap]: https://github.com/wzpan/hexo-tag-bootstrap
-[hexo-generator-minify]: https://github.com/flerro/hexo-generator-minify
 [hexo-livereload]: https://github.com/hexojs/hexo-livereload
 [hexo-renderer-sass]: https://github.com/knksmith57/hexo-renderer-sass
 [hexo-renderer-ruby-sass]: https://github.com/abstracthat/hexo-renderer-ruby-sass
@@ -168,7 +167,8 @@ You can edit this page to add your plugin to the list.
 [hexo-renderer-stylus]: https://github.com/hexojs/hexo-renderer-stylus
 [hexo-renderer-marked]: https://github.com/hexojs/hexo-renderer-marked
 [hexo-tag-flickr]: https://github.com/visioncan/hexo-tag-flickr
-[hexo-console-optimize]: https://github.com/FlashSoft/hexo-console-optimize
+[hexo-html-minifier]: https://github.com/hexojs/hexo-html-minifier
+[hexo-clean-css]: https://github.com/hexojs/hexo-clean-css
 [hexo-tag-owl]: https://github.com/m80126colin/hexo-tag-owl
 [hexo-migrator-issue]: https://github.com/songchenwen/hexo-migrator-issue
 [hexo-heroku-auto-publisher]: https://github.com/songchenwen/hexo-heroku-auto-publisher
