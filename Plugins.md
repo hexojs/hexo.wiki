@@ -38,10 +38,9 @@ Generator is used to generate static files.
 - [hexo-generator-feed] - RSS Feed
 - [hexo-generator-sitemap] - Sitemap
 - [hexo-generator-baidu-sitemap] - Sitemap for baidu, the [hexo-generator-sitemap] is not match for baidu.
-- [hexo-generator-minify] - generate site with minified CSS and JS
+- [hexo-html-minifier], [hexo-clean-css] - HTML and CSS minification
 - [hexo-generator-alias] - Generate alias pages for redirecting to posts, pages or URL.
 - [hexo-yuidoc] - Generate YUIDoc
-- [hexo-console-optimize] - To optimize CSS/JS/HTML/Image
 - [hexo-generator-atom-markdown-writer-meta] - Generate Json files used by Atom [Markdown-Writer](https://github.com/zhuochun/md-writer)
 - [hexo-generator-autoprefixer] - Autoprefix CSS files after hexo generate
 - [hexo-generator-api](https://github.com/tjwudi/hexo-generator-api) - Generate JSON API for your awesome hexo blog, which can be used in Mobile Apps etc.
