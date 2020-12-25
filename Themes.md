@@ -114,7 +114,7 @@ $ git clone <repository> themes/<theme-name>
 - **[NadyMainJade](https://github.com/nadymain/hexo-theme-nadymainjade)** - Simple with Jade. [Demo](http://nadymain.github.io/hexo-theme-nadymainjade/)
 - **[Noderce]** - Just another Hexo theme - [**_Demo_**](http://willerce.com/)
 - **[Nut]** - A theme based on [Landscape] and Bootstrap 
-- **[NexT](https://github.com/iissnan/hexo-theme-next)** - High quality elegant theme. - [Demo](http://notes.iissnan.com)
+- **[NexT](https://github.com/next-theme/hexo-theme-next)** - High quality elegant theme. - [Demo](https://theme-next.js.org)
 
 
 ### O
