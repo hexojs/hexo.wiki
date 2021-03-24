@@ -93,3 +93,4 @@ Are you using Hexo? Enter your site here!
 - https://tpî.eu
 - [pixelog](https://pixelog.net/)
 - [0ut3r Space](https://0ut3r.space/)
+- [Dulce Bellum Inexpertis](https://dulcebelluminexpertis.com/) ([Stack](https://dulcebelluminexpertis.com/productivity/static-site-generators.html))
