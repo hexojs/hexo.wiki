@@ -88,7 +88,7 @@ Are you using Hexo? Enter your site here!
 - [Suka Theme Docs](https://theme-suka.skk.moe/docs/) ([Source](https://github.com/theme-suka/docs))
 - [Krsgrd.dk](https://krsgrd.dk)
 - [jianjustin](https://jianjustin.github.io)
-- [Memento](https://yoshinorin.net/)
+- [Memento](https://yoshinorin.net/) (Markdown files and assets management only)
 - [Yuri Samoilov's Blog](https://yuri.samoilov.online/)
 - https://tpî.eu
 - [pixelog](https://pixelog.net/)
