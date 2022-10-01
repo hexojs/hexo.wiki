@@ -95,4 +95,3 @@ Are you using Hexo? Enter your site here!
 - [0ut3r Space](https://0ut3r.space/)
 - [Dulce Bellum Inexpertis](https://dulcebelluminexpertis.com/) ([Stack](https://dulcebelluminexpertis.com/productivity/static-site-generators.html))
 - [kiko.io - Memorable Tech Stuff](https://kiko.io)
-- [PixEL | Blog](https://blog.pixelwine.top/)
