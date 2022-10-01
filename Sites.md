@@ -3,7 +3,7 @@ Are you using Hexo? Enter your site here!
 - [Rammus Blog | A DevOps Engineer](https://rammusxu.github.io/) (2015-now)
 - [WangYue's Blog](https://wyue.name/)
 - [Newb's Pen](https://mkkhedawat.com/) ([Source](https://github.com/mkkhedawat/clexy))
-- [Vue.js](http://vuejs.org) ([Source](https://github.com/vuejs/vuejs.org))
+- [Vue.js 2.x](http://v2.vuejs.org) ([Source](https://github.com/vuejs/v2.vuejs.org))
 - [Meteor](https://docs.meteor.com/) ([Source](https://github.com/meteor/docs))
 - [Aerostatica.RU - Aerostat Podcast Site](https://aerostatica.ru)
 - [Pixxel Games Studios](http://pixxelgames.github.io/)
