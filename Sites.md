@@ -1,6 +1,7 @@
 Are you using Hexo? Enter your site here!
 - [XinLake's Blog | 原创，精准，有依据](https://xinlake.github.io/) (2017.07-2019.09, [Source](https://github.com/xinlake/hexo-theme-landscape-modified))
 - [Rammus Blog | A DevOps Engineer](https://rammusxu.github.io/) (2015-now)
+- [隋钟元's Blog](http://24suixinsuoyu.com/)
 - [WangYue's Blog](https://wyue.name/)
 - [Newb's Pen](https://mkkhedawat.com/) ([Source](https://github.com/mkkhedawat/clexy))
 - [Vue.js 2.x](http://v2.vuejs.org) ([Source](https://github.com/vuejs/v2.vuejs.org))
