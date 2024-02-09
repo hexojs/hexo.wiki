@@ -89,7 +89,7 @@ Are you using Hexo? Enter your site here!
 - [Suka Theme Docs](https://theme-suka.skk.moe/docs/) ([Source](https://github.com/theme-suka/docs))
 - [Krsgrd.dk](https://krsgrd.dk)
 - [jianjustin](https://jianjustin.github.io)
-- [yoshinorin.net](https://yoshinorin.net/) (Just management for markdown files and assets only. Backend and frontend are built with full-scratch)
+- [yoshinorin.net](https://yoshinorin.net/) ([Only use for managing Markdown and assets](https://github.com/yoshinorin/qualtet-cli/blob/89dc1be9223cfc0c85956919bac57f56a70c69e3/cmd/publish.js#L40))
 - [Yuri Samoilov's Blog](https://yuri.samoilov.online/)
 - https://tpî.eu
 - [pixelog](https://pixelog.net/)
