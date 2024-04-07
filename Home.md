@@ -5,13 +5,13 @@ Don't forget to read the [documentation][1] before you use. If you have any prob
 - [Documentation][1]
 - [Plugins](http://hexo.io/plugins/)
 - [Themes](http://hexo.io/themes/)
-- [Sites](wiki/Sites)
 
-You can also check [awesome-hexo](https://github.com/hexojs/awesome-hexo/#readme)
 
-Hexo 3.0:
+You can also check 
 
-- [Breaking Changes in Hexo 3.0](wiki/Breaking-Changes-in-Hexo-3.0)
-- [Migrating from 2.x to 3.0](wiki/Migrating-from-2.x-to-3.0)
+- [awesome-hexo](https://github.com/hexojs/awesome-hexo/#readme)
+- [Sites List](wiki/Sites-List)
+
+
 
 [1]: http://hexo.io/docs/
