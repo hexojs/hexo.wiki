@@ -14,23 +14,23 @@ Some built-in plugins are separated from the core module in Hexo 3. It's more fl
 
 You have to install the following plugins manually:
 
-- [hexo-server]: Server console
-- [hexo-generator-index]: Index generator
-- [hexo-generator-archive]: Archive generator
-- [hexo-generator-category]: Category generator
-- [hexo-generator-tag]: Tag generator
-- [hexo-deployer-git]: Git deployer (including GitHub, GitCafe support)
-- [hexo-deployer-heroku]: Heroku deployer (in progress)
-- [hexo-deployer-rsync]: Rsync deployer
-- [hexo-deployer-openshift]: OpenShift deployer (in progress)
+- [hexo-server] : Server console
+- [hexo-generator-index] : Index generator
+- [hexo-generator-archive] : Archive generator
+- [hexo-generator-category] : Category generator
+- [hexo-generator-tag] : Tag generator
+- [hexo-deployer-git] : Git deployer (including GitHub, GitCafe support)
+- [hexo-deployer-heroku] : Heroku deployer (in progress)
+- [hexo-deployer-rsync] : Rsync deployer
+- [hexo-deployer-openshift] : OpenShift deployer (in progress)
 
 Besides, utilities are separated into a standalone module. `hexo.util` is not reachable anymore.
 
-- [[hexo-util]]: Utilities
-- [hexo-fs]: File system module
-- [hexo-i18n]: Internationalization (i18n) module
-- [hexo-front-matter]: YAML front-matter parser
-- [hexo-pagination]: Pagination utilities for generator plugins
+- [hexo-util] : Utilities
+- [hexo-fs] : File system module
+- [hexo-i18n] : Internationalization (i18n) module
+- [hexo-front-matter] : YAML front-matter parser
+- [hexo-pagination] : Pagination utilities for generator plugins
 
 ## New Generator API
 
