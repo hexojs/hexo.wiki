@@ -1,6 +1,6 @@
 Hexo is a fast, simple & powerful blog framework.
 
-Don't forget to read the [documentation][1] before you use. If you have any problem, [send an issue](https://github.com/hexojs/hexo/issues) or [make a pull request](https://github.com/hexojs/hexo/pulls).
+Don't forget to read the [documentation][1] before you use. If you have any problem, ask for help in the [discussions](https://github.com/orgs/hexojs/discussions).
 
 - [Hexo Website](http://hexo.io/)
 - [Documentation][1]
