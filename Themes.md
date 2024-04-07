@@ -6,14 +6,13 @@ Submit your themes [here](http://hexo.io/themes/).
 
 Execute the following command, and modify `theme` in `_config.yml` to `theme-name`
 
-``` bash
+```bash
 $ git clone <repository> themes/<theme-name>
 ```
 
 ## All Themes
 
 ### A
-
 
 - **[Aiki]** - Simple theme based on [Semantic UI](http://semantic-ui.com/). - [**_Demo_**](http://foreachsam.github.io/blog-framework-semantic-ui/)
 - **[Alberta]** - A simple, textured and responsive theme with your own photo - [**_Demo_**](http://jaychung.tw/)
@@ -77,7 +76,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### J
 
-- **[Jacman]** - A fresh looking and responsive theme for Hexo with more features based on [Pacman]  - [**_Demo_**](http://wuchong.me/jacman)
+- **[Jacman]** - A fresh looking and responsive theme for Hexo with more features based on [Pacman] - [**_Demo_**](http://wuchong.me/jacman)
 
 ### K
 
@@ -88,7 +87,7 @@ $ git clone <repository> themes/<theme-name>
 
 - **[Landscape]** - The default theme of Hexo 2.4+ - [**_Demo_**](http://hexo.io/hexo-theme-landscape/)
 - **[Landscape plus]** - Modification of Landscape theme for Chinese users - [**_Demo_**](http://jasonxiang.com/landscape-plus/)
-- **[Landscape-x]** - A fresh looking and responsive theme for Hexo, Modification of Landscape plus theme  - [**_Demo_**](http://blog.rapcoder.com/)
+- **[Landscape-x]** - A fresh looking and responsive theme for Hexo, Modification of Landscape plus theme - [**_Demo_**](http://blog.rapcoder.com/)
 - **[Landscape-jr0cket]** - Modification of Landscape theme, using Ubuntu Fonts, minimal spacing and 3 different image styles via swig [**_Demo_**](http://jr0cket.co.uk/)
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
 - **[Lingyu]** - A clean, simple and responsive theme for Hexo - [**_Demo_**](http://lingyu.wang/)
@@ -98,7 +97,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Mabao]** - Less is more,Designer theme -on [the mabao-theme](https://github.com/moretwo/hexo-theme) - [**_Demo_**](http://moretwo.github.io)
 - **[Mame]** - Another minimalistic theme - [**_Demo_**](http://yukir.net/nagare/)
 - **[Mame Forked]** - A modified version of [Mame] - ~~[**_Demo_**](#)~~
-- **[Maupassant](https://github.com/tufu9441/maupassant-hexo)** - A simple Hexo template with great performance on different devices - [**_Demo_**](https://www.haomwei.com) 
+- **[Maupassant](https://github.com/tufu9441/maupassant-hexo)** - A simple Hexo template with great performance on different devices - [**_Demo_**](https://www.haomwei.com)
 - **[Memoir]** - A simple theme - ~~[**_Demo_**](#)~~
 - **[Metro Light]** - A metro, flat and responsive theme based on [Light] - [**_Demo_**](http://halfer53.github.io/)
 - **[mnmlpress]** - A flat and responsive theme based on [the Octopress theme](https://github.com/tcnksm/mnmlpress) - [**_Demo_**](http://xxxxxly.in/hexo-theme-mnmlpress/)
@@ -109,13 +108,13 @@ $ git clone <repository> themes/<theme-name>
 - **[Mala](https://github.com/idhyt/hexo-theme-next/tree/magiclamp)** - I'm Magic Lamp, Dark theme, one key switch to White theme. [Demo](http://blog.idhyt.com/)
 
 ### N
+
 - **[Nadya]** - Simple theme based on [NadyMain](https://github.com/nadymain/hexo-theme-nadymain). - [**_Demo_**](http://samwhelp.github.io/blog/)
 - **[NadyMain](https://github.com/nadymain/hexo-theme-nadymain)** - Simple. [Demo](http://nadymain.github.io/hexo-theme-nadymain/)
 - **[NadyMainJade](https://github.com/nadymain/hexo-theme-nadymainjade)** - Simple with Jade. [Demo](http://nadymain.github.io/hexo-theme-nadymainjade/)
 - **[Noderce]** - Just another Hexo theme - [**_Demo_**](http://willerce.com/)
-- **[Nut]** - A theme based on [Landscape] and Bootstrap 
+- **[Nut]** - A theme based on [Landscape] and Bootstrap
 - **[NexT](https://github.com/next-theme/hexo-theme-next)** - High quality elegant theme. - [Demo](https://theme-next.js.org)
-
 
 ### O
 
@@ -134,8 +133,7 @@ $ git clone <repository> themes/<theme-name>
 - **[Persona Dark]** - A beautiful dark theme based on [Light]. - [**_Demo_**](http://thiago.me/hexo-persona-dark/)
 - **[Phase]** - The most beautiful theme for Hexo - [**_Demo_**](http://hexo.io/hexo-theme-phase/)
 - **[Pithiness]** - A work in progress theme with a responsive fancybox - ~~[**_Demo_**](#)~~
-- **[Pacman voidy](https://github.com/Voidly/pacman)** - A theme with dynamic tagcloud and dynamic snow  - [**Demo**](http://voidy.net)
-
+- **[Pacman voidy](https://github.com/Voidly/pacman)** - A theme with dynamic tagcloud and dynamic snow - [**Demo**](http://voidy.net)
 
 ### R
 
@@ -154,7 +152,6 @@ $ git clone <repository> themes/<theme-name>
 - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
 - **[SuperSimple+]** - A Simplest Hexo Theme [**_Demo_**](https://www.op-src.com/)
 
-
 ### T
 
 - **[TKL]** - A responsive design theme for Hexo. 一个设计优雅的响应式主题 - [**_Demo_**](http://go.kieran.top/)
@@ -166,7 +163,7 @@ $ git clone <repository> themes/<theme-name>
 
 ### V
 
-- **[Vno]** - The Ghost Vno theme ported to Hexo  - [**_Demo_**](http://mlongbo.com/)
+- **[Vno]** - The Ghost Vno theme ported to Hexo - [**_Demo_**](http://mlongbo.com/)
 
 ### W
 
@@ -215,7 +212,6 @@ $ git clone <repository> themes/<theme-name>
   - **[Pure]** - A responsive pure theme for Hexo based on Landscape. [**_Demo_**](http://purecss.io/layouts/blog/)
   - **[Paperbox]** - A responsive paper-like theme, based on [Landscape plus] - [**_Demo_**](http://sun11.me)
 
-
 ### Light
 
 - **[Light]** - The default theme of legacy Hexo - [**_Demo_**](http://hexo.io/hexo-theme-light/)
@@ -242,9 +238,10 @@ $ git clone <repository> themes/<theme-name>
 ### Pacman
 
 - **[Pacman]** - A flat and responsive theme - [**_Demo_**](http://yangjian.me/pacman/)
-  - **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on.  - [**_Demo_**](http://gengbiao.me/)
+
+  - **[Coney]** - A theme based on [Pacman],especially for Chinese! change the display style, add baidu share module, baidu search module, baidu analytics module, up to top button and so on. - [**_Demo_**](http://gengbiao.me/)
   - **[Iceman]** - A simple theme with some built-in China mainland service, based on [Pacman] - [**_Demo_**](http://icerdesign.com/)
-  - **[Jacman]** - A fresh looking and responsive theme for Hexo with more features based on [Pacman]  - [**_Demo_**](http://wuchong.me/jacman)
+  - **[Jacman]** - A fresh looking and responsive theme for Hexo with more features based on [Pacman] - [**_Demo_**](http://wuchong.me/jacman)
     - **[Kiddochan]** - A simple, flexible and responsive theme for Hexo based on [Jacman]. - [**_Demo_**](http://blog.hsihohuang.info)
   - **[PacmanBlue]** - A simple blue theme, based on [Pacman] - [**_Demo_**](http://youfei.github.io/)
   - **[Pacmanhover]** - A flat and responsive theme based on [Pacman] - [**_Demo_**](http://www.turuir.cn/)
@@ -256,11 +253,11 @@ $ git clone <repository> themes/<theme-name>
   - **[stylixo]** - A stylish and fresh looking theme for Hexo based on Pacman. [**_Demo_**](http://weiwang.me/demo/)
   - **[SuperSimple+]** - A Simplest Hexo Theme [**_Demo_**](https://www.op-src.com/)
 
-  - **[pacwoman]** - A theme based on [Pacman], support *sticky*, modify some css for *highlight code* and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
+  - **[pacwoman]** - A theme based on [Pacman], support _sticky_, modify some css for _highlight code_ and so on, use 360 cdn.- [**_Demo_**](http://lixipeng.me)
   - **[dream](http://github.com/dreajay/hexo-theme-dream)** - A completefull function and pretty ui hexo theme base on pacman. - [**_Demo_**](https://dreajay.github.io/)
   - **[Catman]https://github.com/leaf-hsiao/catman** - Catman is a responsive theme for Hexo based on [Pacman](https://github.com/A-limon/pacman). - [**_Demo_**](http://blog.leafh.pw/catman/)
-- **[Pacman voidy](https://github.com/Voidly/pacman)** - A theme with dynamic tagcloud and dynamic snow  - [**Demo**](http://voidy.net)
 
+- **[Pacman voidy](https://github.com/Voidly/pacman)** - A theme with dynamic tagcloud and dynamic snow - [**Demo**](http://voidy.net)
 
 ### Others
 
@@ -319,7 +316,7 @@ You can edit this page to add your theme to the list.
 [Leto]: https://github.com/pinggod/leto
 [Light]: https://github.com/hexojs/hexo-theme-light
 [Lingyu]: https://github.com/LingyuCoder/lingyu-theme
-[Mabao]:https://github.com/moretwo/hexo-theme
+[Mabao]: https://github.com/moretwo/hexo-theme
 [Mame Forked]: https://github.com/rwxes/hexo-theme-mame
 [Mame]: https://github.com/chadluo/hexo-theme-mame
 [Memoir]: https://github.com/yhben/hexo-theme-memoir
@@ -361,7 +358,7 @@ You can edit this page to add your theme to the list.
 [Transparent]: https://github.com/bingli8882/hexo-theme-transparent
 [Typescript]: https://github.com/artchen/hexo-theme-typescript
 [Tyrant]: https://github.com/acgtyrant/hexo-theme-tyrant
-[Winterland]:https://github.com/winterland1989/hexo-theme-winterland
+[Winterland]: https://github.com/winterland1989/hexo-theme-winterland
 [Wixo]: https://github.com/wzpan/hexo-theme-wixo
 [Writing]: https://github.com/yunlzheng/hexo-themes-writing
 [Yearn]: https://github.com/Youthink/hexo-themes-yearn

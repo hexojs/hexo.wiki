@@ -4,7 +4,7 @@ Hexo 3 has been refactored and some APIs were changed. Here's what's changed in 
 
 Command line interface is separated from the main module. It makes the CLI load faster. And you can use different versions of Hexo in each folders without updating the global hexo-cli frequently.
 
-``` bash
+```bash
 $ npm install hexo-cli -g
 ```
 
@@ -26,7 +26,7 @@ You have to install the following plugins manually:
 
 Besides, utilities are separated into a standalone module. `hexo.util` is not reachable anymore.
 
-- [hexo-util]: Utilities
+- [[hexo-util]]: Utilities
 - [hexo-fs]: File system module
 - [hexo-i18n]: Internationalization (i18n) module
 - [hexo-front-matter]: YAML front-matter parser
@@ -36,14 +36,14 @@ Besides, utilities are separated into a standalone module. `hexo.util` is not re
 
 Generator API in Hexo 3 was changed completely. Here's an example of the usage of new API:
 
-``` js
-hexo.extend.generator.register('archive', function(locals){
-  var posts = locals.posts.sort('-date');
+```js
+hexo.extend.generator.register("archive", function (locals) {
+  var posts = locals.posts.sort("-date");
 
   return {
-    path: 'index.html',
-    layout: 'index',
-    data: posts
+    path: "index.html",
+    layout: "index",
+    data: posts,
   };
 });
 ```
@@ -60,11 +60,11 @@ You can use [hexo-pagination] to help you build a generator with pagination.
 
 ## Render Pipeline Changed
 
-The pipeline of `hexo.post.render` was changed in Hexo 3. Tag plugins  in posts are not processed until all source files are loaded, which means it's possible to get all post data in tag plugins now!
+The pipeline of `hexo.post.render` was changed in Hexo 3. Tag plugins in posts are not processed until all source files are loaded, which means it's possible to get all post data in tag plugins now!
 
 Thanks to this new feature, internal links is implemented in Hexo 3. You can use the following tag plugins in your post now!
 
-``` js
+```js
 {% post_path hello-world %}
 // /2015/01/16/hello-world/
 {% post_link hello-world %}
@@ -84,9 +84,9 @@ Thanks to this new feature, internal links is implemented in Hexo 3. You can use
 
 ## Smart Abbreviations
 
-Hexo 3 uses [abbrev] to generate abbreviations for console plugins automatically. You don't have to define `alias` anymore. 
+Hexo 3 uses [abbrev] to generate abbreviations for console plugins automatically. You don't have to define `alias` anymore.
 
-``` bash
+```bash
 # These commands are all equal to `hexo server`
 $ hexo s
 $ hexo se
@@ -100,29 +100,33 @@ $ hexo server
 
 Since Hexo 3, we use [Nunjucks] instead of [Swig] for post rendering. They share simliar syntax but [Nunjucks] provides async rendering. You can write async tag by set `async` option to `true` when registering. For example:
 
-``` js
-var sizeOf = require('image-size');
+```js
+var sizeOf = require("image-size");
 
 // Get size of an image
-hexo.extend.tag.register('image_size', function(args){
-  var path = args[0];
-  
-  // You can use either Promise or callback
-  // Here we use Promise for example
-  return new Promise(function(resolve, reject){
-    sizeOf(path, function(err, dimensions){
-      if (err) return reject(err);
-      resolve(dimensions.width + 'x' + dimensions.height);
+hexo.extend.tag.register(
+  "image_size",
+  function (args) {
+    var path = args[0];
+
+    // You can use either Promise or callback
+    // Here we use Promise for example
+    return new Promise(function (resolve, reject) {
+      sizeOf(path, function (err, dimensions) {
+        if (err) return reject(err);
+        resolve(dimensions.width + "x" + dimensions.height);
+      });
     });
-  });
-}, {async: true});
+  },
+  { async: true }
+);
 ```
 
 ## Timezone Support
 
 You can customize the timezone in `_config.yml`. Here's a [list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) of available timezones.
 
-``` yaml
+```yaml
 timezone: Asia/Taipei
 ```
 
@@ -130,7 +134,7 @@ timezone: Asia/Taipei
 
 You can get or set a single setting with `hexo config` command. For example:
 
-``` bash
+```bash
 $ hexo config server.port
 # 4000
 $ hexo config server.port 5000

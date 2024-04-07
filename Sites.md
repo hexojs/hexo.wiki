@@ -1,4 +1,5 @@
 Are you using Hexo? Enter your site here!
+
 - [XinLake's Blog | 原创，精准，有依据](https://xinlake.github.io/) (2017.07-2019.09, [Source](https://github.com/xinlake/hexo-theme-landscape-modified))
 - [Rammus Blog | A DevOps Engineer](https://rammusxu.github.io/) (2015-now)
 - [隋钟元's Blog](http://24suixinsuoyu.com/)
@@ -49,7 +50,7 @@ Are you using Hexo? Enter your site here!
 - [Medicor](http://www.medicor.se) (theme on [Github](https://github.com/medicor/lightpush))
 - [The Bloom of Youth | 锦瑟华年](http://kuangqi.me) ([Source](https://github.com/kqkq/blog))
 - [切问录](http://maplewizard.github.io)
-- [屠夫9441的博客](https://www.haomwei.com)
+- [屠夫 9441 的博客](https://www.haomwei.com)
 - [Chenfan Blog](http://jcf94.com/)
 - [tomket's Blog](http://tomket.me)
 - [HsiHo Huang](http://blog.hsihohuang.info)
@@ -74,7 +75,7 @@ Are you using Hexo? Enter your site here!
 - [AlexPnt's Personal Website](https://alexpnt.github.io)
 - [Thüringer Gipfel - Wanderungen und Radtouren in Thüringen](https://www.thueringer-gipfel.de)
 - [Chathu's Visionaries](http://chathu.me/)
-- [tildeslash Dev Blog](https://tildeslash.io) ([source](https://github.com/JoshuaRLi/tildeslash)) 
+- [tildeslash Dev Blog](https://tildeslash.io) ([source](https://github.com/JoshuaRLi/tildeslash))
 - [neoFelhz's Blog](https://blog.nfz.moe) ([Source](https://github.com/neoFelhz/MyBlog))
 - [TerribleDev](https://blog.terribledev.io/) ([Source](https://github.com/TerribleDev/blog.terribledev.io))
 - [SSARCandy's Blog](https://ssarcandy.tw/) ([Source](https://github.com/SSARCandy/ssarcandy.github.io))

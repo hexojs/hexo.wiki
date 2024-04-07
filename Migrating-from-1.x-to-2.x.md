@@ -2,7 +2,7 @@
 
 Theme variables were changed in Hexo 2.0. `page` in archive/category/tag simplified layout was replaced with `page.posts`. You can follow [this commit](https://github.com/tommy351/hexo-theme-light/commit/11a7718f1fbbe309956ea51d6c00a71048fe2ecc) to modify your theme or clone the repo.
 
-``` bash
+```bash
 $ git clone https://github.com/tommy351/hexo-theme-light themes/light
 ```
 

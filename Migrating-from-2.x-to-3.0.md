@@ -1,10 +1,10 @@
 This doc helps you migrating from 2.x to 3.0. You may be interested in [Breaking Changes in Hexo 3.0](https://github.com/hexojs/hexo/wiki/Breaking-Changes-in-Hexo-3.0).
 
-### Modify package.json
+## Modify package.json
 
 Add `hexo` data to `package.json`.
 
-``` js
+```js
 {
   "hexo": {
     "version": ""
@@ -12,25 +12,25 @@ Add `hexo` data to `package.json`.
 }
 ```
 
-### Clean cache
+## Clean cache
 
 ```
 hexo clean
 ```
 
-### Install hexo-cli
+## Install hexo-cli
 
 ```
 npm install hexo-cli -g
 ```
 
-### Install Hexo
+## Install Hexo
 
 ```
 npm install hexo --save
 ```
 
-### Install generators
+## Install generators
 
 ```
 npm install hexo-generator-index --save
@@ -39,13 +39,13 @@ npm install hexo-generator-category --save
 npm install hexo-generator-tag --save
 ```
 
-### Install server 
+## Install server
 
 ```
 npm install hexo-server --save
 ```
 
-### Install deployers
+## Install deployers
 
 ```
 npm install hexo-deployer-git --save
@@ -54,7 +54,7 @@ npm install hexo-deployer-rsync --save
 npm install hexo-deployer-openshift --save
 ```
 
-### Update plugins
+## Update plugins
 
 ```
 npm install hexo-renderer-marked@0.2 --save

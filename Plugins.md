@@ -8,7 +8,7 @@ Submit your plugins [here](http://hexo.io/plugins/).
 
 Execute the following command.
 
-``` bash
+```bash
 $ npm install <plugin-name> --save
 ```
 
@@ -16,7 +16,7 @@ $ npm install <plugin-name> --save
 
 Execute the following command.
 
-``` bash
+```bash
 $ npm update
 ```
 
@@ -24,11 +24,12 @@ $ npm update
 
 Execute the following command. Don't forget to disable the plugin before uninstalling.
 
-``` bash
+```bash
 $ npm uninstall <plugin-name>
 ```
 
 ## Server
+
 - [hexo-admin](http://jaredly.github.io/hexo-admin/) - a GUI for editing posts, runs at localhost:4000/admin
 
 ## Generator
@@ -86,6 +87,7 @@ Migrator helps you migrate from other system easily.
 ## Tag
 
 Tag helps you insert specified content in your post quickly.
+
 - [hexo-soundcloud](https://github.com/andrewboni/hexo-soundcloud) - Allows you to embed SoundCloud tracks easily
 - [hexo-qiniu-sync](https://github.com/gyk001/hexo-qiniu-sync) - This is a hexo tag plugin which help you to embed static file stored on qiniu.
 - [hexo-math](https://github.com/akfish/hexo-math) - Render math equations with [MathJax](http://www.mathjax.org/)
