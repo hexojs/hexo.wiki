@@ -6,12 +6,9 @@ Don't forget to read the [documentation][1] before you use. If you have any prob
 - [Plugins](http://hexo.io/plugins/)
 - [Themes](http://hexo.io/themes/)
 
-
-You can also check 
+You can also check
 
 - [awesome-hexo](https://github.com/hexojs/awesome-hexo/#readme)
 - [Sites List](wiki/Sites-List)
-
-
 
 [1]: http://hexo.io/docs/
