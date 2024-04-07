@@ -1,6 +1,9 @@
 ## Deprecated
 
-Submit your plugins [here](http://hexo.io/plugins/).
+> [!CAUTION]
+> This wiki is no longer maintained.
+>
+> Please submit or visit plugins in http://hexo.io/plugins/
 
 ## Usage
 
@@ -141,7 +144,7 @@ Console is the interface between Hexo and you.
 
 Check [plugin development](http://hexo.io/docs/plugins.html) for more info.
 
-You can edit this page to add your plugin to the list.
+~~You can edit this page to add your plugin to the list.~~
 
 [hexo-generator-feed]: https://github.com/hexojs/hexo-generator-feed
 [hexo-generator-sitemap]: https://github.com/hexojs/hexo-generator-sitemap
