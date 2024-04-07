@@ -2,7 +2,7 @@ Hexo is a fast, simple & powerful blog framework.
 
 Don't forget to read the [documentation][1] before you use. If you have any problem, ask for help in the [discussions](https://github.com/orgs/hexojs/discussions).
 
-- [Hexo Website](http://hexo.io/)
+- [Hexo Website](http://hexo.io/) ([source](https://github.com/hexojs/site))
 - [Documentation][1]
 - [Plugins List](http://hexo.io/plugins/)
 - [Themes List](http://hexo.io/themes/)
