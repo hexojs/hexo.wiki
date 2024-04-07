@@ -1,6 +1,9 @@
 ## Deprecated
 
-Submit your themes [here](http://hexo.io/themes/).
+> [!CAUTION]
+> This wiki is no longer maintained.
+>
+> Please submit or visit themes in http://hexo.io/themes/
 
 ## Install
 
@@ -272,7 +275,7 @@ $ git clone <repository> themes/<theme-name>
 
 Check [theme development](http://hexo.io/docs/themes) for more info.
 
-You can edit this page to add your theme to the list.
+~~You can edit this page to add your theme to the list.~~
 
 [Air]: https://github.com/hustcer/hexo-theme-air
 [Aiki]: https://github.com/foreachsam/hexo-theme-aiki
