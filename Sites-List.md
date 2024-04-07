@@ -1,3 +1,9 @@
+## awesome-hexo
+
+[hexojs/awesome-hexo](https://github.com/hexojs/awesome-hexo/#readme) - A curated list of awesome things related to Hexo
+
+## List of sites using hexo
+
 Are you using Hexo? Enter your site here!
 
 - [XinLake's Blog | 原创，精准，有依据](https://xinlake.github.io/) (2017.07-2019.09, [Source](https://github.com/xinlake/hexo-theme-landscape-modified))
