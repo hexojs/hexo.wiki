@@ -3,7 +3,7 @@
 > [!CAUTION]
 > This wiki is no longer maintained.
 >
-> Please submit or visit plugins in http://hexo.io/plugins/
+> Please submit or visit plugins in https://hexo.io/plugins/
 
 ## Usage
 
