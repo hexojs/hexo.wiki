@@ -3,7 +3,7 @@
 > [!CAUTION]
 > This wiki is no longer maintained.
 >
-> Please submit or visit themes in http://hexo.io/themes/
+> Please submit or visit themes in https://hexo.io/themes/
 
 ## Install
 
